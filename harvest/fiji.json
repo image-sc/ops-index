@@ -1,0 +1,219 @@
+{
+ "toolkit": "fiji",
+ "version": "fiji/Auto_Threshold@Auto_Threshold-1.18.0, fiji/Kuwahara_Filter@Kuwahara_Filter-2.0.1, fiji/Linear_Kuwahara@Linear_Kuwahara-2.0.1",
+ "source": "plugin sources on GitHub",
+ "harvested": "2026-11-24",
+ "symbols": [
+  {
+   "id": "Auto Threshold",
+   "name": "Image>Adjust › Auto Threshold",
+   "kind": "command",
+   "module": "fiji/Auto_Threshold",
+   "url": "https://github.com/fiji/Auto_Threshold/blob/Auto_Threshold-1.18.0/src/main/java/fiji/threshold/Auto_Threshold.java",
+   "dois": []
+  },
+  {
+   "id": "Auto Threshold[Default]",
+   "name": "Auto Threshold (method=Default)",
+   "kind": "flag",
+   "module": "fiji/Auto_Threshold",
+   "url": "https://github.com/fiji/Auto_Threshold/blob/Auto_Threshold-1.18.0/src/main/java/fiji/threshold/Auto_Threshold.java",
+   "binding": {
+    "method": "Default"
+   },
+   "dois": []
+  },
+  {
+   "id": "Auto Threshold[Huang2]",
+   "name": "Auto Threshold (method=Huang2)",
+   "kind": "flag",
+   "module": "fiji/Auto_Threshold",
+   "url": "https://github.com/fiji/Auto_Threshold/blob/Auto_Threshold-1.18.0/src/main/java/fiji/threshold/Auto_Threshold.java",
+   "binding": {
+    "method": "Huang2"
+   },
+   "dois": []
+  },
+  {
+   "id": "Auto Threshold[Huang]",
+   "name": "Auto Threshold (method=Huang)",
+   "kind": "flag",
+   "module": "fiji/Auto_Threshold",
+   "url": "https://github.com/fiji/Auto_Threshold/blob/Auto_Threshold-1.18.0/src/main/java/fiji/threshold/Auto_Threshold.java",
+   "binding": {
+    "method": "Huang"
+   },
+   "dois": []
+  },
+  {
+   "id": "Auto Threshold[Intermodes]",
+   "name": "Auto Threshold (method=Intermodes)",
+   "kind": "flag",
+   "module": "fiji/Auto_Threshold",
+   "url": "https://github.com/fiji/Auto_Threshold/blob/Auto_Threshold-1.18.0/src/main/java/fiji/threshold/Auto_Threshold.java",
+   "binding": {
+    "method": "Intermodes"
+   },
+   "dois": []
+  },
+  {
+   "id": "Auto Threshold[IsoData]",
+   "name": "Auto Threshold (method=IsoData)",
+   "kind": "flag",
+   "module": "fiji/Auto_Threshold",
+   "url": "https://github.com/fiji/Auto_Threshold/blob/Auto_Threshold-1.18.0/src/main/java/fiji/threshold/Auto_Threshold.java",
+   "binding": {
+    "method": "IsoData"
+   },
+   "dois": []
+  },
+  {
+   "id": "Auto Threshold[Li]",
+   "name": "Auto Threshold (method=Li)",
+   "kind": "flag",
+   "module": "fiji/Auto_Threshold",
+   "url": "https://github.com/fiji/Auto_Threshold/blob/Auto_Threshold-1.18.0/src/main/java/fiji/threshold/Auto_Threshold.java",
+   "binding": {
+    "method": "Li"
+   },
+   "dois": []
+  },
+  {
+   "id": "Auto Threshold[MaxEntropy]",
+   "name": "Auto Threshold (method=MaxEntropy)",
+   "kind": "flag",
+   "module": "fiji/Auto_Threshold",
+   "url": "https://github.com/fiji/Auto_Threshold/blob/Auto_Threshold-1.18.0/src/main/java/fiji/threshold/Auto_Threshold.java",
+   "binding": {
+    "method": "MaxEntropy"
+   },
+   "dois": []
+  },
+  {
+   "id": "Auto Threshold[Mean]",
+   "name": "Auto Threshold (method=Mean)",
+   "kind": "flag",
+   "module": "fiji/Auto_Threshold",
+   "url": "https://github.com/fiji/Auto_Threshold/blob/Auto_Threshold-1.18.0/src/main/java/fiji/threshold/Auto_Threshold.java",
+   "binding": {
+    "method": "Mean"
+   },
+   "dois": []
+  },
+  {
+   "id": "Auto Threshold[MinError(I)]",
+   "name": "Auto Threshold (method=MinError(I))",
+   "kind": "flag",
+   "module": "fiji/Auto_Threshold",
+   "url": "https://github.com/fiji/Auto_Threshold/blob/Auto_Threshold-1.18.0/src/main/java/fiji/threshold/Auto_Threshold.java",
+   "binding": {
+    "method": "MinError(I)"
+   },
+   "dois": []
+  },
+  {
+   "id": "Auto Threshold[Minimum]",
+   "name": "Auto Threshold (method=Minimum)",
+   "kind": "flag",
+   "module": "fiji/Auto_Threshold",
+   "url": "https://github.com/fiji/Auto_Threshold/blob/Auto_Threshold-1.18.0/src/main/java/fiji/threshold/Auto_Threshold.java",
+   "binding": {
+    "method": "Minimum"
+   },
+   "dois": []
+  },
+  {
+   "id": "Auto Threshold[Moments]",
+   "name": "Auto Threshold (method=Moments)",
+   "kind": "flag",
+   "module": "fiji/Auto_Threshold",
+   "url": "https://github.com/fiji/Auto_Threshold/blob/Auto_Threshold-1.18.0/src/main/java/fiji/threshold/Auto_Threshold.java",
+   "binding": {
+    "method": "Moments"
+   },
+   "dois": []
+  },
+  {
+   "id": "Auto Threshold[Otsu]",
+   "name": "Auto Threshold (method=Otsu)",
+   "kind": "flag",
+   "module": "fiji/Auto_Threshold",
+   "url": "https://github.com/fiji/Auto_Threshold/blob/Auto_Threshold-1.18.0/src/main/java/fiji/threshold/Auto_Threshold.java",
+   "binding": {
+    "method": "Otsu"
+   },
+   "dois": []
+  },
+  {
+   "id": "Auto Threshold[Percentile]",
+   "name": "Auto Threshold (method=Percentile)",
+   "kind": "flag",
+   "module": "fiji/Auto_Threshold",
+   "url": "https://github.com/fiji/Auto_Threshold/blob/Auto_Threshold-1.18.0/src/main/java/fiji/threshold/Auto_Threshold.java",
+   "binding": {
+    "method": "Percentile"
+   },
+   "dois": []
+  },
+  {
+   "id": "Auto Threshold[RenyiEntropy]",
+   "name": "Auto Threshold (method=RenyiEntropy)",
+   "kind": "flag",
+   "module": "fiji/Auto_Threshold",
+   "url": "https://github.com/fiji/Auto_Threshold/blob/Auto_Threshold-1.18.0/src/main/java/fiji/threshold/Auto_Threshold.java",
+   "binding": {
+    "method": "RenyiEntropy"
+   },
+   "dois": []
+  },
+  {
+   "id": "Auto Threshold[Shanbhag]",
+   "name": "Auto Threshold (method=Shanbhag)",
+   "kind": "flag",
+   "module": "fiji/Auto_Threshold",
+   "url": "https://github.com/fiji/Auto_Threshold/blob/Auto_Threshold-1.18.0/src/main/java/fiji/threshold/Auto_Threshold.java",
+   "binding": {
+    "method": "Shanbhag"
+   },
+   "dois": []
+  },
+  {
+   "id": "Auto Threshold[Triangle]",
+   "name": "Auto Threshold (method=Triangle)",
+   "kind": "flag",
+   "module": "fiji/Auto_Threshold",
+   "url": "https://github.com/fiji/Auto_Threshold/blob/Auto_Threshold-1.18.0/src/main/java/fiji/threshold/Auto_Threshold.java",
+   "binding": {
+    "method": "Triangle"
+   },
+   "dois": []
+  },
+  {
+   "id": "Auto Threshold[Yen]",
+   "name": "Auto Threshold (method=Yen)",
+   "kind": "flag",
+   "module": "fiji/Auto_Threshold",
+   "url": "https://github.com/fiji/Auto_Threshold/blob/Auto_Threshold-1.18.0/src/main/java/fiji/threshold/Auto_Threshold.java",
+   "binding": {
+    "method": "Yen"
+   },
+   "dois": []
+  },
+  {
+   "id": "Kuwahara Filter",
+   "name": "Process>Filters › Kuwahara Filter",
+   "kind": "command",
+   "module": "fiji/Kuwahara_Filter",
+   "url": "https://github.com/fiji/Kuwahara_Filter/blob/Kuwahara_Filter-2.0.1/src/main/java/Kuwahara_Filter.java",
+   "dois": []
+  },
+  {
+   "id": "Linear Kuwahara",
+   "name": "Process>Filters › Linear Kuwahara",
+   "kind": "command",
+   "module": "fiji/Linear_Kuwahara",
+   "url": "https://github.com/fiji/Linear_Kuwahara/blob/Linear_Kuwahara-2.0.1/src/main/java/Kuwahara_LinearStructure_Filter_v3.java",
+   "dois": []
+  }
+ ]
+}

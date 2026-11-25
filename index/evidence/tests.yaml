@@ -1,0 +1,82 @@
+# Evidence from tests in the toolkits' own repositories.
+# Keys are implementation keys: <toolkit>:<symbol>[<arguments an override fixed>].
+
+- algorithm: otsu
+  subject: "scijava-ops:threshold.otsu@ApplyThresholdMethod$Otsu"
+  reference: "fiji:Auto Threshold[Otsu]"
+  relation: same
+  metric: threshold value, on 8-bit and 16-bit synthetic images, both polarities
+  tolerance: 0
+  kind: test
+  source: https://github.com/scijava/scijava/blob/scijava-ops-image/fiji-plugin-ops/scijava-ops-image/src/test/java/org/scijava/ops/image/threshold/AutoThresholdParityTest.java
+  checked: scijava-ops-image 2.0.0-SNAPSHOT against Auto_Threshold 1.18.1-SNAPSHOT and ImageJ 1.54p
+
+- algorithm: li
+  subject: "scijava-ops:threshold.li@ApplyThresholdMethod$Li"
+  reference: "fiji:Auto Threshold[Li]"
+  relation: same
+  metric: threshold value, on 8-bit and 16-bit synthetic images, both polarities
+  tolerance: 0
+  kind: test
+  source: https://github.com/scijava/scijava/blob/scijava-ops-image/fiji-plugin-ops/scijava-ops-image/src/test/java/org/scijava/ops/image/threshold/AutoThresholdParityTest.java
+  checked: scijava-ops-image 2.0.0-SNAPSHOT against Auto_Threshold 1.18.1-SNAPSHOT and ImageJ 1.54p
+
+- algorithm: triangle
+  subject: "scijava-ops:threshold.triangle@ApplyThresholdMethod$Triangle"
+  reference: "fiji:Auto Threshold[Triangle]"
+  relation: same
+  metric: threshold value, on 8-bit and 16-bit synthetic images, both polarities
+  tolerance: 0
+  kind: test
+  source: https://github.com/scijava/scijava/blob/scijava-ops-image/fiji-plugin-ops/scijava-ops-image/src/test/java/org/scijava/ops/image/threshold/AutoThresholdParityTest.java
+  checked: scijava-ops-image 2.0.0-SNAPSHOT against Auto_Threshold 1.18.1-SNAPSHOT and ImageJ 1.54p
+
+- algorithm: isodata
+  subject: "scijava-ops:threshold.isoData@ApplyThresholdMethod$IsoData"
+  reference: "fiji:Auto Threshold[IsoData]"
+  relation: same
+  metric: threshold value, on 8-bit and 16-bit synthetic images, both polarities
+  tolerance: 0
+  kind: test
+  source: https://github.com/scijava/scijava/blob/scijava-ops-image/fiji-plugin-ops/scijava-ops-image/src/test/java/org/scijava/ops/image/threshold/AutoThresholdParityTest.java
+  checked: scijava-ops-image 2.0.0-SNAPSHOT against Auto_Threshold 1.18.1-SNAPSHOT and ImageJ 1.54p
+
+- algorithm: huang
+  subject: "scijava-ops:threshold.huang@ApplyThresholdMethod$Huang"
+  reference: "fiji:Auto Threshold[Huang]"
+  relation: same
+  metric: threshold value, on 8-bit and 16-bit synthetic images, both polarities
+  tolerance: 0
+  kind: test
+  source: https://github.com/scijava/scijava/blob/scijava-ops-image/fiji-plugin-ops/scijava-ops-image/src/test/java/org/scijava/ops/image/threshold/AutoThresholdParityTest.java
+  checked: scijava-ops-image 2.0.0-SNAPSHOT against Auto_Threshold 1.18.1-SNAPSHOT and ImageJ 1.54p
+
+- algorithm: huang#huang2
+  subject: "scijava-ops:threshold.huang2@ApplyThresholdMethod$Huang2"
+  reference: "fiji:Auto Threshold[Huang2]"
+  relation: same
+  metric: threshold value, on 8-bit and 16-bit synthetic images, both polarities
+  tolerance: 0
+  kind: test
+  source: https://github.com/scijava/scijava/blob/scijava-ops-image/fiji-plugin-ops/scijava-ops-image/src/test/java/org/scijava/ops/image/threshold/AutoThresholdParityTest.java
+  checked: scijava-ops-image 2.0.0-SNAPSHOT against Auto_Threshold 1.18.1-SNAPSHOT and ImageJ 1.54p
+
+- algorithm: isodata#imagej-default
+  subject: "scijava-ops:threshold.ij1@ApplyThresholdMethod$IJ1"
+  reference: "fiji:Auto Threshold[Default]"
+  relation: same
+  metric: threshold value, on 8-bit and 16-bit synthetic images, both polarities
+  tolerance: 0
+  kind: test
+  source: https://github.com/scijava/scijava/blob/scijava-ops-image/fiji-plugin-ops/scijava-ops-image/src/test/java/org/scijava/ops/image/threshold/AutoThresholdParityTest.java
+  checked: scijava-ops-image 2.0.0-SNAPSHOT against Auto_Threshold 1.18.1-SNAPSHOT and ImageJ 1.54p
+
+- algorithm: kuwahara
+  subject: "scijava-ops:filter.kuwahara@DefaultKuwahara"
+  reference: "fiji:Kuwahara Filter"
+  relation: same
+  metric: output rounded to 8 bits, at least 2 pixels from the border (border handling differs)
+  tolerance: 0
+  kind: test
+  source: https://github.com/scijava/scijava/blob/scijava-ops-image/fiji-plugin-ops/scijava-ops-image/src/test/java/org/scijava/ops/image/filter/kuwahara/DefaultKuwaharaTest.java
+  checked: scijava-ops-image 2.0.0-SNAPSHOT against Kuwahara_Filter 2.0.1

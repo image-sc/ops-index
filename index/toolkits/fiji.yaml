@@ -1,0 +1,40 @@
+id: fiji
+name: Fiji plugins
+language: Java
+license: various (see each plugin)
+url: https://fiji.sc
+source: https://github.com/fiji
+paradigm: [command, flag]
+adapter: fiji
+notes: Plugins distributed with Fiji, each with its own repository and license.
+hints:
+  plugins:
+    - {repo: fiji/Auto_Threshold, ref: Auto_Threshold-1.18.0}
+    - {repo: fiji/Kuwahara_Filter, ref: Kuwahara_Filter-2.0.1}
+    - {repo: fiji/Linear_Kuwahara, ref: Linear_Kuwahara-2.0.1}
+  boilerplate: [auto, threshold, method, filter]
+  scope: ['Auto Threshold[*]', 'Kuwahara Filter', 'Linear Kuwahara']
+  rules:
+    - pattern: 'Auto Threshold\[(?P<name>\w+)\]'
+      algorithm: '{name}'
+      contract: mask
+  overrides:
+    - symbol: 'Auto Threshold[Default]'
+      algorithm: isodata#imagej-default
+      contract: mask
+    - symbol: 'Auto Threshold[Otsu]'
+      algorithm: otsu
+      contract: mask
+      notes: GPL-3.0. By Gabriel Landini.
+      example: |
+        // ImageJ macro
+        run("Blobs (25K)");
+        run("Auto Threshold", "method=Otsu white");
+    - symbol: 'Kuwahara Filter'
+      algorithm: kuwahara
+      contract: filter
+      notes: GPL-2.0-or-later. 2D only.
+    - symbol: 'Linear Kuwahara'
+      algorithm: kuwahara#linear
+      contract: filter
+      notes: GPL-2.0-or-later. By Christian Tischer.

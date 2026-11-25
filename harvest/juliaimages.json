@@ -1,0 +1,1498 @@
+{
+ "toolkit": "juliaimages",
+ "version": "HistogramThresholding@v0.3.1, ImageBinarization@v0.3.1, ImageFiltering@v0.7.12, ImageEdgeDetection@v0.1.7",
+ "source": "package sources on GitHub",
+ "harvested": "2026-11-24",
+ "symbols": [
+  {
+   "id": "HistogramThresholding.Balanced",
+   "name": "Balanced()",
+   "kind": "type",
+   "module": "HistogramThresholding (AbstractThresholdAlgorithm)",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/algorithms/balancedthreshold.jl",
+   "dois": [
+    "10.5220/0001064300700076"
+   ]
+  },
+  {
+   "id": "HistogramThresholding.C()",
+   "name": "C(…)",
+   "kind": "function",
+   "module": "HistogramThresholding",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/algorithms/yen.jl",
+   "dois": []
+  },
+  {
+   "id": "HistogramThresholding.Entropy",
+   "name": "Entropy()",
+   "kind": "type",
+   "module": "HistogramThresholding (AbstractThresholdAlgorithm)",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/algorithms/entropy_thresholding.jl",
+   "dois": [
+    "10.1016/s0734-189x(85)90156-2",
+    "10.1016/s0734-189x%2885%2990156-2"
+   ]
+  },
+  {
+   "id": "HistogramThresholding.H()",
+   "name": "H(…)",
+   "kind": "function",
+   "module": "HistogramThresholding",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/algorithms/entropy_thresholding.jl",
+   "dois": []
+  },
+  {
+   "id": "HistogramThresholding.Intermodes",
+   "name": "Intermodes()",
+   "kind": "type",
+   "module": "HistogramThresholding (AbstractThresholdAlgorithm)",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/algorithms/intermodes.jl",
+   "dois": [
+    "10.1006/cgip.1993.1040"
+   ]
+  },
+  {
+   "id": "HistogramThresholding.J()",
+   "name": "J(…)",
+   "kind": "function",
+   "module": "HistogramThresholding",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/algorithms/minimum_error.jl",
+   "dois": []
+  },
+  {
+   "id": "HistogramThresholding.MinimumError",
+   "name": "MinimumError()",
+   "kind": "type",
+   "module": "HistogramThresholding (AbstractThresholdAlgorithm)",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/algorithms/minimum_error.jl",
+   "dois": [
+    "10.1016/0031-3203(86)90030-0",
+    "10.1016/0031-3203%2886%2990030-0",
+    "10.1016/0167-8655(88)90103-1",
+    "10.1016/0167-8655%2888%2990103-1"
+   ]
+  },
+  {
+   "id": "HistogramThresholding.MinimumIntermodes",
+   "name": "MinimumIntermodes()",
+   "kind": "type",
+   "module": "HistogramThresholding (AbstractThresholdAlgorithm)",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/algorithms/minimum.jl",
+   "dois": [
+    "10.1006/cgip.1993.1040",
+    "10.1111/j.1749-6632.1965.tb11715.x"
+   ]
+  },
+  {
+   "id": "HistogramThresholding.Moments",
+   "name": "Moments()",
+   "kind": "type",
+   "module": "HistogramThresholding (AbstractThresholdAlgorithm)",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/algorithms/moments.jl",
+   "dois": [
+    "10.1016/0734-189x(85)90133-1",
+    "10.1016/0734-189x%2885%2990133-1"
+   ]
+  },
+  {
+   "id": "HistogramThresholding.Otsu",
+   "name": "Otsu()",
+   "kind": "type",
+   "module": "HistogramThresholding (AbstractThresholdAlgorithm)",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/algorithms/otsu.jl",
+   "dois": [
+    "10.1109/tsmc.1979.4310076"
+   ]
+  },
+  {
+   "id": "HistogramThresholding.P_0()",
+   "name": "P_0(…)",
+   "kind": "function",
+   "module": "HistogramThresholding",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/algorithms/minimum_error.jl",
+   "dois": []
+  },
+  {
+   "id": "HistogramThresholding.UnimodalRosin",
+   "name": "UnimodalRosin()",
+   "kind": "type",
+   "module": "HistogramThresholding (AbstractThresholdAlgorithm)",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/algorithms/unimodal.jl",
+   "dois": [
+    "10.1016/s0031-3203(00)00136-9",
+    "10.1016/s0031-3203%2800%2900136-9"
+   ]
+  },
+  {
+   "id": "HistogramThresholding.Yen",
+   "name": "Yen()",
+   "kind": "type",
+   "module": "HistogramThresholding (AbstractThresholdAlgorithm)",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/algorithms/yen.jl",
+   "dois": [
+    "10.1109/83.366472"
+   ]
+  },
+  {
+   "id": "HistogramThresholding.build_histogram()",
+   "name": "build_histogram(…)",
+   "kind": "function",
+   "module": "HistogramThresholding",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/ThresholdAPI/build_histogram.jl",
+   "dois": []
+  },
+  {
+   "id": "HistogramThresholding.compute_auxiliary_values()",
+   "name": "compute_auxiliary_values(…)",
+   "kind": "function",
+   "module": "HistogramThresholding",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/algorithms/moments.jl",
+   "dois": []
+  },
+  {
+   "id": "HistogramThresholding.compute_expectations()",
+   "name": "compute_expectations(…)",
+   "kind": "function",
+   "module": "HistogramThresholding",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/algorithms/minimum_error.jl",
+   "dois": []
+  },
+  {
+   "id": "HistogramThresholding.compute_gray_levels()",
+   "name": "compute_gray_levels(…)",
+   "kind": "function",
+   "module": "HistogramThresholding",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/algorithms/moments.jl",
+   "dois": []
+  },
+  {
+   "id": "HistogramThresholding.compute_moments()",
+   "name": "compute_moments(…)",
+   "kind": "function",
+   "module": "HistogramThresholding",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/algorithms/moments.jl",
+   "dois": []
+  },
+  {
+   "id": "HistogramThresholding.compute_pixel_fractions()",
+   "name": "compute_pixel_fractions(…)",
+   "kind": "function",
+   "module": "HistogramThresholding",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/algorithms/moments.jl",
+   "dois": []
+  },
+  {
+   "id": "HistogramThresholding.count_maxima()",
+   "name": "count_maxima(…)",
+   "kind": "function",
+   "module": "HistogramThresholding",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/common.jl",
+   "dois": []
+  },
+  {
+   "id": "HistogramThresholding.determine_threshold()",
+   "name": "determine_threshold(…)",
+   "kind": "function",
+   "module": "HistogramThresholding",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/algorithms/moments.jl",
+   "dois": []
+  },
+  {
+   "id": "HistogramThresholding.find_maxima_indices()",
+   "name": "find_maxima_indices(…)",
+   "kind": "function",
+   "module": "HistogramThresholding",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/common.jl",
+   "dois": []
+  },
+  {
+   "id": "HistogramThresholding.find_threshold()",
+   "name": "find_threshold(…)",
+   "kind": "function",
+   "module": "HistogramThresholding",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/ThresholdAPI/find_threshold.jl",
+   "dois": []
+  },
+  {
+   "id": "HistogramThresholding.partition_interval()",
+   "name": "partition_interval(…)",
+   "kind": "function",
+   "module": "HistogramThresholding",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/ThresholdAPI/build_histogram.jl",
+   "dois": []
+  },
+  {
+   "id": "HistogramThresholding.preserved_moments()",
+   "name": "preserved_moments(…)",
+   "kind": "function",
+   "module": "HistogramThresholding",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/algorithms/moments.jl",
+   "dois": []
+  },
+  {
+   "id": "HistogramThresholding.rebin()",
+   "name": "rebin(…)",
+   "kind": "function",
+   "module": "HistogramThresholding",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/ThresholdAPI/build_histogram.jl",
+   "dois": []
+  },
+  {
+   "id": "HistogramThresholding.smooth_histogram()",
+   "name": "smooth_histogram(…)",
+   "kind": "function",
+   "module": "HistogramThresholding",
+   "url": "https://github.com/JuliaImages/HistogramThresholding.jl/blob/v0.3.1/src/common.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageBinarization.AdaptiveThreshold",
+   "name": "AdaptiveThreshold()",
+   "kind": "type",
+   "module": "ImageBinarization (AbstractImageBinarizationAlgorithm)",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/algorithms/adaptive_threshold.jl",
+   "dois": [
+    "10.1080/2151237x.2007.10129236"
+   ]
+  },
+  {
+   "id": "ImageBinarization.AdaptiveThreshold()",
+   "name": "AdaptiveThreshold(…)",
+   "kind": "function",
+   "module": "ImageBinarization",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/algorithms/adaptive_threshold.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageBinarization.Niblack",
+   "name": "Niblack()",
+   "kind": "type",
+   "module": "ImageBinarization (AbstractImageBinarizationAlgorithm)",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/algorithms/niblack.jl",
+   "dois": [
+    "10.1016/s0031-3203(99)00055-2"
+   ]
+  },
+  {
+   "id": "ImageBinarization.Niblack()",
+   "name": "Niblack(…)",
+   "kind": "function",
+   "module": "ImageBinarization",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/algorithms/niblack.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageBinarization.Polysegment",
+   "name": "Polysegment()",
+   "kind": "type",
+   "module": "ImageBinarization (AbstractImageBinarizationAlgorithm)",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/algorithms/polysegment.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageBinarization.Sauvola",
+   "name": "Sauvola()",
+   "kind": "type",
+   "module": "ImageBinarization (AbstractImageBinarizationAlgorithm)",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/algorithms/sauvola.jl",
+   "dois": [
+    "10.1016/s0031-3203(99)00055-2",
+    "10.1117/12.767755"
+   ]
+  },
+  {
+   "id": "ImageBinarization.Sauvola()",
+   "name": "Sauvola(…)",
+   "kind": "function",
+   "module": "ImageBinarization",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/algorithms/sauvola.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageBinarization.SingleHistogramThreshold",
+   "name": "SingleHistogramThreshold()",
+   "kind": "type",
+   "module": "ImageBinarization (AbstractImageBinarizationAlgorithm)",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/algorithms/single_histogram_threshold.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageBinarization.T()",
+   "name": "T(…)",
+   "kind": "function",
+   "module": "ImageBinarization",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/algorithms/niblack.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageBinarization.accum()",
+   "name": "accum(…)",
+   "kind": "function",
+   "module": "ImageBinarization",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/integral_image.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageBinarization.binarize()",
+   "name": "binarize(…)",
+   "kind": "function",
+   "module": "ImageBinarization",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/BinarizationAPI/binarize.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageBinarization.binarize[Balanced]",
+   "name": "binarize(img, Balanced())",
+   "kind": "flag",
+   "module": "ImageBinarization",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/BinarizationAPI/binarize.jl",
+   "binding": {
+    "algorithm": "Balanced()"
+   },
+   "dois": [
+    "10.5220/0001064300700076"
+   ]
+  },
+  {
+   "id": "ImageBinarization.binarize[Entropy]",
+   "name": "binarize(img, Entropy())",
+   "kind": "flag",
+   "module": "ImageBinarization",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/BinarizationAPI/binarize.jl",
+   "binding": {
+    "algorithm": "Entropy()"
+   },
+   "dois": [
+    "10.1016/s0734-189x(85)90156-2",
+    "10.1016/s0734-189x%2885%2990156-2"
+   ]
+  },
+  {
+   "id": "ImageBinarization.binarize[Intermodes]",
+   "name": "binarize(img, Intermodes())",
+   "kind": "flag",
+   "module": "ImageBinarization",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/BinarizationAPI/binarize.jl",
+   "binding": {
+    "algorithm": "Intermodes()"
+   },
+   "dois": [
+    "10.1006/cgip.1993.1040"
+   ]
+  },
+  {
+   "id": "ImageBinarization.binarize[MinimumError]",
+   "name": "binarize(img, MinimumError())",
+   "kind": "flag",
+   "module": "ImageBinarization",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/BinarizationAPI/binarize.jl",
+   "binding": {
+    "algorithm": "MinimumError()"
+   },
+   "dois": [
+    "10.1016/0031-3203(86)90030-0",
+    "10.1016/0031-3203%2886%2990030-0",
+    "10.1016/0167-8655(88)90103-1",
+    "10.1016/0167-8655%2888%2990103-1"
+   ]
+  },
+  {
+   "id": "ImageBinarization.binarize[MinimumIntermodes]",
+   "name": "binarize(img, MinimumIntermodes())",
+   "kind": "flag",
+   "module": "ImageBinarization",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/BinarizationAPI/binarize.jl",
+   "binding": {
+    "algorithm": "MinimumIntermodes()"
+   },
+   "dois": [
+    "10.1006/cgip.1993.1040",
+    "10.1111/j.1749-6632.1965.tb11715.x"
+   ]
+  },
+  {
+   "id": "ImageBinarization.binarize[Moments]",
+   "name": "binarize(img, Moments())",
+   "kind": "flag",
+   "module": "ImageBinarization",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/BinarizationAPI/binarize.jl",
+   "binding": {
+    "algorithm": "Moments()"
+   },
+   "dois": [
+    "10.1016/0734-189x(85)90133-1",
+    "10.1016/0734-189x%2885%2990133-1"
+   ]
+  },
+  {
+   "id": "ImageBinarization.binarize[Otsu]",
+   "name": "binarize(img, Otsu())",
+   "kind": "flag",
+   "module": "ImageBinarization",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/BinarizationAPI/binarize.jl",
+   "binding": {
+    "algorithm": "Otsu()"
+   },
+   "dois": [
+    "10.1109/tsmc.1979.4310076"
+   ]
+  },
+  {
+   "id": "ImageBinarization.binarize[UnimodalRosin]",
+   "name": "binarize(img, UnimodalRosin())",
+   "kind": "flag",
+   "module": "ImageBinarization",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/BinarizationAPI/binarize.jl",
+   "binding": {
+    "algorithm": "UnimodalRosin()"
+   },
+   "dois": [
+    "10.1016/s0031-3203(00)00136-9",
+    "10.1016/s0031-3203%2800%2900136-9"
+   ]
+  },
+  {
+   "id": "ImageBinarization.binarize[Yen]",
+   "name": "binarize(img, Yen())",
+   "kind": "flag",
+   "module": "ImageBinarization",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/BinarizationAPI/binarize.jl",
+   "binding": {
+    "algorithm": "Yen()"
+   },
+   "dois": [
+    "10.1109/83.366472"
+   ]
+  },
+  {
+   "id": "ImageBinarization.boxdiff()",
+   "name": "boxdiff(…)",
+   "kind": "function",
+   "module": "ImageBinarization",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/integral_image.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageBinarization.get_window_bounds()",
+   "name": "get_window_bounds(…)",
+   "kind": "function",
+   "module": "ImageBinarization",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/util.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageBinarization.integral_image()",
+   "name": "integral_image(…)",
+   "kind": "function",
+   "module": "ImageBinarization",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/integral_image.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageBinarization.recommend_size()",
+   "name": "recommend_size(…)",
+   "kind": "function",
+   "module": "ImageBinarization",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/deprecations.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageBinarization.μ_in_window()",
+   "name": "μ_in_window(…)",
+   "kind": "function",
+   "module": "ImageBinarization",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/util.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageBinarization.σ_in_window()",
+   "name": "σ_in_window(…)",
+   "kind": "function",
+   "module": "ImageBinarization",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/util.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageBinarization.σ²_in_window()",
+   "name": "σ²_in_window(…)",
+   "kind": "function",
+   "module": "ImageBinarization",
+   "url": "https://github.com/JuliaImages/ImageBinarization.jl/blob/v0.3.1/src/util.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageEdgeDetection.Canny",
+   "name": "Canny()",
+   "kind": "type",
+   "module": "ImageEdgeDetection (AbstractEdgeDetectionAlgorithm)",
+   "url": "https://github.com/JuliaImages/ImageEdgeDetection.jl/blob/v0.1.7/src/algorithms/canny.jl",
+   "dois": [
+    "10.1109/tpami.1986.4767851"
+   ]
+  },
+  {
+   "id": "ImageEdgeDetection.NonmaximaSuppression",
+   "name": "NonmaximaSuppression()",
+   "kind": "type",
+   "module": "ImageEdgeDetection (AbstractEdgeThinningAlgorithm)",
+   "url": "https://github.com/JuliaImages/ImageEdgeDetection.jl/blob/v0.1.7/src/algorithms/nonmaxima_suppression.jl",
+   "dois": [
+    "10.1109/tpami.1986.4767851"
+   ]
+  },
+  {
+   "id": "ImageEdgeDetection.SubpixelNonmaximaSuppression",
+   "name": "SubpixelNonmaximaSuppression()",
+   "kind": "type",
+   "module": "ImageEdgeDetection (AbstractEdgeThinningAlgorithm)",
+   "url": "https://github.com/JuliaImages/ImageEdgeDetection.jl/blob/v0.1.7/src/algorithms/subpixel_nonmaxima_suppression.jl",
+   "dois": [
+    "10.1109/tpami.1986.4767851"
+   ]
+  },
+  {
+   "id": "ImageEdgeDetection.clockwise()",
+   "name": "clockwise(…)",
+   "kind": "function",
+   "module": "ImageEdgeDetection",
+   "url": "https://github.com/JuliaImages/ImageEdgeDetection.jl/blob/v0.1.7/src/algorithms/gradient_orientation.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageEdgeDetection.clockwise_valid_angle()",
+   "name": "clockwise_valid_angle(…)",
+   "kind": "function",
+   "module": "ImageEdgeDetection",
+   "url": "https://github.com/JuliaImages/ImageEdgeDetection.jl/blob/v0.1.7/src/algorithms/gradient_orientation.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageEdgeDetection.detect_edges()",
+   "name": "detect_edges(…)",
+   "kind": "function",
+   "module": "ImageEdgeDetection",
+   "url": "https://github.com/JuliaImages/ImageEdgeDetection.jl/blob/v0.1.7/src/EdgeDetectionAPI/edge_detection.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageEdgeDetection.detect_gradient_orientation()",
+   "name": "detect_gradient_orientation(…)",
+   "kind": "function",
+   "module": "ImageEdgeDetection",
+   "url": "https://github.com/JuliaImages/ImageEdgeDetection.jl/blob/v0.1.7/src/algorithms/gradient_orientation.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageEdgeDetection.detect_subpixel_edges()",
+   "name": "detect_subpixel_edges(…)",
+   "kind": "function",
+   "module": "ImageEdgeDetection",
+   "url": "https://github.com/JuliaImages/ImageEdgeDetection.jl/blob/v0.1.7/src/EdgeDetectionAPI/edge_detection.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageEdgeDetection.thin_edges()",
+   "name": "thin_edges(…)",
+   "kind": "function",
+   "module": "ImageEdgeDetection",
+   "url": "https://github.com/JuliaImages/ImageEdgeDetection.jl/blob/v0.1.7/src/EdgeDetectionAPI/edge_thinning.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageEdgeDetection.thin_subpixel_edges()",
+   "name": "thin_subpixel_edges(…)",
+   "kind": "function",
+   "module": "ImageEdgeDetection",
+   "url": "https://github.com/JuliaImages/ImageEdgeDetection.jl/blob/v0.1.7/src/EdgeDetectionAPI/edge_thinning.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageEdgeDetection.valid_angle()",
+   "name": "valid_angle(…)",
+   "kind": "function",
+   "module": "ImageEdgeDetection",
+   "url": "https://github.com/JuliaImages/ImageEdgeDetection.jl/blob/v0.1.7/src/algorithms/gradient_orientation.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageEdgeDetection.zero_to_2PI()",
+   "name": "zero_to_2PI(…)",
+   "kind": "function",
+   "module": "ImageEdgeDetection",
+   "url": "https://github.com/JuliaImages/ImageEdgeDetection.jl/blob/v0.1.7/src/algorithms/gradient_orientation.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.BlobLoG()",
+   "name": "BlobLoG(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/extrema.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.DoG()",
+   "name": "DoG(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernel.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.Fill()",
+   "name": "Fill(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.IIRGaussian()",
+   "name": "IIRGaussian(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernelfactors.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.Inner()",
+   "name": "Inner(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.Laplacian()",
+   "name": "Laplacian(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernel.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.LoG()",
+   "name": "LoG(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernel.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.NoPad()",
+   "name": "NoPad(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.Pad()",
+   "name": "Pad(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.TriggsSdika()",
+   "name": "TriggsSdika(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernelfactors.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.accumfilter()",
+   "name": "accumfilter(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/utils.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.accumulate_padding()",
+   "name": "accumulate_padding(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.alg_defaults()",
+   "name": "alg_defaults(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/imfilter.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.allocate_buffer()",
+   "name": "allocate_buffer(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/mapwindow.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.allocate_output()",
+   "name": "allocate_output(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.ando3()",
+   "name": "ando3(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernel.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.ando4()",
+   "name": "ando4(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernel.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.ando5()",
+   "name": "ando5(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernel.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.arraytype()",
+   "name": "arraytype(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.bickley()",
+   "name": "bickley(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernel.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.blob_LoG()",
+   "name": "blob_LoG(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/extrema.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.borderinstance()",
+   "name": "borderinstance(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.box()",
+   "name": "box(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernel.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.calculate_padding()",
+   "name": "calculate_padding(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.checkextended()",
+   "name": "checkextended(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/utils.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.clippedinds()",
+   "name": "clippedinds(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/extrema.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.compatible_dimensions()",
+   "name": "compatible_dimensions(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/borderarray.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.compute_output_eltype()",
+   "name": "compute_output_eltype(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/mapwindow.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.compute_output_indices()",
+   "name": "compute_output_indices(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/mapwindow.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.compute_output_range()",
+   "name": "compute_output_range(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/mapwindow.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.convert_border_eltype()",
+   "name": "convert_border_eltype(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/borderarray.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.default_imginds()",
+   "name": "default_imginds(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/mapwindow.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.default_resource()",
+   "name": "default_resource(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/imfilter.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.default_shape()",
+   "name": "default_shape(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/mapwindow.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.default_window()",
+   "name": "default_window(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/extrema.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.doublepadding()",
+   "name": "doublepadding(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.dummyind()",
+   "name": "dummyind(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/utils.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.error_bad_padding_size()",
+   "name": "error_bad_padding_size(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.expand()",
+   "name": "expand(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.extend()",
+   "name": "extend(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.extrema_filter()",
+   "name": "extrema_filter(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/mapwindow.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.factorkernel()",
+   "name": "factorkernel(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/imfilter.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.factorstridedkernel()",
+   "name": "factorstridedkernel(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/imfilter.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.ffteltype()",
+   "name": "ffteltype(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/utils.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.filter_algorithm()",
+   "name": "filter_algorithm(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/imfilter.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.filter_type()",
+   "name": "filter_type(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/imfilter.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.filtfft()",
+   "name": "filtfft(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/imfilter.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.findlocalextrema()",
+   "name": "findlocalextrema(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/extrema.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.firsttype()",
+   "name": "firsttype(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.freqkernel()",
+   "name": "freqkernel(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/utils.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.gabor()",
+   "name": "gabor(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernel.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.gaussian()",
+   "name": "gaussian(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernel.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.getindex_outer_inbounds()",
+   "name": "getindex_outer_inbounds(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/borderarray.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.gradfactors()",
+   "name": "gradfactors(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernelfactors.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.hasfir()",
+   "name": "hasfir(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.hasiir()",
+   "name": "hasiir(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.hi()",
+   "name": "hi(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.iirgt()",
+   "name": "iirgt(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernelfactors.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.imfilter()",
+   "name": "imfilter(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/imfilter.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.imgradients()",
+   "name": "imgradients(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/specialty.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.indexsplit()",
+   "name": "indexsplit(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernelfactors.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.inner()",
+   "name": "inner(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.interior()",
+   "name": "interior(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.iscopy()",
+   "name": "iscopy(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/imfilter.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.isextended()",
+   "name": "isextended(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/specialty.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.isseparable()",
+   "name": "isseparable(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/imfilter.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.iterdims()",
+   "name": "iterdims(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernelfactors.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.kdim()",
+   "name": "kdim(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernelfactors.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.kernelconv()",
+   "name": "kernelconv(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/imfilter.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.kernelfactors()",
+   "name": "kernelfactors(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernelfactors.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.kernelshift()",
+   "name": "kernelshift(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/imfilter.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.kreshape()",
+   "name": "kreshape(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/imfilter.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.laplacian2d()",
+   "name": "laplacian2d(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernel.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.lo()",
+   "name": "lo(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.map_copytail()",
+   "name": "map_copytail(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.mapwindow()",
+   "name": "mapwindow(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/mapwindow.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.maxlen()",
+   "name": "maxlen(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/imfilter.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.modrange()",
+   "name": "modrange(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.moffat()",
+   "name": "moffat(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernel.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.multiLoG()",
+   "name": "multiLoG(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/extrema.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.next_shrink()",
+   "name": "next_shrink(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.nextendeddims()",
+   "name": "nextendeddims(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernelfactors.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.padarray()",
+   "name": "padarray(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.padfft()",
+   "name": "padfft(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.padindex()",
+   "name": "padindex(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.padindices()",
+   "name": "padindices(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.preallocate_solve_ROF_PD()",
+   "name": "preallocate_solve_ROF_PD(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/models.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.prewitt()",
+   "name": "prewitt(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernel.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.product2d()",
+   "name": "product2d(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernel.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.reflect()",
+   "name": "reflect(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernel.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.reflectind()",
+   "name": "reflectind(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernel.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.replace_function()",
+   "name": "replace_function(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/mapwindow.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.resolve_border()",
+   "name": "resolve_border(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/mapwindow.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.resolve_imginds()",
+   "name": "resolve_imginds(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/mapwindow.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.resolve_window()",
+   "name": "resolve_window(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/mapwindow.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.rightΔu()",
+   "name": "rightΔu(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/imfilter.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.safe_for_prod()",
+   "name": "safe_for_prod(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/utils.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.safehead()",
+   "name": "safehead(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/imfilter.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.safetail()",
+   "name": "safetail(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/imfilter.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.scharr()",
+   "name": "scharr(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernel.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.self_offset()",
+   "name": "self_offset(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/mapwindow.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.shrink()",
+   "name": "shrink(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/border.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.signed_type()",
+   "name": "signed_type(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/imfilter.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.sobel()",
+   "name": "sobel(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernel.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.solve_ROF_PD()",
+   "name": "solve_ROF_PD(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/models.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.spacekernel()",
+   "name": "spacekernel(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/utils.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.tempbuffer()",
+   "name": "tempbuffer(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/imfilter.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.tile_allocate()",
+   "name": "tile_allocate(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/imfilter.jl",
+   "dois": []
+  },
+  {
+   "id": "ImageFiltering.validate_gabor()",
+   "name": "validate_gabor(…)",
+   "kind": "function",
+   "module": "ImageFiltering",
+   "url": "https://github.com/JuliaImages/ImageFiltering.jl/blob/v0.7.12/src/kernel.jl",
+   "dois": []
+  }
+ ]
+}

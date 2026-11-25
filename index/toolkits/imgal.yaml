@@ -1,0 +1,21 @@
+id: imgal
+name: imgal
+language: Rust (Python, Java, C)
+license: MIT OR Unlicense
+url: https://github.com/imgal-sc/imgal
+source: https://github.com/imgal-sc/imgal
+paradigm: [function]
+adapter: imgal
+hints:
+  ref: imgal-v0.4.0
+  boilerplate: [threshold, filter, mask, value]
+  scope: ['imgal::threshold::*', 'imgal::filter::*']
+  contracts:
+    threshold.global: value
+  rules:
+    - pattern: 'imgal::threshold::(?P<name>[a-z]+)_mask'
+      algorithm: '{name}'
+      contract: mask
+    - pattern: 'imgal::threshold::(?P<name>[a-z]+)_value'
+      algorithm: '{name}'
+      contract: value

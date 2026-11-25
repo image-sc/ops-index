@@ -1,0 +1,608 @@
+{
+ "toolkit": "scikit-ops",
+ "version": "main",
+ "source": "https://github.com/apposed/scikit-ops/tree/main",
+ "harvested": "2026-11-24",
+ "symbols": [
+  {
+   "id": "skop.ops.deconvolve.richardson_lucy:richardson_lucy",
+   "name": "skop.ops.deconvolve.richardson_lucy:richardson_lucy",
+   "kind": "function",
+   "module": "skop.ops.deconvolve.richardson_lucy",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/deconvolve/richardson_lucy.py#L45",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.deconvolve.richardson_lucy_cupy:richardson_lucy_cupy",
+   "name": "skop.ops.deconvolve.richardson_lucy_cupy:richardson_lucy_cupy",
+   "kind": "function",
+   "module": "skop.ops.deconvolve.richardson_lucy_cupy",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/deconvolve/richardson_lucy_cupy.py#L48",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.detect.fastsam:fastsam",
+   "name": "skop.ops.detect.fastsam:fastsam",
+   "kind": "function",
+   "module": "skop.ops.detect.fastsam",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/detect/fastsam.py#L45",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.detect.object_aware_yolo:object_aware_yolo",
+   "name": "skop.ops.detect.object_aware_yolo:object_aware_yolo",
+   "kind": "function",
+   "module": "skop.ops.detect.object_aware_yolo",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/detect/object_aware_yolo.py#L44",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.detect.yolo:yolo",
+   "name": "skop.ops.detect.yolo:yolo",
+   "kind": "function",
+   "module": "skop.ops.detect.yolo",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/detect/yolo.py#L19",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.edges:difference_of_gaussians",
+   "name": "skop.ops.edges:difference_of_gaussians",
+   "kind": "function",
+   "module": "skop.ops.edges",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/edges.py#L192",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.edges:farid",
+   "name": "skop.ops.edges:farid",
+   "kind": "function",
+   "module": "skop.ops.edges",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/edges.py#L128",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.edges:frangi",
+   "name": "skop.ops.edges:frangi",
+   "kind": "function",
+   "module": "skop.ops.edges",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/edges.py#L267",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.edges:laplace",
+   "name": "skop.ops.edges:laplace",
+   "kind": "function",
+   "module": "skop.ops.edges",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/edges.py#L169",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.edges:meijering",
+   "name": "skop.ops.edges:meijering",
+   "kind": "function",
+   "module": "skop.ops.edges",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/edges.py#L349",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.edges:prewitt",
+   "name": "skop.ops.edges:prewitt",
+   "kind": "function",
+   "module": "skop.ops.edges",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/edges.py#L107",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.edges:roberts",
+   "name": "skop.ops.edges:roberts",
+   "kind": "function",
+   "module": "skop.ops.edges",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/edges.py#L148",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.edges:sato",
+   "name": "skop.ops.edges:sato",
+   "kind": "function",
+   "module": "skop.ops.edges",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/edges.py#L312",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.edges:scharr",
+   "name": "skop.ops.edges:scharr",
+   "kind": "function",
+   "module": "skop.ops.edges",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/edges.py#L85",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.edges:sobel",
+   "name": "skop.ops.edges:sobel",
+   "kind": "function",
+   "module": "skop.ops.edges",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/edges.py#L63",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.edges:unsharp_mask",
+   "name": "skop.ops.edges:unsharp_mask",
+   "kind": "function",
+   "module": "skop.ops.edges",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/edges.py#L230",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.generate:synthetic_nuclei",
+   "name": "skop.ops.generate:synthetic_nuclei",
+   "kind": "function",
+   "module": "skop.ops.generate",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/generate.py#L18",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.kernels.gibson_lanni:gibson_lanni",
+   "name": "skop.ops.kernels.gibson_lanni:gibson_lanni",
+   "kind": "function",
+   "module": "skop.ops.kernels.gibson_lanni",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/kernels/gibson_lanni.py#L38",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.kernels.paraxial:paraxial_otf",
+   "name": "skop.ops.kernels.paraxial:paraxial_otf",
+   "kind": "function",
+   "module": "skop.ops.kernels.paraxial",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/kernels/paraxial.py#L24",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.kernels.paraxial:paraxial_psf",
+   "name": "skop.ops.kernels.paraxial:paraxial_psf",
+   "kind": "function",
+   "module": "skop.ops.kernels.paraxial",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/kernels/paraxial.py#L47",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.kernels.psf:gaussian_psf",
+   "name": "skop.ops.kernels.psf:gaussian_psf",
+   "kind": "function",
+   "module": "skop.ops.kernels.psf",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/kernels/psf.py#L18",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.labels:connect",
+   "name": "skop.ops.labels:connect",
+   "kind": "function",
+   "module": "skop.ops.labels",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/labels.py#L20",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.mask.microsam:microsam_masks",
+   "name": "skop.ops.mask.microsam:microsam_masks",
+   "kind": "function",
+   "module": "skop.ops.mask.microsam",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/mask/microsam.py#L50",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.mask.mobilesam:mobilesam_masks",
+   "name": "skop.ops.mask.mobilesam:mobilesam_masks",
+   "kind": "function",
+   "module": "skop.ops.mask.mobilesam",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/mask/mobilesam.py#L48",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.morphology:black_tophat",
+   "name": "skop.ops.morphology:black_tophat",
+   "kind": "function",
+   "module": "skop.ops.morphology",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/morphology.py#L190",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.morphology:closing",
+   "name": "skop.ops.morphology:closing",
+   "kind": "function",
+   "module": "skop.ops.morphology",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/morphology.py#L130",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.morphology:dilation",
+   "name": "skop.ops.morphology:dilation",
+   "kind": "function",
+   "module": "skop.ops.morphology",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/morphology.py#L75",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.morphology:erosion",
+   "name": "skop.ops.morphology:erosion",
+   "kind": "function",
+   "module": "skop.ops.morphology",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/morphology.py#L48",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.morphology:opening",
+   "name": "skop.ops.morphology:opening",
+   "kind": "function",
+   "module": "skop.ops.morphology",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/morphology.py#L101",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.morphology:white_tophat",
+   "name": "skop.ops.morphology:white_tophat",
+   "kind": "function",
+   "module": "skop.ops.morphology",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/morphology.py#L158",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.normalize:percentile",
+   "name": "skop.ops.normalize:percentile",
+   "kind": "function",
+   "module": "skop.ops.normalize",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/normalize.py#L38",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.prompt.microsam:microsam_embed",
+   "name": "skop.ops.prompt.microsam:microsam_embed",
+   "kind": "function",
+   "module": "skop.ops.prompt.microsam",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/prompt/microsam.py#L96",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.prompt.microsam:microsam_points",
+   "name": "skop.ops.prompt.microsam:microsam_points",
+   "kind": "function",
+   "module": "skop.ops.prompt.microsam",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/prompt/microsam.py#L119",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.segment.cellpose3:cellpose3",
+   "name": "skop.ops.segment.cellpose3:cellpose3",
+   "kind": "function",
+   "module": "skop.ops.segment.cellpose3",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/segment/cellpose3.py#L104",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.segment.cellpose4:cellpose4",
+   "name": "skop.ops.segment.cellpose4:cellpose4",
+   "kind": "function",
+   "module": "skop.ops.segment.cellpose4",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/segment/cellpose4.py#L36",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.segment.instanseg:instanseg",
+   "name": "skop.ops.segment.instanseg:instanseg",
+   "kind": "function",
+   "module": "skop.ops.segment.instanseg",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/segment/instanseg.py#L54",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.segment.microsam:microsam",
+   "name": "skop.ops.segment.microsam:microsam",
+   "kind": "function",
+   "module": "skop.ops.segment.microsam",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/segment/microsam.py#L69",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.segment.stardist2d:stardist2d_custom",
+   "name": "skop.ops.segment.stardist2d:stardist2d_custom",
+   "kind": "function",
+   "module": "skop.ops.segment.stardist2d",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/segment/stardist2d.py#L97",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.segment.stardist2d:stardist2d_fluo",
+   "name": "skop.ops.segment.stardist2d:stardist2d_fluo",
+   "kind": "function",
+   "module": "skop.ops.segment.stardist2d",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/segment/stardist2d.py#L37",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.segment.stardist2d:stardist2d_he",
+   "name": "skop.ops.segment.stardist2d:stardist2d_he",
+   "kind": "function",
+   "module": "skop.ops.segment.stardist2d",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/segment/stardist2d.py#L67",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.segment.starfun3d:segment_nuclei",
+   "name": "skop.ops.segment.starfun3d:segment_nuclei",
+   "kind": "function",
+   "module": "skop.ops.segment.starfun3d",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/segment/starfun3d.py#L46",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.segment.unseg:unseg",
+   "name": "skop.ops.segment.unseg:unseg",
+   "kind": "function",
+   "module": "skop.ops.segment.unseg",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/segment/unseg/__init__.py#L48",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.smooth:bilateral",
+   "name": "skop.ops.smooth:bilateral",
+   "kind": "function",
+   "module": "skop.ops.smooth",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/smooth.py#L231",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.smooth:butterworth",
+   "name": "skop.ops.smooth:butterworth",
+   "kind": "function",
+   "module": "skop.ops.smooth",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/smooth.py#L413",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.smooth:gaussian",
+   "name": "skop.ops.smooth:gaussian",
+   "kind": "function",
+   "module": "skop.ops.smooth",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/smooth.py#L66",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.smooth:kuwahara",
+   "name": "skop.ops.smooth:kuwahara",
+   "kind": "function",
+   "module": "skop.ops.smooth",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/smooth.py#L159",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.smooth:mean",
+   "name": "skop.ops.smooth:mean",
+   "kind": "function",
+   "module": "skop.ops.smooth",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/smooth.py#L133",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.smooth:median",
+   "name": "skop.ops.smooth:median",
+   "kind": "function",
+   "module": "skop.ops.smooth",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/smooth.py#L97",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.smooth:nl_means",
+   "name": "skop.ops.smooth:nl_means",
+   "kind": "function",
+   "module": "skop.ops.smooth",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/smooth.py#L353",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.smooth:tv_chambolle",
+   "name": "skop.ops.smooth:tv_chambolle",
+   "kind": "function",
+   "module": "skop.ops.smooth",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/smooth.py#L269",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.smooth:wavelet",
+   "name": "skop.ops.smooth:wavelet",
+   "kind": "function",
+   "module": "skop.ops.smooth",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/smooth.py#L306",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.threshold:isodata",
+   "name": "skop.ops.threshold:isodata",
+   "kind": "function",
+   "module": "skop.ops.threshold",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/threshold.py#L80",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.threshold:li",
+   "name": "skop.ops.threshold:li",
+   "kind": "function",
+   "module": "skop.ops.threshold",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/threshold.py#L107",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.threshold:mean",
+   "name": "skop.ops.threshold:mean",
+   "kind": "function",
+   "module": "skop.ops.threshold",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/threshold.py#L134",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.threshold:minimum",
+   "name": "skop.ops.threshold:minimum",
+   "kind": "function",
+   "module": "skop.ops.threshold",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/threshold.py#L160",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.threshold:multiotsu",
+   "name": "skop.ops.threshold:multiotsu",
+   "kind": "function",
+   "module": "skop.ops.threshold",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/threshold.py#L243",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.threshold:otsu",
+   "name": "skop.ops.threshold:otsu",
+   "kind": "function",
+   "module": "skop.ops.threshold",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/threshold.py#L52",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.threshold:triangle",
+   "name": "skop.ops.threshold:triangle",
+   "kind": "function",
+   "module": "skop.ops.threshold",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/threshold.py#L188",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.threshold:yen",
+   "name": "skop.ops.threshold:yen",
+   "kind": "function",
+   "module": "skop.ops.threshold",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/threshold.py#L216",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.toy:add",
+   "name": "skop.ops.toy:add",
+   "kind": "function",
+   "module": "skop.ops.toy",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/toy.py#L21",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.toy:find_nothing",
+   "name": "skop.ops.toy:find_nothing",
+   "kind": "function",
+   "module": "skop.ops.toy",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/toy.py#L109",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.toy:probe",
+   "name": "skop.ops.toy:probe",
+   "kind": "function",
+   "module": "skop.ops.toy",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/toy.py#L96",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.toy:quadrants",
+   "name": "skop.ops.toy:quadrants",
+   "kind": "function",
+   "module": "skop.ops.toy",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/toy.py#L64",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.toy:scale",
+   "name": "skop.ops.toy:scale",
+   "kind": "function",
+   "module": "skop.ops.toy",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/toy.py#L32",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.toy:scale_into",
+   "name": "skop.ops.toy:scale_into",
+   "kind": "function",
+   "module": "skop.ops.toy",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/toy.py#L49",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.toy:slow_sum",
+   "name": "skop.ops.toy:slow_sum",
+   "kind": "function",
+   "module": "skop.ops.toy",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/toy.py#L82",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.train.cellpose3:train_cellpose3",
+   "name": "skop.ops.train.cellpose3:train_cellpose3",
+   "kind": "function",
+   "module": "skop.ops.train.cellpose3",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/train/cellpose3.py#L31",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.train.cellpose4:train_cellpose4",
+   "name": "skop.ops.train.cellpose4:train_cellpose4",
+   "kind": "function",
+   "module": "skop.ops.train.cellpose4",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/train/cellpose4.py#L29",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.train.microsam:train_microsam",
+   "name": "skop.ops.train.microsam:train_microsam",
+   "kind": "function",
+   "module": "skop.ops.train.microsam",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/train/microsam.py#L80",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.train.stardist2d:receptive_field_stardist2d",
+   "name": "skop.ops.train.stardist2d:receptive_field_stardist2d",
+   "kind": "function",
+   "module": "skop.ops.train.stardist2d",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/train/stardist2d.py#L331",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.train.stardist2d:train_stardist2d",
+   "name": "skop.ops.train.stardist2d:train_stardist2d",
+   "kind": "function",
+   "module": "skop.ops.train.stardist2d",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/train/stardist2d.py#L45",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.train.yolo:train_yolo",
+   "name": "skop.ops.train.yolo:train_yolo",
+   "kind": "function",
+   "module": "skop.ops.train.yolo",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/train/yolo.py#L81",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.workflows.deconvolve.with_psf:deconvolve_with_psf",
+   "name": "skop.ops.workflows.deconvolve.with_psf:deconvolve_with_psf",
+   "kind": "function",
+   "module": "skop.ops.workflows.deconvolve.with_psf",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/workflows/deconvolve/with_psf.py#L57",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.workflows.mask.detect_then_mask:detect_then_mask",
+   "name": "skop.ops.workflows.mask.detect_then_mask:detect_then_mask",
+   "kind": "function",
+   "module": "skop.ops.workflows.mask.detect_then_mask",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/workflows/mask/detect_then_mask.py#L57",
+   "dois": []
+  },
+  {
+   "id": "skop.ops.workflows.segment.connect_2d_in_3d:connect_2d_in_3d",
+   "name": "skop.ops.workflows.segment.connect_2d_in_3d:connect_2d_in_3d",
+   "kind": "function",
+   "module": "skop.ops.workflows.segment.connect_2d_in_3d",
+   "url": "https://github.com/apposed/scikit-ops/blob/main/src/skop/ops/workflows/segment/connect_2d_in_3d.py#L79",
+   "dois": []
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+id: juliaimages
+name: JuliaImages
+language: Julia
+license: MIT
+url: https://juliaimages.org
+source: https://github.com/JuliaImages
+paradigm: [dispatch]
+adapter: juliaimages
+notes: >-
+  An algorithm is a value passed to a generic function:
+  binarize(img, Otsu()) for a mask, find_threshold(hist, edges, Otsu()) for a
+  value.
+hints:
+  packages:
+    - {repo: JuliaImages/HistogramThresholding.jl, ref: v0.3.1}
+    - {repo: JuliaImages/ImageBinarization.jl, ref: v0.3.1}
+    - {repo: JuliaImages/ImageFiltering.jl, ref: v0.7.12}
+    - {repo: JuliaImages/ImageEdgeDetection.jl, ref: v0.1.7}
+  boilerplate: [binarize, img]
+  scope:
+    - 're:HistogramThresholding\.[A-Z]\w*'
+    - 're:ImageBinarization\.[A-Z]\w*'
+    - 'ImageBinarization.binarize[*'
+    - 'ImageEdgeDetection.Canny'
+    - 'ImageFiltering.gaussian()'
+    - 'ImageFiltering.IIRGaussian()'
+  contracts:
+    threshold.global: value-from-histogram
+    edges: edge-map
+  rules:
+    - pattern: 'HistogramThresholding\.(?P<name>[A-Z]\w+)'
+      algorithm: '{name}'
+      contract: value-from-histogram
+    - pattern: 'ImageBinarization\.binarize\[(?P<name>\w+)\]'
+      algorithm: '{name}'
+      contract: mask
+  exclude:
+    - symbol: 're:ImageBinarization\.(AdaptiveThreshold|Niblack|Sauvola)'
+      reason: Local thresholding is not yet indexed.
+    - symbol: ImageBinarization.SingleHistogramThreshold
+      reason: The wrapper that lets binarize take any HistogramThresholding algorithm; listed as binarize[…].
+    - symbol: ImageBinarization.Polysegment
+      reason: Polynomial segmentation is not yet indexed.

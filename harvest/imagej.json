@@ -1,0 +1,3078 @@
+{
+ "toolkit": "imagej",
+ "version": "v1.54r",
+ "source": "https://github.com/imagej/ImageJ/tree/v1.54r",
+ "harvested": "2026-11-24",
+ "symbols": [
+  {
+   "id": "AutoThresholder.getThreshold[Default]",
+   "name": "AutoThresholder.getThreshold(Method.Default, histogram)",
+   "kind": "flag",
+   "module": "ij.process.AutoThresholder",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/process/AutoThresholder.html",
+   "binding": {
+    "method": "Default"
+   },
+   "dois": []
+  },
+  {
+   "id": "AutoThresholder.getThreshold[Huang]",
+   "name": "AutoThresholder.getThreshold(Method.Huang, histogram)",
+   "kind": "flag",
+   "module": "ij.process.AutoThresholder",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/process/AutoThresholder.html",
+   "binding": {
+    "method": "Huang"
+   },
+   "dois": []
+  },
+  {
+   "id": "AutoThresholder.getThreshold[IJ_IsoData]",
+   "name": "AutoThresholder.getThreshold(Method.IJ_IsoData, histogram)",
+   "kind": "flag",
+   "module": "ij.process.AutoThresholder",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/process/AutoThresholder.html",
+   "binding": {
+    "method": "IJ_IsoData"
+   },
+   "dois": []
+  },
+  {
+   "id": "AutoThresholder.getThreshold[Intermodes]",
+   "name": "AutoThresholder.getThreshold(Method.Intermodes, histogram)",
+   "kind": "flag",
+   "module": "ij.process.AutoThresholder",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/process/AutoThresholder.html",
+   "binding": {
+    "method": "Intermodes"
+   },
+   "dois": []
+  },
+  {
+   "id": "AutoThresholder.getThreshold[IsoData]",
+   "name": "AutoThresholder.getThreshold(Method.IsoData, histogram)",
+   "kind": "flag",
+   "module": "ij.process.AutoThresholder",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/process/AutoThresholder.html",
+   "binding": {
+    "method": "IsoData"
+   },
+   "dois": []
+  },
+  {
+   "id": "AutoThresholder.getThreshold[Li]",
+   "name": "AutoThresholder.getThreshold(Method.Li, histogram)",
+   "kind": "flag",
+   "module": "ij.process.AutoThresholder",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/process/AutoThresholder.html",
+   "binding": {
+    "method": "Li"
+   },
+   "dois": []
+  },
+  {
+   "id": "AutoThresholder.getThreshold[MaxEntropy]",
+   "name": "AutoThresholder.getThreshold(Method.MaxEntropy, histogram)",
+   "kind": "flag",
+   "module": "ij.process.AutoThresholder",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/process/AutoThresholder.html",
+   "binding": {
+    "method": "MaxEntropy"
+   },
+   "dois": []
+  },
+  {
+   "id": "AutoThresholder.getThreshold[Mean]",
+   "name": "AutoThresholder.getThreshold(Method.Mean, histogram)",
+   "kind": "flag",
+   "module": "ij.process.AutoThresholder",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/process/AutoThresholder.html",
+   "binding": {
+    "method": "Mean"
+   },
+   "dois": []
+  },
+  {
+   "id": "AutoThresholder.getThreshold[MinError]",
+   "name": "AutoThresholder.getThreshold(Method.MinError, histogram)",
+   "kind": "flag",
+   "module": "ij.process.AutoThresholder",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/process/AutoThresholder.html",
+   "binding": {
+    "method": "MinError"
+   },
+   "dois": []
+  },
+  {
+   "id": "AutoThresholder.getThreshold[Minimum]",
+   "name": "AutoThresholder.getThreshold(Method.Minimum, histogram)",
+   "kind": "flag",
+   "module": "ij.process.AutoThresholder",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/process/AutoThresholder.html",
+   "binding": {
+    "method": "Minimum"
+   },
+   "dois": []
+  },
+  {
+   "id": "AutoThresholder.getThreshold[Moments]",
+   "name": "AutoThresholder.getThreshold(Method.Moments, histogram)",
+   "kind": "flag",
+   "module": "ij.process.AutoThresholder",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/process/AutoThresholder.html",
+   "binding": {
+    "method": "Moments"
+   },
+   "dois": []
+  },
+  {
+   "id": "AutoThresholder.getThreshold[Otsu]",
+   "name": "AutoThresholder.getThreshold(Method.Otsu, histogram)",
+   "kind": "flag",
+   "module": "ij.process.AutoThresholder",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/process/AutoThresholder.html",
+   "binding": {
+    "method": "Otsu"
+   },
+   "dois": []
+  },
+  {
+   "id": "AutoThresholder.getThreshold[Percentile]",
+   "name": "AutoThresholder.getThreshold(Method.Percentile, histogram)",
+   "kind": "flag",
+   "module": "ij.process.AutoThresholder",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/process/AutoThresholder.html",
+   "binding": {
+    "method": "Percentile"
+   },
+   "dois": []
+  },
+  {
+   "id": "AutoThresholder.getThreshold[RenyiEntropy]",
+   "name": "AutoThresholder.getThreshold(Method.RenyiEntropy, histogram)",
+   "kind": "flag",
+   "module": "ij.process.AutoThresholder",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/process/AutoThresholder.html",
+   "binding": {
+    "method": "RenyiEntropy"
+   },
+   "dois": []
+  },
+  {
+   "id": "AutoThresholder.getThreshold[Shanbhag]",
+   "name": "AutoThresholder.getThreshold(Method.Shanbhag, histogram)",
+   "kind": "flag",
+   "module": "ij.process.AutoThresholder",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/process/AutoThresholder.html",
+   "binding": {
+    "method": "Shanbhag"
+   },
+   "dois": []
+  },
+  {
+   "id": "AutoThresholder.getThreshold[Triangle]",
+   "name": "AutoThresholder.getThreshold(Method.Triangle, histogram)",
+   "kind": "flag",
+   "module": "ij.process.AutoThresholder",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/process/AutoThresholder.html",
+   "binding": {
+    "method": "Triangle"
+   },
+   "dois": []
+  },
+  {
+   "id": "AutoThresholder.getThreshold[Yen]",
+   "name": "AutoThresholder.getThreshold(Method.Yen, histogram)",
+   "kind": "flag",
+   "module": "ij.process.AutoThresholder",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/process/AutoThresholder.html",
+   "binding": {
+    "method": "Yen"
+   },
+   "dois": []
+  },
+  {
+   "id": "command:3-3-2 RGB",
+   "name": "3-3-2 RGB (command)",
+   "kind": "command",
+   "module": "ij.plugin.LutLoader",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/LutLoader.html",
+   "dois": []
+  },
+  {
+   "id": "command:3D Project...",
+   "name": "3D Project... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Projector",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Projector.html",
+   "dois": []
+  },
+  {
+   "id": "command:AND...",
+   "name": "AND... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.ImageMath",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/ImageMath.html",
+   "dois": []
+  },
+  {
+   "id": "command:AVI...",
+   "name": "AVI... (command)",
+   "kind": "command",
+   "module": "ij.plugin.AVI_Reader",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/AVI_Reader.html",
+   "dois": []
+  },
+  {
+   "id": "command:AVI... ",
+   "name": "AVI...  (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.AVI_Writer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/AVI_Writer.html",
+   "dois": []
+  },
+  {
+   "id": "command:About This Submenu...",
+   "name": "About This Submenu... (command)",
+   "kind": "command",
+   "module": "ij.plugin.SimpleCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/SimpleCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Abs",
+   "name": "Abs (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.ImageMath",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/ImageMath.html",
+   "dois": []
+  },
+  {
+   "id": "command:Add Image...",
+   "name": "Add Image... (command)",
+   "kind": "command",
+   "module": "ij.plugin.OverlayCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/OverlayCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Add Noise",
+   "name": "Add Noise (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Filters",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Filters.html",
+   "dois": []
+  },
+  {
+   "id": "command:Add Selection...[b]",
+   "name": "Add Selection...[b] (command)",
+   "kind": "command",
+   "module": "ij.plugin.OverlayCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/OverlayCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Add Shortcut by Name... ",
+   "name": "Add Shortcut by Name...  (command)",
+   "kind": "command",
+   "module": "ij.plugin.Hotkeys",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Hotkeys.html",
+   "dois": []
+  },
+  {
+   "id": "command:Add Shortcut... ",
+   "name": "Add Shortcut...  (command)",
+   "kind": "command",
+   "module": "ij.plugin.Hotkeys",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Hotkeys.html",
+   "dois": []
+  },
+  {
+   "id": "command:Add Slice",
+   "name": "Add Slice (command)",
+   "kind": "command",
+   "module": "ij.plugin.StackEditor",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/StackEditor.html",
+   "dois": []
+  },
+  {
+   "id": "command:Add Specified Noise...",
+   "name": "Add Specified Noise... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Filters",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Filters.html",
+   "dois": []
+  },
+  {
+   "id": "command:Add to Manager[t]",
+   "name": "Add to Manager[t] (command)",
+   "kind": "command",
+   "module": "ij.plugin.Selection",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Selection.html",
+   "dois": []
+  },
+  {
+   "id": "command:Add...",
+   "name": "Add... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.ImageMath",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/ImageMath.html",
+   "dois": []
+  },
+  {
+   "id": "command:Analyze Line Graph",
+   "name": "Analyze Line Graph (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.LineGraphAnalyzer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/LineGraphAnalyzer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Animation Options...",
+   "name": "Animation Options... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Animator",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Animator.html",
+   "dois": []
+  },
+  {
+   "id": "command:Appearance...",
+   "name": "Appearance... (command)",
+   "kind": "command",
+   "module": "ij.plugin.AppearanceOptions",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/AppearanceOptions.html",
+   "dois": []
+  },
+  {
+   "id": "command:Apply LUT",
+   "name": "Apply LUT (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.LutApplier",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/LutApplier.html",
+   "dois": []
+  },
+  {
+   "id": "command:Area to Line",
+   "name": "Area to Line (command)",
+   "kind": "command",
+   "module": "ij.plugin.Selection",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Selection.html",
+   "dois": []
+  },
+  {
+   "id": "command:Arrange Channels...",
+   "name": "Arrange Channels... (command)",
+   "kind": "command",
+   "module": "ij.plugin.ChannelArranger",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/ChannelArranger.html",
+   "dois": []
+  },
+  {
+   "id": "command:Arrow Tool...",
+   "name": "Arrow Tool... (command)",
+   "kind": "command",
+   "module": "ij.plugin.ArrowToolOptions",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/ArrowToolOptions.html",
+   "dois": []
+  },
+  {
+   "id": "command:AuPbSn 40",
+   "name": "AuPbSn 40 (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:BMP...",
+   "name": "BMP... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Writer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Writer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Bandpass Filter...",
+   "name": "Bandpass Filter... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.FFTFilter",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/FFTFilter.html",
+   "dois": []
+  },
+  {
+   "id": "command:Bat Cochlea Renderings",
+   "name": "Bat Cochlea Renderings (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Bat Cochlea Volume",
+   "name": "Bat Cochlea Volume (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Benchmark",
+   "name": "Benchmark (command)",
+   "kind": "command",
+   "module": "ij.plugin.Benchmark",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Benchmark.html",
+   "dois": []
+  },
+  {
+   "id": "command:Bin...",
+   "name": "Bin... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Binner",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Binner.html",
+   "dois": []
+  },
+  {
+   "id": "command:Blobs[B]",
+   "name": "Blobs[B] (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Blue",
+   "name": "Blue (command)",
+   "kind": "command",
+   "module": "ij.plugin.LutLoader",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/LutLoader.html",
+   "dois": []
+  },
+  {
+   "id": "command:Boats",
+   "name": "Boats (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Brightness/Contrast...[C]",
+   "name": "Brightness/Contrast...[C] (command)",
+   "kind": "command",
+   "module": "ij.plugin.frame.ContrastAdjuster",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/frame/ContrastAdjuster.html",
+   "dois": []
+  },
+  {
+   "id": "command:CT (16-bit DICOM)",
+   "name": "CT (16-bit DICOM) (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Calibration Bar...",
+   "name": "Calibration Bar... (command)",
+   "kind": "command",
+   "module": "ij.plugin.CalibrationBar",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/CalibrationBar.html",
+   "dois": []
+  },
+  {
+   "id": "command:Canvas Size...",
+   "name": "Canvas Size... (command)",
+   "kind": "command",
+   "module": "ij.plugin.CanvasResizer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/CanvasResizer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Capture Delayed...",
+   "name": "Capture Delayed... (command)",
+   "kind": "command",
+   "module": "ij.plugin.ScreenGrabber",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/ScreenGrabber.html",
+   "dois": []
+  },
+  {
+   "id": "command:Capture Image",
+   "name": "Capture Image (command)",
+   "kind": "command",
+   "module": "ij.plugin.ScreenGrabber",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/ScreenGrabber.html",
+   "dois": []
+  },
+  {
+   "id": "command:Capture Screen[G]",
+   "name": "Capture Screen[G] (command)",
+   "kind": "command",
+   "module": "ij.plugin.ScreenGrabber",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/ScreenGrabber.html",
+   "dois": []
+  },
+  {
+   "id": "command:Cardio (RGB DICOM)",
+   "name": "Cardio (RGB DICOM) (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Cell Colony",
+   "name": "Cell Colony (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Channels Tool...[Z]",
+   "name": "Channels Tool...[Z] (command)",
+   "kind": "command",
+   "module": "ij.plugin.frame.Channels",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/frame/Channels.html",
+   "dois": []
+  },
+  {
+   "id": "command:Close-",
+   "name": "Close- (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Binary",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Binary.html",
+   "dois": []
+  },
+  {
+   "id": "command:Clown",
+   "name": "Clown (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Color Balance...",
+   "name": "Color Balance... (command)",
+   "kind": "command",
+   "module": "ij.plugin.frame.ContrastAdjuster",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/frame/ContrastAdjuster.html",
+   "dois": []
+  },
+  {
+   "id": "command:Color Picker...[K]",
+   "name": "Color Picker...[K] (command)",
+   "kind": "command",
+   "module": "ij.plugin.frame.ColorPicker",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/frame/ColorPicker.html",
+   "dois": []
+  },
+  {
+   "id": "command:Color Threshold...",
+   "name": "Color Threshold... (command)",
+   "kind": "command",
+   "module": "ij.plugin.frame.ColorThresholder",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/frame/ColorThresholder.html",
+   "dois": []
+  },
+  {
+   "id": "command:Colors...",
+   "name": "Colors... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Colors",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Colors.html",
+   "dois": []
+  },
+  {
+   "id": "command:Combine...",
+   "name": "Combine... (command)",
+   "kind": "command",
+   "module": "ij.plugin.StackCombiner",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/StackCombiner.html",
+   "dois": []
+  },
+  {
+   "id": "command:Commands...[L]",
+   "name": "Commands...[L] (command)",
+   "kind": "command",
+   "module": "ij.plugin.frame.Commands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/frame/Commands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Compiler...",
+   "name": "Compiler... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Compiler",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Compiler.html",
+   "dois": []
+  },
+  {
+   "id": "command:Concatenate...",
+   "name": "Concatenate... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Concatenator",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Concatenator.html",
+   "dois": []
+  },
+  {
+   "id": "command:Confocal Series",
+   "name": "Confocal Series (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Control Panel...[U]",
+   "name": "Control Panel...[U] (command)",
+   "kind": "command",
+   "module": "ij.plugin.ControlPanel",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/ControlPanel.html",
+   "dois": []
+  },
+  {
+   "id": "command:Conversions...",
+   "name": "Conversions... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Options",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Options.html",
+   "dois": []
+  },
+  {
+   "id": "command:Convert to Mask",
+   "name": "Convert to Mask (command)",
+   "kind": "command",
+   "module": "ij.plugin.Thresholder",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Thresholder.html",
+   "dois": []
+  },
+  {
+   "id": "command:Convert...",
+   "name": "Convert... (command)",
+   "kind": "command",
+   "module": "ij.plugin.BatchConverter",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/BatchConverter.html",
+   "dois": []
+  },
+  {
+   "id": "command:Convex Hull",
+   "name": "Convex Hull (command)",
+   "kind": "command",
+   "module": "ij.plugin.Selection",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Selection.html",
+   "dois": []
+  },
+  {
+   "id": "command:Convolve...",
+   "name": "Convolve... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Convolver",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Convolver.html",
+   "dois": []
+  },
+  {
+   "id": "command:Coordinates...",
+   "name": "Coordinates... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Coordinates",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Coordinates.html",
+   "dois": []
+  },
+  {
+   "id": "command:Create Mask",
+   "name": "Create Mask (command)",
+   "kind": "command",
+   "module": "ij.plugin.Selection",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Selection.html",
+   "dois": []
+  },
+  {
+   "id": "command:Create Selection",
+   "name": "Create Selection (command)",
+   "kind": "command",
+   "module": "ij.plugin.Selection",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Selection.html",
+   "dois": []
+  },
+  {
+   "id": "command:Curve Fitting...",
+   "name": "Curve Fitting... (command)",
+   "kind": "command",
+   "module": "ij.plugin.frame.Fitter",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/frame/Fitter.html",
+   "dois": []
+  },
+  {
+   "id": "command:Custom Filter...",
+   "name": "Custom Filter... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.FFTCustomFilter",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/FFTCustomFilter.html",
+   "dois": []
+  },
+  {
+   "id": "command:Cyan",
+   "name": "Cyan (command)",
+   "kind": "command",
+   "module": "ij.plugin.LutLoader",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/LutLoader.html",
+   "dois": []
+  },
+  {
+   "id": "command:DICOM...",
+   "name": "DICOM... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Options",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Options.html",
+   "dois": []
+  },
+  {
+   "id": "command:Delete Slice",
+   "name": "Delete Slice (command)",
+   "kind": "command",
+   "module": "ij.plugin.StackEditor",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/StackEditor.html",
+   "dois": []
+  },
+  {
+   "id": "command:Despeckle",
+   "name": "Despeckle (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.RankFilters",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/RankFilters.html",
+   "dois": []
+  },
+  {
+   "id": "command:Dilate",
+   "name": "Dilate (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Binary",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Binary.html",
+   "dois": []
+  },
+  {
+   "id": "command:Display LUTs",
+   "name": "Display LUTs (command)",
+   "kind": "command",
+   "module": "ij.plugin.SimpleCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/SimpleCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Distance Map",
+   "name": "Distance Map (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.EDM",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/EDM.html",
+   "dois": []
+  },
+  {
+   "id": "command:Divide...",
+   "name": "Divide... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.ImageMath",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/ImageMath.html",
+   "dois": []
+  },
+  {
+   "id": "command:Dot Blot",
+   "name": "Dot Blot (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:East",
+   "name": "East (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Shadows",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Shadows.html",
+   "dois": []
+  },
+  {
+   "id": "command:Edit LUT...",
+   "name": "Edit LUT... (command)",
+   "kind": "command",
+   "module": "ij.plugin.LUT_Editor",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/LUT_Editor.html",
+   "dois": []
+  },
+  {
+   "id": "command:Edit...",
+   "name": "Edit... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Compiler",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Compiler.html",
+   "dois": []
+  },
+  {
+   "id": "command:Embryos",
+   "name": "Embryos (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Enlarge...",
+   "name": "Enlarge... (command)",
+   "kind": "command",
+   "module": "ij.plugin.RoiEnlarger",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/RoiEnlarger.html",
+   "dois": []
+  },
+  {
+   "id": "command:Erode",
+   "name": "Erode (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Binary",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Binary.html",
+   "dois": []
+  },
+  {
+   "id": "command:Exp",
+   "name": "Exp (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.ImageMath",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/ImageMath.html",
+   "dois": []
+  },
+  {
+   "id": "command:FD Math...",
+   "name": "FD Math... (command)",
+   "kind": "command",
+   "module": "ij.plugin.FFTMath",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/FFTMath.html",
+   "dois": []
+  },
+  {
+   "id": "command:FFT",
+   "name": "FFT (command)",
+   "kind": "command",
+   "module": "ij.plugin.FFT",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/FFT.html",
+   "dois": []
+  },
+  {
+   "id": "command:FFT Options...",
+   "name": "FFT Options... (command)",
+   "kind": "command",
+   "module": "ij.plugin.FFT",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/FFT.html",
+   "dois": []
+  },
+  {
+   "id": "command:FITS...",
+   "name": "FITS... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Writer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Writer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Fill Holes",
+   "name": "Fill Holes (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Binary",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Binary.html",
+   "dois": []
+  },
+  {
+   "id": "command:Find Commands...[l]",
+   "name": "Find Commands...[l] (command)",
+   "kind": "command",
+   "module": "ij.plugin.CommandFinder",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/CommandFinder.html",
+   "dois": []
+  },
+  {
+   "id": "command:Fire",
+   "name": "Fire (command)",
+   "kind": "command",
+   "module": "ij.plugin.LutLoader",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/LutLoader.html",
+   "dois": []
+  },
+  {
+   "id": "command:Fit Circle",
+   "name": "Fit Circle (command)",
+   "kind": "command",
+   "module": "ij.plugin.Selection",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Selection.html",
+   "dois": []
+  },
+  {
+   "id": "command:Fit Ellipse",
+   "name": "Fit Ellipse (command)",
+   "kind": "command",
+   "module": "ij.plugin.Selection",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Selection.html",
+   "dois": []
+  },
+  {
+   "id": "command:Fit Rectangle",
+   "name": "Fit Rectangle (command)",
+   "kind": "command",
+   "module": "ij.plugin.Selection",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Selection.html",
+   "dois": []
+  },
+  {
+   "id": "command:Fit Spline",
+   "name": "Fit Spline (command)",
+   "kind": "command",
+   "module": "ij.plugin.Selection",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Selection.html",
+   "dois": []
+  },
+  {
+   "id": "command:Flatten[F]",
+   "name": "Flatten[F] (command)",
+   "kind": "command",
+   "module": "ij.plugin.OverlayCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/OverlayCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Flip Horizontally",
+   "name": "Flip Horizontally (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Transformer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Transformer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Flip Vertically",
+   "name": "Flip Vertically (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Transformer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Transformer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Flip Z",
+   "name": "Flip Z (command)",
+   "kind": "command",
+   "module": "ij.plugin.StackReverser",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/StackReverser.html",
+   "dois": []
+  },
+  {
+   "id": "command:Fluorescent Cells",
+   "name": "Fluorescent Cells (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Fly Brain",
+   "name": "Fly Brain (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Fonts...",
+   "name": "Fonts... (command)",
+   "kind": "command",
+   "module": "ij.plugin.SimpleCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/SimpleCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Fractal Box Count...",
+   "name": "Fractal Box Count... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.FractalBoxCounter",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/FractalBoxCounter.html",
+   "dois": []
+  },
+  {
+   "id": "command:Fresh Start",
+   "name": "Fresh Start (command)",
+   "kind": "command",
+   "module": "ij.plugin.Options",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Options.html",
+   "dois": []
+  },
+  {
+   "id": "command:From ROI Manager",
+   "name": "From ROI Manager (command)",
+   "kind": "command",
+   "module": "ij.plugin.OverlayCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/OverlayCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Gamma...",
+   "name": "Gamma... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.ImageMath",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/ImageMath.html",
+   "dois": []
+  },
+  {
+   "id": "command:Gaussian Blur 3D...",
+   "name": "Gaussian Blur 3D... (command)",
+   "kind": "command",
+   "module": "ij.plugin.GaussianBlur3D",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/GaussianBlur3D.html",
+   "dois": []
+  },
+  {
+   "id": "command:Gaussian Blur...",
+   "name": "Gaussian Blur... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.GaussianBlur",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/GaussianBlur.html",
+   "dois": []
+  },
+  {
+   "id": "command:Gel",
+   "name": "Gel (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Gel Analyzer Options...",
+   "name": "Gel Analyzer Options... (command)",
+   "kind": "command",
+   "module": "ij.plugin.GelAnalyzer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/GelAnalyzer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Gif...",
+   "name": "Gif... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Writer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Writer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Grays",
+   "name": "Grays (command)",
+   "kind": "command",
+   "module": "ij.plugin.LutLoader",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/LutLoader.html",
+   "dois": []
+  },
+  {
+   "id": "command:Green",
+   "name": "Green (command)",
+   "kind": "command",
+   "module": "ij.plugin.LutLoader",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/LutLoader.html",
+   "dois": []
+  },
+  {
+   "id": "command:Grid...",
+   "name": "Grid... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Grid",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Grid.html",
+   "dois": []
+  },
+  {
+   "id": "command:Grouped Z Project...",
+   "name": "Grouped Z Project... (command)",
+   "kind": "command",
+   "module": "ij.plugin.GroupedZProjector",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/GroupedZProjector.html",
+   "dois": []
+  },
+  {
+   "id": "command:HeLa Cells (48-bit RGB)",
+   "name": "HeLa Cells (48-bit RGB) (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Hide Overlay",
+   "name": "Hide Overlay (command)",
+   "kind": "command",
+   "module": "ij.plugin.OverlayCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/OverlayCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Hyperstack to Stack",
+   "name": "Hyperstack to Stack (command)",
+   "kind": "command",
+   "module": "ij.plugin.HyperStackConverter",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/HyperStackConverter.html",
+   "dois": []
+  },
+  {
+   "id": "command:Hyperstack...",
+   "name": "Hyperstack... (command)",
+   "kind": "command",
+   "module": "ij.plugin.HyperStackMaker",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/HyperStackMaker.html",
+   "dois": []
+  },
+  {
+   "id": "command:Ice",
+   "name": "Ice (command)",
+   "kind": "command",
+   "module": "ij.plugin.LutLoader",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/LutLoader.html",
+   "dois": []
+  },
+  {
+   "id": "command:Image Sequence...",
+   "name": "Image Sequence... (command)",
+   "kind": "command",
+   "module": "ij.plugin.FolderOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/FolderOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Image Sequence... ",
+   "name": "Image Sequence...  (command)",
+   "kind": "command",
+   "module": "ij.plugin.StackWriter",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/StackWriter.html",
+   "dois": []
+  },
+  {
+   "id": "command:Image to Results",
+   "name": "Image to Results (command)",
+   "kind": "command",
+   "module": "ij.plugin.SimpleCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/SimpleCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Image to Selection...",
+   "name": "Image to Selection... (command)",
+   "kind": "command",
+   "module": "ij.plugin.OverlayCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/OverlayCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Image with Overlay",
+   "name": "Image with Overlay (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Image...[n]",
+   "name": "Image...[n] (command)",
+   "kind": "command",
+   "module": "ij.plugin.Commands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Commands.html",
+   "dois": []
+  },
+  {
+   "id": "command:ImageJ Properties",
+   "name": "ImageJ Properties (command)",
+   "kind": "command",
+   "module": "ij.plugin.JavaProperties",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/JavaProperties.html",
+   "dois": []
+  },
+  {
+   "id": "command:Images to Stack",
+   "name": "Images to Stack (command)",
+   "kind": "command",
+   "module": "ij.plugin.ImagesToStack",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/ImagesToStack.html",
+   "dois": []
+  },
+  {
+   "id": "command:In [+]",
+   "name": "In [+] (command)",
+   "kind": "command",
+   "module": "ij.plugin.Zoom",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Zoom.html",
+   "dois": []
+  },
+  {
+   "id": "command:Input/Output...",
+   "name": "Input/Output... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Options",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Options.html",
+   "dois": []
+  },
+  {
+   "id": "command:Insert...",
+   "name": "Insert... (command)",
+   "kind": "command",
+   "module": "ij.plugin.StackInserter",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/StackInserter.html",
+   "dois": []
+  },
+  {
+   "id": "command:Install...",
+   "name": "Install... (command)",
+   "kind": "command",
+   "module": "ij.plugin.MacroInstaller",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/MacroInstaller.html",
+   "dois": []
+  },
+  {
+   "id": "command:Interactive Interpreter...[j]",
+   "name": "Interactive Interpreter...[j] (command)",
+   "kind": "command",
+   "module": "ij.plugin.SimpleCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/SimpleCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Internal Clipboard",
+   "name": "Internal Clipboard (command)",
+   "kind": "command",
+   "module": "ij.plugin.Clipboard",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Clipboard.html",
+   "dois": []
+  },
+  {
+   "id": "command:Interpolate",
+   "name": "Interpolate (command)",
+   "kind": "command",
+   "module": "ij.plugin.Selection",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Selection.html",
+   "dois": []
+  },
+  {
+   "id": "command:Inverse FFT",
+   "name": "Inverse FFT (command)",
+   "kind": "command",
+   "module": "ij.plugin.FFT",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/FFT.html",
+   "dois": []
+  },
+  {
+   "id": "command:Invert LUT",
+   "name": "Invert LUT (command)",
+   "kind": "command",
+   "module": "ij.plugin.LutLoader",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/LutLoader.html",
+   "dois": []
+  },
+  {
+   "id": "command:Invert LUTs",
+   "name": "Invert LUTs (command)",
+   "kind": "command",
+   "module": "ij.plugin.SimpleCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/SimpleCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:JavaScript",
+   "name": "JavaScript (command)",
+   "kind": "command",
+   "module": "ij.plugin.NewPlugin",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/NewPlugin.html",
+   "dois": []
+  },
+  {
+   "id": "command:Jpeg...",
+   "name": "Jpeg... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Writer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Writer.html",
+   "dois": []
+  },
+  {
+   "id": "command:LUT...",
+   "name": "LUT... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Writer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Writer.html",
+   "dois": []
+  },
+  {
+   "id": "command:LUT... ",
+   "name": "LUT...  (command)",
+   "kind": "command",
+   "module": "ij.plugin.LutLoader",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/LutLoader.html",
+   "dois": []
+  },
+  {
+   "id": "command:Label Peaks",
+   "name": "Label Peaks (command)",
+   "kind": "command",
+   "module": "ij.plugin.GelAnalyzer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/GelAnalyzer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Label...",
+   "name": "Label... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.StackLabeler",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/StackLabeler.html",
+   "dois": []
+  },
+  {
+   "id": "command:Labels...",
+   "name": "Labels... (command)",
+   "kind": "command",
+   "module": "ij.plugin.OverlayLabels",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/OverlayLabels.html",
+   "dois": []
+  },
+  {
+   "id": "command:Leaf",
+   "name": "Leaf (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Line Graph",
+   "name": "Line Graph (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Line Width...",
+   "name": "Line Width... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Options",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Options.html",
+   "dois": []
+  },
+  {
+   "id": "command:Line Width... ",
+   "name": "Line Width...  (command)",
+   "kind": "command",
+   "module": "ij.plugin.frame.LineWidthAdjuster",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/frame/LineWidthAdjuster.html",
+   "dois": []
+  },
+  {
+   "id": "command:Line to Area",
+   "name": "Line to Area (command)",
+   "kind": "command",
+   "module": "ij.plugin.Selection",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Selection.html",
+   "dois": []
+  },
+  {
+   "id": "command:List Commands",
+   "name": "List Commands (command)",
+   "kind": "command",
+   "module": "ij.plugin.Hotkeys",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Hotkeys.html",
+   "dois": []
+  },
+  {
+   "id": "command:List Elements",
+   "name": "List Elements (command)",
+   "kind": "command",
+   "module": "ij.plugin.OverlayCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/OverlayCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:List Shortcuts",
+   "name": "List Shortcuts (command)",
+   "kind": "command",
+   "module": "ij.plugin.CommandLister",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/CommandLister.html",
+   "dois": []
+  },
+  {
+   "id": "command:Log",
+   "name": "Log (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.ImageMath",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/ImageMath.html",
+   "dois": []
+  },
+  {
+   "id": "command:M51 Galaxy (16-bits)",
+   "name": "M51 Galaxy (16-bits) (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:MRI Stack",
+   "name": "MRI Stack (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Macro",
+   "name": "Macro (command)",
+   "kind": "command",
+   "module": "ij.plugin.NewPlugin",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/NewPlugin.html",
+   "dois": []
+  },
+  {
+   "id": "command:Macro Tool",
+   "name": "Macro Tool (command)",
+   "kind": "command",
+   "module": "ij.plugin.NewPlugin",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/NewPlugin.html",
+   "dois": []
+  },
+  {
+   "id": "command:Macro...",
+   "name": "Macro... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.ImageMath",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/ImageMath.html",
+   "dois": []
+  },
+  {
+   "id": "command:Macro... ",
+   "name": "Macro...  (command)",
+   "kind": "command",
+   "module": "ij.plugin.BatchProcessor",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/BatchProcessor.html",
+   "dois": []
+  },
+  {
+   "id": "command:Magenta",
+   "name": "Magenta (command)",
+   "kind": "command",
+   "module": "ij.plugin.LutLoader",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/LutLoader.html",
+   "dois": []
+  },
+  {
+   "id": "command:Magic Montage Tools",
+   "name": "Magic Montage Tools (command)",
+   "kind": "command",
+   "module": "ij.plugin.SimpleCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/SimpleCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Make Band...",
+   "name": "Make Band... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Selection",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Selection.html",
+   "dois": []
+  },
+  {
+   "id": "command:Make Binary",
+   "name": "Make Binary (command)",
+   "kind": "command",
+   "module": "ij.plugin.Thresholder",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Thresholder.html",
+   "dois": []
+  },
+  {
+   "id": "command:Make Circular Selection...",
+   "name": "Make Circular Selection... (command)",
+   "kind": "command",
+   "module": "ij.plugin.CircularRoiMaker",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/CircularRoiMaker.html",
+   "dois": []
+  },
+  {
+   "id": "command:Make Composite",
+   "name": "Make Composite (command)",
+   "kind": "command",
+   "module": "ij.plugin.CompositeConverter",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/CompositeConverter.html",
+   "dois": []
+  },
+  {
+   "id": "command:Make Inverse",
+   "name": "Make Inverse (command)",
+   "kind": "command",
+   "module": "ij.plugin.Selection",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Selection.html",
+   "dois": []
+  },
+  {
+   "id": "command:Make Montage...",
+   "name": "Make Montage... (command)",
+   "kind": "command",
+   "module": "ij.plugin.MontageMaker",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/MontageMaker.html",
+   "dois": []
+  },
+  {
+   "id": "command:Make Subset...",
+   "name": "Make Subset... (command)",
+   "kind": "command",
+   "module": "ij.plugin.SubstackMaker",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/SubstackMaker.html",
+   "dois": []
+  },
+  {
+   "id": "command:Make Substack...",
+   "name": "Make Substack... (command)",
+   "kind": "command",
+   "module": "ij.plugin.SubstackMaker",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/SubstackMaker.html",
+   "dois": []
+  },
+  {
+   "id": "command:Max...",
+   "name": "Max... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.ImageMath",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/ImageMath.html",
+   "dois": []
+  },
+  {
+   "id": "command:Maximize",
+   "name": "Maximize (command)",
+   "kind": "command",
+   "module": "ij.plugin.Zoom",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Zoom.html",
+   "dois": []
+  },
+  {
+   "id": "command:Maximum 3D...",
+   "name": "Maximum 3D... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Filters3D",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Filters3D.html",
+   "dois": []
+  },
+  {
+   "id": "command:Maximum...",
+   "name": "Maximum... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.RankFilters",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/RankFilters.html",
+   "dois": []
+  },
+  {
+   "id": "command:Mean 3D...",
+   "name": "Mean 3D... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Filters3D",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Filters3D.html",
+   "dois": []
+  },
+  {
+   "id": "command:Mean...",
+   "name": "Mean... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.RankFilters",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/RankFilters.html",
+   "dois": []
+  },
+  {
+   "id": "command:Measure Overlay",
+   "name": "Measure Overlay (command)",
+   "kind": "command",
+   "module": "ij.plugin.OverlayCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/OverlayCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Measure Stack...",
+   "name": "Measure Stack... (command)",
+   "kind": "command",
+   "module": "ij.plugin.SimpleCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/SimpleCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Measure...",
+   "name": "Measure... (command)",
+   "kind": "command",
+   "module": "ij.plugin.BatchMeasure",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/BatchMeasure.html",
+   "dois": []
+  },
+  {
+   "id": "command:Median",
+   "name": "Median (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Binary",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Binary.html",
+   "dois": []
+  },
+  {
+   "id": "command:Median 3D...",
+   "name": "Median 3D... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Filters3D",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Filters3D.html",
+   "dois": []
+  },
+  {
+   "id": "command:Median...",
+   "name": "Median... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.RankFilters",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/RankFilters.html",
+   "dois": []
+  },
+  {
+   "id": "command:Memory & Threads...",
+   "name": "Memory & Threads... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Memory",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Memory.html",
+   "dois": []
+  },
+  {
+   "id": "command:Merge Channels...",
+   "name": "Merge Channels... (command)",
+   "kind": "command",
+   "module": "ij.plugin.RGBStackMerge",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/RGBStackMerge.html",
+   "dois": []
+  },
+  {
+   "id": "command:Min...",
+   "name": "Min... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.ImageMath",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/ImageMath.html",
+   "dois": []
+  },
+  {
+   "id": "command:Minimum 3D...",
+   "name": "Minimum 3D... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Filters3D",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Filters3D.html",
+   "dois": []
+  },
+  {
+   "id": "command:Minimum...",
+   "name": "Minimum... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.RankFilters",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/RankFilters.html",
+   "dois": []
+  },
+  {
+   "id": "command:Misc...",
+   "name": "Misc... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Options",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Options.html",
+   "dois": []
+  },
+  {
+   "id": "command:Mitosis (5D stack)",
+   "name": "Mitosis (5D stack) (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Monitor Events...",
+   "name": "Monitor Events... (command)",
+   "kind": "command",
+   "module": "ij.plugin.EventListener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/EventListener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Monitor Memory...",
+   "name": "Monitor Memory... (command)",
+   "kind": "command",
+   "module": "ij.plugin.frame.MemoryMonitor",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/frame/MemoryMonitor.html",
+   "dois": []
+  },
+  {
+   "id": "command:Montage to Stack...",
+   "name": "Montage to Stack... (command)",
+   "kind": "command",
+   "module": "ij.plugin.StackMaker",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/StackMaker.html",
+   "dois": []
+  },
+  {
+   "id": "command:Multiply...",
+   "name": "Multiply... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.ImageMath",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/ImageMath.html",
+   "dois": []
+  },
+  {
+   "id": "command:NaN Background",
+   "name": "NaN Background (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.ImageMath",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/ImageMath.html",
+   "dois": []
+  },
+  {
+   "id": "command:Neuron (5 channels)",
+   "name": "Neuron (5 channels) (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:New Hyperstack...",
+   "name": "New Hyperstack... (command)",
+   "kind": "command",
+   "module": "ij.plugin.HyperStackMaker",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/HyperStackMaker.html",
+   "dois": []
+  },
+  {
+   "id": "command:Next Slice [>]",
+   "name": "Next Slice [>] (command)",
+   "kind": "command",
+   "module": "ij.plugin.Animator",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Animator.html",
+   "dois": []
+  },
+  {
+   "id": "command:Nile Bend",
+   "name": "Nile Bend (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:North",
+   "name": "North (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Shadows",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Shadows.html",
+   "dois": []
+  },
+  {
+   "id": "command:Northeast",
+   "name": "Northeast (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Shadows",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Shadows.html",
+   "dois": []
+  },
+  {
+   "id": "command:Northwest",
+   "name": "Northwest (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Shadows",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Shadows.html",
+   "dois": []
+  },
+  {
+   "id": "command:OR...",
+   "name": "OR... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.ImageMath",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/ImageMath.html",
+   "dois": []
+  },
+  {
+   "id": "command:Open",
+   "name": "Open (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Binary",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Binary.html",
+   "dois": []
+  },
+  {
+   "id": "command:Options...",
+   "name": "Options... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Binary",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Binary.html",
+   "dois": []
+  },
+  {
+   "id": "command:Organ of Corti (4D stack)",
+   "name": "Organ of Corti (4D stack) (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Original Scale[4]",
+   "name": "Original Scale[4] (command)",
+   "kind": "command",
+   "module": "ij.plugin.Zoom",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Zoom.html",
+   "dois": []
+  },
+  {
+   "id": "command:Orthogonal Views[H]",
+   "name": "Orthogonal Views[H] (command)",
+   "kind": "command",
+   "module": "ij.plugin.Orthogonal_Views",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Orthogonal_Views.html",
+   "dois": []
+  },
+  {
+   "id": "command:Out [-]",
+   "name": "Out [-] (command)",
+   "kind": "command",
+   "module": "ij.plugin.Zoom",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Zoom.html",
+   "dois": []
+  },
+  {
+   "id": "command:Outline",
+   "name": "Outline (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Binary",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Binary.html",
+   "dois": []
+  },
+  {
+   "id": "command:Overlay Options...[Y]",
+   "name": "Overlay Options...[Y] (command)",
+   "kind": "command",
+   "module": "ij.plugin.OverlayCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/OverlayCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:PGM...",
+   "name": "PGM... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Writer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Writer.html",
+   "dois": []
+  },
+  {
+   "id": "command:PNG...",
+   "name": "PNG... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Writer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Writer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Particles",
+   "name": "Particles (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Plot Lanes[3]",
+   "name": "Plot Lanes[3] (command)",
+   "kind": "command",
+   "module": "ij.plugin.GelAnalyzer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/GelAnalyzer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Plot XY Profile",
+   "name": "Plot XY Profile (command)",
+   "kind": "command",
+   "module": "ij.plugin.StackPlotter",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/StackPlotter.html",
+   "dois": []
+  },
+  {
+   "id": "command:Plot Z-axis Profile",
+   "name": "Plot Z-axis Profile (command)",
+   "kind": "command",
+   "module": "ij.plugin.ZAxisProfiler",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/ZAxisProfiler.html",
+   "dois": []
+  },
+  {
+   "id": "command:Plots...",
+   "name": "Plots... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Profiler",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Profiler.html",
+   "dois": []
+  },
+  {
+   "id": "command:Plugin",
+   "name": "Plugin (command)",
+   "kind": "command",
+   "module": "ij.plugin.NewPlugin",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/NewPlugin.html",
+   "dois": []
+  },
+  {
+   "id": "command:Plugin Filter",
+   "name": "Plugin Filter (command)",
+   "kind": "command",
+   "module": "ij.plugin.NewPlugin",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/NewPlugin.html",
+   "dois": []
+  },
+  {
+   "id": "command:Plugin Frame",
+   "name": "Plugin Frame (command)",
+   "kind": "command",
+   "module": "ij.plugin.NewPlugin",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/NewPlugin.html",
+   "dois": []
+  },
+  {
+   "id": "command:Plugin Tool",
+   "name": "Plugin Tool (command)",
+   "kind": "command",
+   "module": "ij.plugin.NewPlugin",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/NewPlugin.html",
+   "dois": []
+  },
+  {
+   "id": "command:Point Tool...",
+   "name": "Point Tool... (command)",
+   "kind": "command",
+   "module": "ij.plugin.PointToolOptions",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/PointToolOptions.html",
+   "dois": []
+  },
+  {
+   "id": "command:Previous Slice [<]",
+   "name": "Previous Slice [<] (command)",
+   "kind": "command",
+   "module": "ij.plugin.Animator",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Animator.html",
+   "dois": []
+  },
+  {
+   "id": "command:Properties... [y]",
+   "name": "Properties... [y] (command)",
+   "kind": "command",
+   "module": "ij.plugin.Selection",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Selection.html",
+   "dois": []
+  },
+  {
+   "id": "command:Proxy Settings...",
+   "name": "Proxy Settings... (command)",
+   "kind": "command",
+   "module": "ij.plugin.ProxySettings",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/ProxySettings.html",
+   "dois": []
+  },
+  {
+   "id": "command:ROI Manager...",
+   "name": "ROI Manager... (command)",
+   "kind": "command",
+   "module": "ij.plugin.frame.RoiManager",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/frame/RoiManager.html",
+   "dois": []
+  },
+  {
+   "id": "command:Raw Data...",
+   "name": "Raw Data... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Writer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Writer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Raw...",
+   "name": "Raw... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Raw",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Raw.html",
+   "dois": []
+  },
+  {
+   "id": "command:Re-plot Lanes",
+   "name": "Re-plot Lanes (command)",
+   "kind": "command",
+   "module": "ij.plugin.GelAnalyzer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/GelAnalyzer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Reciprocal",
+   "name": "Reciprocal (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.ImageMath",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/ImageMath.html",
+   "dois": []
+  },
+  {
+   "id": "command:Record...[u]",
+   "name": "Record...[u] (command)",
+   "kind": "command",
+   "module": "ij.plugin.frame.Recorder",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/frame/Recorder.html",
+   "dois": []
+  },
+  {
+   "id": "command:Red",
+   "name": "Red (command)",
+   "kind": "command",
+   "module": "ij.plugin.LutLoader",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/LutLoader.html",
+   "dois": []
+  },
+  {
+   "id": "command:Red/Green",
+   "name": "Red/Green (command)",
+   "kind": "command",
+   "module": "ij.plugin.LutLoader",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/LutLoader.html",
+   "dois": []
+  },
+  {
+   "id": "command:Redisplay Power Spectrum",
+   "name": "Redisplay Power Spectrum (command)",
+   "kind": "command",
+   "module": "ij.plugin.FFT",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/FFT.html",
+   "dois": []
+  },
+  {
+   "id": "command:Reduce Dimensionality...",
+   "name": "Reduce Dimensionality... (command)",
+   "kind": "command",
+   "module": "ij.plugin.HyperStackReducer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/HyperStackReducer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Reduce...",
+   "name": "Reduce... (command)",
+   "kind": "command",
+   "module": "ij.plugin.StackReducer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/StackReducer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Remove NaNs...",
+   "name": "Remove NaNs... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.RankFilters",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/RankFilters.html",
+   "dois": []
+  },
+  {
+   "id": "command:Remove Outliers...",
+   "name": "Remove Outliers... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.RankFilters",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/RankFilters.html",
+   "dois": []
+  },
+  {
+   "id": "command:Remove Overlay",
+   "name": "Remove Overlay (command)",
+   "kind": "command",
+   "module": "ij.plugin.OverlayCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/OverlayCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Remove Shortcut...",
+   "name": "Remove Shortcut... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Hotkeys",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Hotkeys.html",
+   "dois": []
+  },
+  {
+   "id": "command:Remove Slice Labels",
+   "name": "Remove Slice Labels (command)",
+   "kind": "command",
+   "module": "ij.plugin.SimpleCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/SimpleCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Reset",
+   "name": "Reset (command)",
+   "kind": "command",
+   "module": "ij.plugin.GelAnalyzer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/GelAnalyzer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Reset...",
+   "name": "Reset... (command)",
+   "kind": "command",
+   "module": "ij.plugin.SimpleCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/SimpleCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Reset... ",
+   "name": "Reset...  (command)",
+   "kind": "command",
+   "module": "ij.plugin.Options",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Options.html",
+   "dois": []
+  },
+  {
+   "id": "command:Reslice [/]...",
+   "name": "Reslice [/]... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Slicer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Slicer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Restore Selection[E]",
+   "name": "Restore Selection[E] (command)",
+   "kind": "command",
+   "module": "ij.plugin.Selection",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Selection.html",
+   "dois": []
+  },
+  {
+   "id": "command:Results to Image",
+   "name": "Results to Image (command)",
+   "kind": "command",
+   "module": "ij.plugin.SimpleCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/SimpleCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Results...",
+   "name": "Results... (command)",
+   "kind": "command",
+   "module": "ij.plugin.MeasurementsWriter",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/MeasurementsWriter.html",
+   "dois": []
+  },
+  {
+   "id": "command:Results... ",
+   "name": "Results...  (command)",
+   "kind": "command",
+   "module": "ij.plugin.SimpleCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/SimpleCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Reverse",
+   "name": "Reverse (command)",
+   "kind": "command",
+   "module": "ij.plugin.StackReverser",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/StackReverser.html",
+   "dois": []
+  },
+  {
+   "id": "command:Roi Defaults...",
+   "name": "Roi Defaults... (command)",
+   "kind": "command",
+   "module": "ij.gui.RoiDefaultsDialog",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/gui/RoiDefaultsDialog.html",
+   "dois": []
+  },
+  {
+   "id": "command:Rotate 90 Degrees Left",
+   "name": "Rotate 90 Degrees Left (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Transformer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Transformer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Rotate 90 Degrees Right",
+   "name": "Rotate 90 Degrees Right (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Transformer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Transformer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Rotate...",
+   "name": "Rotate... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Selection",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Selection.html",
+   "dois": []
+  },
+  {
+   "id": "command:Rotate... ",
+   "name": "Rotate...  (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Rotator",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Rotator.html",
+   "dois": []
+  },
+  {
+   "id": "command:Rounded Rect Tool...",
+   "name": "Rounded Rect Tool... (command)",
+   "kind": "command",
+   "module": "ij.plugin.RectToolOptions",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/RectToolOptions.html",
+   "dois": []
+  },
+  {
+   "id": "command:Run...",
+   "name": "Run... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Macro_Runner",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Macro_Runner.html",
+   "dois": []
+  },
+  {
+   "id": "command:Salt and Pepper",
+   "name": "Salt and Pepper (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.SaltAndPepper",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/SaltAndPepper.html",
+   "dois": []
+  },
+  {
+   "id": "command:Save XY Coordinates...",
+   "name": "Save XY Coordinates... (command)",
+   "kind": "command",
+   "module": "ij.plugin.XYCoordinates",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/XYCoordinates.html",
+   "dois": []
+  },
+  {
+   "id": "command:Scale Bar...",
+   "name": "Scale Bar... (command)",
+   "kind": "command",
+   "module": "ij.plugin.ScaleBar",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/ScaleBar.html",
+   "dois": []
+  },
+  {
+   "id": "command:Scale to Fit",
+   "name": "Scale to Fit (command)",
+   "kind": "command",
+   "module": "ij.plugin.Zoom",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Zoom.html",
+   "dois": []
+  },
+  {
+   "id": "command:Scale... ",
+   "name": "Scale...  (command)",
+   "kind": "command",
+   "module": "ij.plugin.RoiScaler",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/RoiScaler.html",
+   "dois": []
+  },
+  {
+   "id": "command:Search...",
+   "name": "Search... (command)",
+   "kind": "command",
+   "module": "ij.plugin.SimpleCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/SimpleCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Select All[a]",
+   "name": "Select All[a] (command)",
+   "kind": "command",
+   "module": "ij.plugin.Selection",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Selection.html",
+   "dois": []
+  },
+  {
+   "id": "command:Select First Lane[1]",
+   "name": "Select First Lane[1] (command)",
+   "kind": "command",
+   "module": "ij.plugin.GelAnalyzer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/GelAnalyzer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Select Next Lane[2]",
+   "name": "Select Next Lane[2] (command)",
+   "kind": "command",
+   "module": "ij.plugin.GelAnalyzer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/GelAnalyzer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Select None[A]",
+   "name": "Select None[A] (command)",
+   "kind": "command",
+   "module": "ij.plugin.Selection",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Selection.html",
+   "dois": []
+  },
+  {
+   "id": "command:Selection...",
+   "name": "Selection... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.RoiWriter",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/RoiWriter.html",
+   "dois": []
+  },
+  {
+   "id": "command:Set Label...",
+   "name": "Set Label... (command)",
+   "kind": "command",
+   "module": "ij.plugin.SimpleCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/SimpleCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Set Slice...",
+   "name": "Set Slice... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Animator",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Animator.html",
+   "dois": []
+  },
+  {
+   "id": "command:Set...",
+   "name": "Set... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.ImageMath",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/ImageMath.html",
+   "dois": []
+  },
+  {
+   "id": "command:Set... ",
+   "name": "Set...  (command)",
+   "kind": "command",
+   "module": "ij.plugin.Zoom",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Zoom.html",
+   "dois": []
+  },
+  {
+   "id": "command:Shadows Demo",
+   "name": "Shadows Demo (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Shadows",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Shadows.html",
+   "dois": []
+  },
+  {
+   "id": "command:Show Circular Masks...",
+   "name": "Show Circular Masks... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.RankFilters",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/RankFilters.html",
+   "dois": []
+  },
+  {
+   "id": "command:Show LUT",
+   "name": "Show LUT (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.LutViewer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/LutViewer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Show Overlay",
+   "name": "Show Overlay (command)",
+   "kind": "command",
+   "module": "ij.plugin.OverlayCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/OverlayCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Size...",
+   "name": "Size... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Resizer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Resizer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Skeletonize",
+   "name": "Skeletonize (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Binary",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Binary.html",
+   "dois": []
+  },
+  {
+   "id": "command:South",
+   "name": "South (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Shadows",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Shadows.html",
+   "dois": []
+  },
+  {
+   "id": "command:Southeast",
+   "name": "Southeast (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Shadows",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Shadows.html",
+   "dois": []
+  },
+  {
+   "id": "command:Southwest",
+   "name": "Southwest (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Shadows",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Shadows.html",
+   "dois": []
+  },
+  {
+   "id": "command:Specify...",
+   "name": "Specify... (command)",
+   "kind": "command",
+   "module": "ij.plugin.SpecifyROI",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/SpecifyROI.html",
+   "dois": []
+  },
+  {
+   "id": "command:Spectrum",
+   "name": "Spectrum (command)",
+   "kind": "command",
+   "module": "ij.plugin.LutLoader",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/LutLoader.html",
+   "dois": []
+  },
+  {
+   "id": "command:Split Channels",
+   "name": "Split Channels (command)",
+   "kind": "command",
+   "module": "ij.plugin.ChannelSplitter",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/ChannelSplitter.html",
+   "dois": []
+  },
+  {
+   "id": "command:Square",
+   "name": "Square (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.ImageMath",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/ImageMath.html",
+   "dois": []
+  },
+  {
+   "id": "command:Square Root",
+   "name": "Square Root (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.ImageMath",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/ImageMath.html",
+   "dois": []
+  },
+  {
+   "id": "command:Stack From List...",
+   "name": "Stack From List... (command)",
+   "kind": "command",
+   "module": "ij.plugin.ListVirtualStack",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/ListVirtualStack.html",
+   "dois": []
+  },
+  {
+   "id": "command:Stack to Hyperstack...",
+   "name": "Stack to Hyperstack... (command)",
+   "kind": "command",
+   "module": "ij.plugin.HyperStackConverter",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/HyperStackConverter.html",
+   "dois": []
+  },
+  {
+   "id": "command:Stack to Images",
+   "name": "Stack to Images (command)",
+   "kind": "command",
+   "module": "ij.plugin.StackEditor",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/StackEditor.html",
+   "dois": []
+  },
+  {
+   "id": "command:Stack to RGB",
+   "name": "Stack to RGB (command)",
+   "kind": "command",
+   "module": "ij.plugin.RGBStackConverter",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/RGBStackConverter.html",
+   "dois": []
+  },
+  {
+   "id": "command:Start Animation [\\\\]",
+   "name": "Start Animation [\\\\] (command)",
+   "kind": "command",
+   "module": "ij.plugin.Animator",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Animator.html",
+   "dois": []
+  },
+  {
+   "id": "command:Startup Macros...",
+   "name": "Startup Macros... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Commands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Commands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Startup...",
+   "name": "Startup... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Startup",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Startup.html",
+   "dois": []
+  },
+  {
+   "id": "command:Statistics",
+   "name": "Statistics (command)",
+   "kind": "command",
+   "module": "ij.plugin.Stack_Statistics",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Stack_Statistics.html",
+   "dois": []
+  },
+  {
+   "id": "command:Stop Animation",
+   "name": "Stop Animation (command)",
+   "kind": "command",
+   "module": "ij.plugin.Animator",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Animator.html",
+   "dois": []
+  },
+  {
+   "id": "command:Straighten...",
+   "name": "Straighten... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Straightener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Straightener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Subtract...",
+   "name": "Subtract... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.ImageMath",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/ImageMath.html",
+   "dois": []
+  },
+  {
+   "id": "command:Swap Quadrants",
+   "name": "Swap Quadrants (command)",
+   "kind": "command",
+   "module": "ij.plugin.FFT",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/FFT.html",
+   "dois": []
+  },
+  {
+   "id": "command:Synchronize Windows",
+   "name": "Synchronize Windows (command)",
+   "kind": "command",
+   "module": "ij.plugin.frame.SyncWindows",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/frame/SyncWindows.html",
+   "dois": []
+  },
+  {
+   "id": "command:System Clipboard[V]",
+   "name": "System Clipboard[V] (command)",
+   "kind": "command",
+   "module": "ij.plugin.Clipboard",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Clipboard.html",
+   "dois": []
+  },
+  {
+   "id": "command:T1 Head (16-bits)",
+   "name": "T1 Head (16-bits) (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:T1 Head Renderings",
+   "name": "T1 Head Renderings (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:TEM Filter",
+   "name": "TEM Filter (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:TIFF Virtual Stack...",
+   "name": "TIFF Virtual Stack... (command)",
+   "kind": "command",
+   "module": "ij.plugin.FileInfoVirtualStack",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/FileInfoVirtualStack.html",
+   "dois": []
+  },
+  {
+   "id": "command:Table... ",
+   "name": "Table...  (command)",
+   "kind": "command",
+   "module": "ij.plugin.SimpleCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/SimpleCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Text File... ",
+   "name": "Text File...  (command)",
+   "kind": "command",
+   "module": "ij.plugin.TextFileReader",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/TextFileReader.html",
+   "dois": []
+  },
+  {
+   "id": "command:Text Image...",
+   "name": "Text Image... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Writer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Writer.html",
+   "dois": []
+  },
+  {
+   "id": "command:Text Image... ",
+   "name": "Text Image...  (command)",
+   "kind": "command",
+   "module": "ij.plugin.TextReader",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/TextReader.html",
+   "dois": []
+  },
+  {
+   "id": "command:Text Window...",
+   "name": "Text Window... (command)",
+   "kind": "command",
+   "module": "ij.plugin.NewPlugin",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/NewPlugin.html",
+   "dois": []
+  },
+  {
+   "id": "command:Text Window[N]",
+   "name": "Text Window[N] (command)",
+   "kind": "command",
+   "module": "ij.plugin.NewPlugin",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/NewPlugin.html",
+   "dois": []
+  },
+  {
+   "id": "command:Text...",
+   "name": "Text... (command)",
+   "kind": "command",
+   "module": "ij.plugin.TextWriter",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/TextWriter.html",
+   "dois": []
+  },
+  {
+   "id": "command:Threads",
+   "name": "Threads (command)",
+   "kind": "command",
+   "module": "ij.plugin.ThreadLister",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/ThreadLister.html",
+   "dois": []
+  },
+  {
+   "id": "command:Threshold...[T]",
+   "name": "Threshold...[T] (command)",
+   "kind": "command",
+   "module": "ij.plugin.frame.ThresholdAdjuster",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/frame/ThresholdAdjuster.html",
+   "dois": []
+  },
+  {
+   "id": "command:Tiff...",
+   "name": "Tiff... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Writer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Writer.html",
+   "dois": []
+  },
+  {
+   "id": "command:To Bounding Box",
+   "name": "To Bounding Box (command)",
+   "kind": "command",
+   "module": "ij.plugin.Selection",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Selection.html",
+   "dois": []
+  },
+  {
+   "id": "command:To ROI Manager",
+   "name": "To ROI Manager (command)",
+   "kind": "command",
+   "module": "ij.plugin.OverlayCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/OverlayCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:To Selection",
+   "name": "To Selection (command)",
+   "kind": "command",
+   "module": "ij.plugin.Zoom",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Zoom.html",
+   "dois": []
+  },
+  {
+   "id": "command:Toggle Overlay",
+   "name": "Toggle Overlay (command)",
+   "kind": "command",
+   "module": "ij.plugin.OverlayCommands",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/OverlayCommands.html",
+   "dois": []
+  },
+  {
+   "id": "command:Top Hat...",
+   "name": "Top Hat... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.RankFilters",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/RankFilters.html",
+   "dois": []
+  },
+  {
+   "id": "command:Translate...",
+   "name": "Translate... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Translator",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Translator.html",
+   "dois": []
+  },
+  {
+   "id": "command:Translate... ",
+   "name": "Translate...  (command)",
+   "kind": "command",
+   "module": "ij.plugin.Selection",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Selection.html",
+   "dois": []
+  },
+  {
+   "id": "command:Tree Rings",
+   "name": "Tree Rings (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:URL...",
+   "name": "URL... (command)",
+   "kind": "command",
+   "module": "ij.plugin.URLOpener",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/URLOpener.html",
+   "dois": []
+  },
+  {
+   "id": "command:Ultimate Points",
+   "name": "Ultimate Points (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.EDM",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/EDM.html",
+   "dois": []
+  },
+  {
+   "id": "command:Unsharp Mask...",
+   "name": "Unsharp Mask... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.UnsharpMask",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/UnsharpMask.html",
+   "dois": []
+  },
+  {
+   "id": "command:Variance 3D...",
+   "name": "Variance 3D... (command)",
+   "kind": "command",
+   "module": "ij.plugin.Filters3D",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Filters3D.html",
+   "dois": []
+  },
+  {
+   "id": "command:Variance...",
+   "name": "Variance... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.RankFilters",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/RankFilters.html",
+   "dois": []
+  },
+  {
+   "id": "command:View 100%[5]",
+   "name": "View 100%[5] (command)",
+   "kind": "command",
+   "module": "ij.plugin.Zoom",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/Zoom.html",
+   "dois": []
+  },
+  {
+   "id": "command:Virtual Stack...",
+   "name": "Virtual Stack... (command)",
+   "kind": "command",
+   "module": "ij.plugin.BatchProcessor",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/BatchProcessor.html",
+   "dois": []
+  },
+  {
+   "id": "command:Voronoi",
+   "name": "Voronoi (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.EDM",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/EDM.html",
+   "dois": []
+  },
+  {
+   "id": "command:Wand Tool...",
+   "name": "Wand Tool... (command)",
+   "kind": "command",
+   "module": "ij.plugin.WandToolOptions",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/WandToolOptions.html",
+   "dois": []
+  },
+  {
+   "id": "command:Watershed",
+   "name": "Watershed (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.EDM",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/EDM.html",
+   "dois": []
+  },
+  {
+   "id": "command:West",
+   "name": "West (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Shadows",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Shadows.html",
+   "dois": []
+  },
+  {
+   "id": "command:Window/Level...",
+   "name": "Window/Level... (command)",
+   "kind": "command",
+   "module": "ij.plugin.frame.ContrastAdjuster",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/frame/ContrastAdjuster.html",
+   "dois": []
+  },
+  {
+   "id": "command:XOR...",
+   "name": "XOR... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.ImageMath",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/ImageMath.html",
+   "dois": []
+  },
+  {
+   "id": "command:XY Coordinates...",
+   "name": "XY Coordinates... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.XYWriter",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/XYWriter.html",
+   "dois": []
+  },
+  {
+   "id": "command:XY Coordinates... ",
+   "name": "XY Coordinates...  (command)",
+   "kind": "command",
+   "module": "ij.plugin.XY_Reader",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/XY_Reader.html",
+   "dois": []
+  },
+  {
+   "id": "command:Yellow",
+   "name": "Yellow (command)",
+   "kind": "command",
+   "module": "ij.plugin.LutLoader",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/LutLoader.html",
+   "dois": []
+  },
+  {
+   "id": "command:Z Project...",
+   "name": "Z Project... (command)",
+   "kind": "command",
+   "module": "ij.plugin.ZProjector",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/ZProjector.html",
+   "dois": []
+  },
+  {
+   "id": "command:ZIP...",
+   "name": "ZIP... (command)",
+   "kind": "command",
+   "module": "ij.plugin.filter.Writer",
+   "url": "https://imagej.net/ij/developer/api/ij/ij/plugin/filter/Writer.html",
+   "dois": []
+  },
+  {
+   "id": "setAutoThreshold[Default]",
+   "name": "setAutoThreshold(\"Default\")",
+   "kind": "flag",
+   "module": "macro language",
+   "url": "https://imagej.net/ij/developer/macro/functions.html#setAutoThreshold",
+   "binding": {
+    "method": "Default"
+   },
+   "dois": []
+  },
+  {
+   "id": "setAutoThreshold[Huang]",
+   "name": "setAutoThreshold(\"Huang\")",
+   "kind": "flag",
+   "module": "macro language",
+   "url": "https://imagej.net/ij/developer/macro/functions.html#setAutoThreshold",
+   "binding": {
+    "method": "Huang"
+   },
+   "dois": []
+  },
+  {
+   "id": "setAutoThreshold[IJ_IsoData]",
+   "name": "setAutoThreshold(\"IJ_IsoData\")",
+   "kind": "flag",
+   "module": "macro language",
+   "url": "https://imagej.net/ij/developer/macro/functions.html#setAutoThreshold",
+   "binding": {
+    "method": "IJ_IsoData"
+   },
+   "dois": []
+  },
+  {
+   "id": "setAutoThreshold[Intermodes]",
+   "name": "setAutoThreshold(\"Intermodes\")",
+   "kind": "flag",
+   "module": "macro language",
+   "url": "https://imagej.net/ij/developer/macro/functions.html#setAutoThreshold",
+   "binding": {
+    "method": "Intermodes"
+   },
+   "dois": []
+  },
+  {
+   "id": "setAutoThreshold[IsoData]",
+   "name": "setAutoThreshold(\"IsoData\")",
+   "kind": "flag",
+   "module": "macro language",
+   "url": "https://imagej.net/ij/developer/macro/functions.html#setAutoThreshold",
+   "binding": {
+    "method": "IsoData"
+   },
+   "dois": []
+  },
+  {
+   "id": "setAutoThreshold[Li]",
+   "name": "setAutoThreshold(\"Li\")",
+   "kind": "flag",
+   "module": "macro language",
+   "url": "https://imagej.net/ij/developer/macro/functions.html#setAutoThreshold",
+   "binding": {
+    "method": "Li"
+   },
+   "dois": []
+  },
+  {
+   "id": "setAutoThreshold[MaxEntropy]",
+   "name": "setAutoThreshold(\"MaxEntropy\")",
+   "kind": "flag",
+   "module": "macro language",
+   "url": "https://imagej.net/ij/developer/macro/functions.html#setAutoThreshold",
+   "binding": {
+    "method": "MaxEntropy"
+   },
+   "dois": []
+  },
+  {
+   "id": "setAutoThreshold[Mean]",
+   "name": "setAutoThreshold(\"Mean\")",
+   "kind": "flag",
+   "module": "macro language",
+   "url": "https://imagej.net/ij/developer/macro/functions.html#setAutoThreshold",
+   "binding": {
+    "method": "Mean"
+   },
+   "dois": []
+  },
+  {
+   "id": "setAutoThreshold[MinError]",
+   "name": "setAutoThreshold(\"MinError\")",
+   "kind": "flag",
+   "module": "macro language",
+   "url": "https://imagej.net/ij/developer/macro/functions.html#setAutoThreshold",
+   "binding": {
+    "method": "MinError"
+   },
+   "dois": []
+  },
+  {
+   "id": "setAutoThreshold[Minimum]",
+   "name": "setAutoThreshold(\"Minimum\")",
+   "kind": "flag",
+   "module": "macro language",
+   "url": "https://imagej.net/ij/developer/macro/functions.html#setAutoThreshold",
+   "binding": {
+    "method": "Minimum"
+   },
+   "dois": []
+  },
+  {
+   "id": "setAutoThreshold[Moments]",
+   "name": "setAutoThreshold(\"Moments\")",
+   "kind": "flag",
+   "module": "macro language",
+   "url": "https://imagej.net/ij/developer/macro/functions.html#setAutoThreshold",
+   "binding": {
+    "method": "Moments"
+   },
+   "dois": []
+  },
+  {
+   "id": "setAutoThreshold[Otsu]",
+   "name": "setAutoThreshold(\"Otsu\")",
+   "kind": "flag",
+   "module": "macro language",
+   "url": "https://imagej.net/ij/developer/macro/functions.html#setAutoThreshold",
+   "binding": {
+    "method": "Otsu"
+   },
+   "dois": []
+  },
+  {
+   "id": "setAutoThreshold[Percentile]",
+   "name": "setAutoThreshold(\"Percentile\")",
+   "kind": "flag",
+   "module": "macro language",
+   "url": "https://imagej.net/ij/developer/macro/functions.html#setAutoThreshold",
+   "binding": {
+    "method": "Percentile"
+   },
+   "dois": []
+  },
+  {
+   "id": "setAutoThreshold[RenyiEntropy]",
+   "name": "setAutoThreshold(\"RenyiEntropy\")",
+   "kind": "flag",
+   "module": "macro language",
+   "url": "https://imagej.net/ij/developer/macro/functions.html#setAutoThreshold",
+   "binding": {
+    "method": "RenyiEntropy"
+   },
+   "dois": []
+  },
+  {
+   "id": "setAutoThreshold[Shanbhag]",
+   "name": "setAutoThreshold(\"Shanbhag\")",
+   "kind": "flag",
+   "module": "macro language",
+   "url": "https://imagej.net/ij/developer/macro/functions.html#setAutoThreshold",
+   "binding": {
+    "method": "Shanbhag"
+   },
+   "dois": []
+  },
+  {
+   "id": "setAutoThreshold[Triangle]",
+   "name": "setAutoThreshold(\"Triangle\")",
+   "kind": "flag",
+   "module": "macro language",
+   "url": "https://imagej.net/ij/developer/macro/functions.html#setAutoThreshold",
+   "binding": {
+    "method": "Triangle"
+   },
+   "dois": []
+  },
+  {
+   "id": "setAutoThreshold[Yen]",
+   "name": "setAutoThreshold(\"Yen\")",
+   "kind": "flag",
+   "module": "macro language",
+   "url": "https://imagej.net/ij/developer/macro/functions.html#setAutoThreshold",
+   "binding": {
+    "method": "Yen"
+   },
+   "dois": []
+  }
+ ]
+}

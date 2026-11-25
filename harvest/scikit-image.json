@@ -1,0 +1,737 @@
+{
+ "toolkit": "scikit-image",
+ "version": "0.26.0",
+ "source": "installed package (PyPI)",
+ "harvested": "2026-11-24",
+ "symbols": [
+  {
+   "id": "skimage.feature.blob_dog",
+   "name": "blob_dog",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.blob_dog",
+   "dois": [
+    "10.1023/b:visi.0000029664.99615.94"
+   ]
+  },
+  {
+   "id": "skimage.feature.blob_doh",
+   "name": "blob_doh",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.blob_doh",
+   "dois": []
+  },
+  {
+   "id": "skimage.feature.blob_log",
+   "name": "blob_log",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.blob_log",
+   "dois": []
+  },
+  {
+   "id": "skimage.feature.canny",
+   "name": "canny",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.canny",
+   "dois": [
+    "10.1109/tpami.1986.4767851"
+   ]
+  },
+  {
+   "id": "skimage.feature.corner_fast",
+   "name": "corner_fast",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.corner_fast",
+   "dois": [
+    "10.1007/11744023_34"
+   ]
+  },
+  {
+   "id": "skimage.feature.corner_foerstner",
+   "name": "corner_foerstner",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.corner_foerstner",
+   "dois": []
+  },
+  {
+   "id": "skimage.feature.corner_harris",
+   "name": "corner_harris",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.corner_harris",
+   "dois": []
+  },
+  {
+   "id": "skimage.feature.corner_kitchen_rosenfeld",
+   "name": "corner_kitchen_rosenfeld",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.corner_kitchen_rosenfeld",
+   "dois": [
+    "10.1016/0167-8655(82)90020-4"
+   ]
+  },
+  {
+   "id": "skimage.feature.corner_moravec",
+   "name": "corner_moravec",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.corner_moravec",
+   "dois": []
+  },
+  {
+   "id": "skimage.feature.corner_orientations",
+   "name": "corner_orientations",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.corner_orientations",
+   "dois": []
+  },
+  {
+   "id": "skimage.feature.corner_peaks",
+   "name": "corner_peaks",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.corner_peaks",
+   "dois": []
+  },
+  {
+   "id": "skimage.feature.corner_shi_tomasi",
+   "name": "corner_shi_tomasi",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.corner_shi_tomasi",
+   "dois": []
+  },
+  {
+   "id": "skimage.feature.corner_subpix",
+   "name": "corner_subpix",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.corner_subpix",
+   "dois": []
+  },
+  {
+   "id": "skimage.feature.daisy",
+   "name": "daisy",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.daisy",
+   "dois": []
+  },
+  {
+   "id": "skimage.feature.draw_haar_like_feature",
+   "name": "draw_haar_like_feature",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.draw_haar_like_feature",
+   "dois": []
+  },
+  {
+   "id": "skimage.feature.draw_multiblock_lbp",
+   "name": "draw_multiblock_lbp",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.draw_multiblock_lbp",
+   "dois": [
+    "10.1007/978-3-540-74549-5_2"
+   ]
+  },
+  {
+   "id": "skimage.feature.fisher_vector",
+   "name": "fisher_vector",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.fisher_vector",
+   "dois": []
+  },
+  {
+   "id": "skimage.feature.graycomatrix",
+   "name": "graycomatrix",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.graycomatrix",
+   "dois": [
+    "10.11575/prism/33280",
+    "10.1109/tsmc.1973.4309314"
+   ]
+  },
+  {
+   "id": "skimage.feature.graycoprops",
+   "name": "graycoprops",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.graycoprops",
+   "dois": [
+    "10.11575/prism/33280"
+   ]
+  },
+  {
+   "id": "skimage.feature.haar_like_feature",
+   "name": "haar_like_feature",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.haar_like_feature",
+   "dois": [
+    "10.1109/cvpr.1997.609319",
+    "10.1109/cvpr.2001.990517"
+   ]
+  },
+  {
+   "id": "skimage.feature.haar_like_feature_coord",
+   "name": "haar_like_feature_coord",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.haar_like_feature_coord",
+   "dois": []
+  },
+  {
+   "id": "skimage.feature.hessian_matrix",
+   "name": "hessian_matrix",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.hessian_matrix",
+   "dois": []
+  },
+  {
+   "id": "skimage.feature.hessian_matrix_det",
+   "name": "hessian_matrix_det",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.hessian_matrix_det",
+   "dois": []
+  },
+  {
+   "id": "skimage.feature.hessian_matrix_eigvals",
+   "name": "hessian_matrix_eigvals",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.hessian_matrix_eigvals",
+   "dois": []
+  },
+  {
+   "id": "skimage.feature.hog",
+   "name": "hog",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.hog",
+   "dois": [
+    "10.1109/cvpr.2005.177",
+    "10.1023/b:visi.0000029664.99615.94"
+   ]
+  },
+  {
+   "id": "skimage.feature.learn_gmm",
+   "name": "learn_gmm",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.learn_gmm",
+   "dois": []
+  },
+  {
+   "id": "skimage.feature.local_binary_pattern",
+   "name": "local_binary_pattern",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.local_binary_pattern",
+   "dois": [
+    "10.1109/tpami.2002.1017623",
+    "10.1007/978-3-540-24670-1_36",
+    "10.1109/tpami.2006.244"
+   ]
+  },
+  {
+   "id": "skimage.feature.match_descriptors",
+   "name": "match_descriptors",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.match_descriptors",
+   "dois": []
+  },
+  {
+   "id": "skimage.feature.match_template",
+   "name": "match_template",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.match_template",
+   "dois": [
+    "10.1117/12.421129"
+   ]
+  },
+  {
+   "id": "skimage.feature.multiblock_lbp",
+   "name": "multiblock_lbp",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.multiblock_lbp",
+   "dois": [
+    "10.1007/978-3-540-74549-5_2"
+   ]
+  },
+  {
+   "id": "skimage.feature.multiscale_basic_features",
+   "name": "multiscale_basic_features",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.multiscale_basic_features",
+   "dois": []
+  },
+  {
+   "id": "skimage.feature.peak_local_max",
+   "name": "peak_local_max",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.peak_local_max",
+   "dois": []
+  },
+  {
+   "id": "skimage.feature.plot_matched_features",
+   "name": "plot_matched_features",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.plot_matched_features",
+   "dois": []
+  },
+  {
+   "id": "skimage.feature.shape_index",
+   "name": "shape_index",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.shape_index",
+   "dois": [
+    "10.1016/0262-8856(92)90076-f"
+   ]
+  },
+  {
+   "id": "skimage.feature.structure_tensor",
+   "name": "structure_tensor",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.structure_tensor",
+   "dois": []
+  },
+  {
+   "id": "skimage.feature.structure_tensor_eigenvalues",
+   "name": "structure_tensor_eigenvalues",
+   "kind": "function",
+   "module": "skimage.feature",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.feature.html#skimage.feature.structure_tensor_eigenvalues",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.apply_hysteresis_threshold",
+   "name": "apply_hysteresis_threshold",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.apply_hysteresis_threshold",
+   "dois": [
+    "10.1109/tpami.1986.4767851"
+   ]
+  },
+  {
+   "id": "skimage.filters.butterworth",
+   "name": "butterworth",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.butterworth",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.correlate_sparse",
+   "name": "correlate_sparse",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.correlate_sparse",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.difference_of_gaussians",
+   "name": "difference_of_gaussians",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.difference_of_gaussians",
+   "dois": [
+    "10.1098/rspb.1980.0020"
+   ]
+  },
+  {
+   "id": "skimage.filters.farid",
+   "name": "farid",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.farid",
+   "dois": [
+    "10.1109/tip.2004.823819"
+   ]
+  },
+  {
+   "id": "skimage.filters.farid_h",
+   "name": "farid_h",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.farid_h",
+   "dois": [
+    "10.1109/tip.2004.823819"
+   ]
+  },
+  {
+   "id": "skimage.filters.farid_v",
+   "name": "farid_v",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.farid_v",
+   "dois": [
+    "10.1109/tip.2004.823819"
+   ]
+  },
+  {
+   "id": "skimage.filters.filter_forward",
+   "name": "filter_forward",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.filter_forward",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.filter_inverse",
+   "name": "filter_inverse",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.filter_inverse",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.frangi",
+   "name": "frangi",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.frangi",
+   "dois": [
+    "10.1007/bfb0056195"
+   ]
+  },
+  {
+   "id": "skimage.filters.gabor",
+   "name": "gabor",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.gabor",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.gabor_kernel",
+   "name": "gabor_kernel",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.gabor_kernel",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.gaussian",
+   "name": "gaussian",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.gaussian",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.hessian",
+   "name": "hessian",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.hessian",
+   "dois": [
+    "10.1007/978-3-319-16811-1_40"
+   ]
+  },
+  {
+   "id": "skimage.filters.laplace",
+   "name": "laplace",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.laplace",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.median",
+   "name": "median",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.median",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.meijering",
+   "name": "meijering",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.meijering",
+   "dois": [
+    "10.1002/cyto.a.20022"
+   ]
+  },
+  {
+   "id": "skimage.filters.prewitt",
+   "name": "prewitt",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.prewitt",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.prewitt_h",
+   "name": "prewitt_h",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.prewitt_h",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.prewitt_v",
+   "name": "prewitt_v",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.prewitt_v",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.rank_order",
+   "name": "rank_order",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.rank_order",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.roberts",
+   "name": "roberts",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.roberts",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.roberts_neg_diag",
+   "name": "roberts_neg_diag",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.roberts_neg_diag",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.roberts_pos_diag",
+   "name": "roberts_pos_diag",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.roberts_pos_diag",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.sato",
+   "name": "sato",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.sato",
+   "dois": [
+    "10.1016/s1361-8415(98)80009-1"
+   ]
+  },
+  {
+   "id": "skimage.filters.scharr",
+   "name": "scharr",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.scharr",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.scharr_h",
+   "name": "scharr_h",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.scharr_h",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.scharr_v",
+   "name": "scharr_v",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.scharr_v",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.sobel",
+   "name": "sobel",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.sobel",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.sobel_h",
+   "name": "sobel_h",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.sobel_h",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.sobel_v",
+   "name": "sobel_v",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.sobel_v",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.threshold_isodata",
+   "name": "threshold_isodata",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.threshold_isodata",
+   "dois": [
+    "10.1109/tsmc.1978.4310039",
+    "10.1117/1.1631315"
+   ]
+  },
+  {
+   "id": "skimage.filters.threshold_li",
+   "name": "threshold_li",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.threshold_li",
+   "dois": [
+    "10.1016/0031-3203(93)90115-d",
+    "10.1016/s0167-8655(98)00057-9",
+    "10.1117/1.1631315"
+   ]
+  },
+  {
+   "id": "skimage.filters.threshold_local",
+   "name": "threshold_local",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.threshold_local",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.threshold_mean",
+   "name": "threshold_mean",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.threshold_mean",
+   "dois": [
+    "10.1006/cgip.1993.1040"
+   ]
+  },
+  {
+   "id": "skimage.filters.threshold_minimum",
+   "name": "threshold_minimum",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.threshold_minimum",
+   "dois": [
+    "10.1111/j.1749-6632.1965.tb11715.x"
+   ]
+  },
+  {
+   "id": "skimage.filters.threshold_multiotsu",
+   "name": "threshold_multiotsu",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.threshold_multiotsu",
+   "dois": [
+    "10.6688/jise.2001.17.5.1"
+   ]
+  },
+  {
+   "id": "skimage.filters.threshold_niblack",
+   "name": "threshold_niblack",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.threshold_niblack",
+   "dois": [
+    "10.1080/2151237x.2007.10129236"
+   ]
+  },
+  {
+   "id": "skimage.filters.threshold_otsu",
+   "name": "threshold_otsu",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.threshold_otsu",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.threshold_sauvola",
+   "name": "threshold_sauvola",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.threshold_sauvola",
+   "dois": [
+    "10.1016/s0031-3203(99)00055-2"
+   ]
+  },
+  {
+   "id": "skimage.filters.threshold_triangle",
+   "name": "threshold_triangle",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.threshold_triangle",
+   "dois": [
+    "10.1177/25.7.70454"
+   ]
+  },
+  {
+   "id": "skimage.filters.threshold_yen",
+   "name": "threshold_yen",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.threshold_yen",
+   "dois": [
+    "10.1109/83.366472",
+    "10.1117/1.1631315"
+   ]
+  },
+  {
+   "id": "skimage.filters.try_all_threshold",
+   "name": "try_all_threshold",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.try_all_threshold",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.unsharp_mask",
+   "name": "unsharp_mask",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.unsharp_mask",
+   "dois": [
+    "10.1002/9781119994398"
+   ]
+  },
+  {
+   "id": "skimage.filters.wiener",
+   "name": "wiener",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.wiener",
+   "dois": []
+  },
+  {
+   "id": "skimage.filters.window",
+   "name": "window",
+   "kind": "function",
+   "module": "skimage.filters",
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html#skimage.filters.window",
+   "dois": []
+  }
+ ]
+}

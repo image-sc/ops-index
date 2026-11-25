@@ -1,0 +1,25 @@
+id: scipy
+name: scipy.ndimage
+language: Python
+license: BSD-3-Clause
+url: https://docs.scipy.org/doc/scipy/reference/ndimage.html
+source: https://github.com/scipy/scipy
+paradigm: [function]
+adapter: scipy_ndimage
+notes: >-
+  scipy.ndimage supplies low-level n-dimensional filters, which scikit-image
+  and others build on. It has no thresholding or edge detection beyond
+  derivative filters.
+hints:
+  boilerplate: [scipy, ndimage, filter]
+  scope: [scipy.ndimage.gaussian_filter, scipy.ndimage.gaussian_filter1d]
+  overrides:
+    - symbol: scipy.ndimage.gaussian_filter
+      notes: Truncates the kernel at 4σ by default; mirror-reflects at borders (mode="reflect").
+      example: |
+        import numpy as np
+        from scipy import ndimage
+        blurred = ndimage.gaussian_filter(np.random.rand(64, 64), sigma=2)
+  exclude:
+    - symbol: scipy.ndimage.gaussian_filter1d
+      reason: One axis of gaussian_filter; listed under it.

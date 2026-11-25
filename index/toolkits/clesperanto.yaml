@@ -1,0 +1,21 @@
+id: clesperanto
+name: clEsperanto (CLIJ2)
+language: OpenCL (Python, Java, Fiji, napari)
+license: BSD-3-Clause
+url: https://clesperanto.net
+source: https://github.com/clEsperanto/pyclesperanto
+paradigm: [function]
+adapter: clesperanto
+notes: >-
+  GPU-accelerated. Harvested from pyclesperanto; CLIJ2 offers the same
+  operations in Fiji.
+hints:
+  boilerplate: [pyclesperanto, threshold, filter, blur]
+  scope: ['pyclesperanto.threshold_*', pyclesperanto.gaussian_blur, pyclesperanto.kuwahara_filter]
+  contracts:
+    threshold.global: mask
+    smooth: filter
+  rules:
+    - pattern: 'pyclesperanto\.threshold_(?P<name>[a-z]+)'
+      algorithm: '{name}'
+      contract: mask

@@ -1,0 +1,792 @@
+{
+ "toolkit": "imgal",
+ "version": "imgal-v0.4.0",
+ "source": "https://github.com/imgal-sc/imgal/tree/imgal-v0.4.0",
+ "harvested": "2026-11-24",
+ "symbols": [
+  {
+   "id": "imgal::colocalization::pearson_roi_coloc",
+   "name": "colocalization::pearson_roi_coloc",
+   "kind": "function",
+   "module": "imgal::colocalization",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/colocalization/roi_coloc.rs#L41",
+   "dois": []
+  },
+  {
+   "id": "imgal::colocalization::saca_2d",
+   "name": "colocalization::saca_2d",
+   "kind": "function",
+   "module": "imgal::colocalization",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/colocalization/saca.rs#L54",
+   "dois": [
+    "10.1109/tip.2019.2909194"
+   ]
+  },
+  {
+   "id": "imgal::colocalization::saca_3d",
+   "name": "colocalization::saca_3d",
+   "kind": "function",
+   "module": "imgal::colocalization",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/colocalization/saca.rs#L177",
+   "dois": [
+    "10.1109/tip.2019.2909194"
+   ]
+  },
+  {
+   "id": "imgal::colocalization::saca_significance_mask",
+   "name": "colocalization::saca_significance_mask",
+   "kind": "function",
+   "module": "imgal::colocalization",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/colocalization/saca.rs#L286",
+   "dois": [
+    "10.1109/tip.2019.2909194"
+   ]
+  },
+  {
+   "id": "imgal::copy::copy_into",
+   "name": "copy::copy_into",
+   "kind": "function",
+   "module": "imgal::copy",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/copy/duplicate.rs#L26",
+   "dois": []
+  },
+  {
+   "id": "imgal::copy::copy_into_flat",
+   "name": "copy::copy_into_flat",
+   "kind": "function",
+   "module": "imgal::copy",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/copy/duplicate.rs#L70",
+   "dois": []
+  },
+  {
+   "id": "imgal::copy::duplicate",
+   "name": "copy::duplicate",
+   "kind": "function",
+   "module": "imgal::copy",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/copy/duplicate.rs#L124",
+   "dois": []
+  },
+  {
+   "id": "imgal::distribution::inverse_normal_cdf",
+   "name": "distribution::inverse_normal_cdf",
+   "kind": "function",
+   "module": "imgal::distribution",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/distribution/cdf.rs#L61",
+   "dois": []
+  },
+  {
+   "id": "imgal::distribution::normalized_gaussian",
+   "name": "distribution::normalized_gaussian",
+   "kind": "function",
+   "module": "imgal::distribution",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/distribution/gaussian.rs#L41",
+   "dois": []
+  },
+  {
+   "id": "imgal::filter::fft_convolve_1d",
+   "name": "filter::fft_convolve_1d",
+   "kind": "function",
+   "module": "imgal::filter",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/filter/convolve.rs#L32",
+   "dois": []
+  },
+  {
+   "id": "imgal::filter::fft_deconvolve_1d",
+   "name": "filter::fft_deconvolve_1d",
+   "kind": "function",
+   "module": "imgal::filter",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/filter/convolve.rs#L111",
+   "dois": []
+  },
+  {
+   "id": "imgal::image::histogram",
+   "name": "image::histogram",
+   "kind": "function",
+   "module": "imgal::image",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/image/histogram.rs#L31",
+   "dois": []
+  },
+  {
+   "id": "imgal::image::histogram_bin_midpoint",
+   "name": "image::histogram_bin_midpoint",
+   "kind": "function",
+   "module": "imgal::image",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/image/histogram.rs#L110",
+   "dois": []
+  },
+  {
+   "id": "imgal::image::histogram_bin_range",
+   "name": "image::histogram_bin_range",
+   "kind": "function",
+   "module": "imgal::image",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/image/histogram.rs#L148",
+   "dois": []
+  },
+  {
+   "id": "imgal::image::percentile_normalize",
+   "name": "image::percentile_normalize",
+   "kind": "function",
+   "module": "imgal::image",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/image/normalization.rs#L51",
+   "dois": []
+  },
+  {
+   "id": "imgal::integration::composite_simpson",
+   "name": "integration::composite_simpson",
+   "kind": "function",
+   "module": "imgal::integration",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/integration/simpson.rs#L39",
+   "dois": []
+  },
+  {
+   "id": "imgal::integration::midpoint",
+   "name": "integration::midpoint",
+   "kind": "function",
+   "module": "imgal::integration",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/integration/rectangle.rs#L30",
+   "dois": []
+  },
+  {
+   "id": "imgal::integration::simpson",
+   "name": "integration::simpson",
+   "kind": "function",
+   "module": "imgal::integration",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/integration/simpson.rs#L86",
+   "dois": []
+  },
+  {
+   "id": "imgal::kernel::circle_kernel",
+   "name": "kernel::circle_kernel",
+   "kind": "function",
+   "module": "imgal::kernel",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/kernel/neighborhood.rs#L25",
+   "dois": []
+  },
+  {
+   "id": "imgal::kernel::sphere_kernel",
+   "name": "kernel::sphere_kernel",
+   "kind": "function",
+   "module": "imgal::kernel",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/kernel/neighborhood.rs#L64",
+   "dois": []
+  },
+  {
+   "id": "imgal::kernel::weighted_circle_kernel",
+   "name": "kernel::weighted_circle_kernel",
+   "kind": "function",
+   "module": "imgal::kernel",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/kernel/neighborhood.rs#L116",
+   "dois": []
+  },
+  {
+   "id": "imgal::kernel::weighted_sphere_kernel",
+   "name": "kernel::weighted_sphere_kernel",
+   "kind": "function",
+   "module": "imgal::kernel",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/kernel/neighborhood.rs#L183",
+   "dois": []
+  },
+  {
+   "id": "imgal::macros::get_pool",
+   "name": "macros::get_pool",
+   "kind": "function",
+   "module": "imgal::macros",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/macros/mod.rs#L37",
+   "dois": []
+  },
+  {
+   "id": "imgal::overlay::grid_2d_mut",
+   "name": "overlay::grid_2d_mut",
+   "kind": "function",
+   "module": "imgal::overlay",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/overlay/grid.rs#L16",
+   "dois": []
+  },
+  {
+   "id": "imgal::parameter::abbe_diffraction_limit",
+   "name": "parameter::abbe_diffraction_limit",
+   "kind": "function",
+   "module": "imgal::parameter",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/parameter/diffraction.rs#L25",
+   "dois": []
+  },
+  {
+   "id": "imgal::parameter::omega",
+   "name": "parameter::omega",
+   "kind": "function",
+   "module": "imgal::parameter",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/parameter/omega.rs#L25",
+   "dois": []
+  },
+  {
+   "id": "imgal::phasor::calibrate_coords",
+   "name": "phasor::calibrate_coords",
+   "kind": "function",
+   "module": "imgal::phasor",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/phasor/calibration.rs#L40",
+   "dois": []
+  },
+  {
+   "id": "imgal::phasor::calibrate_gs_image",
+   "name": "phasor::calibrate_gs_image",
+   "kind": "function",
+   "module": "imgal::phasor",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/phasor/calibration.rs#L82",
+   "dois": []
+  },
+  {
+   "id": "imgal::phasor::calibrate_gs_image_mut",
+   "name": "phasor::calibrate_gs_image_mut",
+   "kind": "function",
+   "module": "imgal::phasor",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/phasor/calibration.rs#L142",
+   "dois": []
+  },
+  {
+   "id": "imgal::phasor::calibrate_gs_roi_mut",
+   "name": "phasor::calibrate_gs_roi_mut",
+   "kind": "function",
+   "module": "imgal::phasor",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/phasor/calibration.rs#L195",
+   "dois": []
+  },
+  {
+   "id": "imgal::phasor::gs_image",
+   "name": "phasor::gs_image",
+   "kind": "function",
+   "module": "imgal::phasor",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/phasor/time_domain.rs#L42",
+   "dois": []
+  },
+  {
+   "id": "imgal::phasor::gs_mask",
+   "name": "phasor::gs_mask",
+   "kind": "function",
+   "module": "imgal::phasor",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/phasor/plot.rs#L34",
+   "dois": []
+  },
+  {
+   "id": "imgal::phasor::gs_modulation",
+   "name": "phasor::gs_modulation",
+   "kind": "function",
+   "module": "imgal::phasor",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/phasor/plot.rs#L113",
+   "dois": []
+  },
+  {
+   "id": "imgal::phasor::gs_phase",
+   "name": "phasor::gs_phase",
+   "kind": "function",
+   "module": "imgal::phasor",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/phasor/plot.rs#L141",
+   "dois": []
+  },
+  {
+   "id": "imgal::phasor::gs_roi",
+   "name": "phasor::gs_roi",
+   "kind": "function",
+   "module": "imgal::phasor",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/phasor/time_domain.rs#L170",
+   "dois": []
+  },
+  {
+   "id": "imgal::phasor::imaginary_coord",
+   "name": "phasor::imaginary_coord",
+   "kind": "function",
+   "module": "imgal::phasor",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/phasor/time_domain.rs#L278",
+   "dois": []
+  },
+  {
+   "id": "imgal::phasor::modulation_and_phase",
+   "name": "phasor::modulation_and_phase",
+   "kind": "function",
+   "module": "imgal::phasor",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/phasor/calibration.rs#L237",
+   "dois": []
+  },
+  {
+   "id": "imgal::phasor::monoexponential_coords",
+   "name": "phasor::monoexponential_coords",
+   "kind": "function",
+   "module": "imgal::phasor",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/phasor/plot.rs#L169",
+   "dois": [
+    "10.1117/1.jbo.25.7.071203"
+   ]
+  },
+  {
+   "id": "imgal::phasor::real_coord",
+   "name": "phasor::real_coord",
+   "kind": "function",
+   "module": "imgal::phasor",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/phasor/time_domain.rs#L327",
+   "dois": []
+  },
+  {
+   "id": "imgal::simd_hint::fast_fold",
+   "name": "simd_hint::fast_fold",
+   "kind": "function",
+   "module": "imgal::simd_hint",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/simd_hint.rs#L27",
+   "dois": []
+  },
+  {
+   "id": "imgal::simd_hint::unrolled_fold",
+   "name": "simd_hint::unrolled_fold",
+   "kind": "function",
+   "module": "imgal::simd_hint",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/simd_hint.rs#L67",
+   "dois": []
+  },
+  {
+   "id": "imgal::simulation::gaussian_exponential_decay_1d",
+   "name": "simulation::gaussian_exponential_decay_1d",
+   "kind": "function",
+   "module": "imgal::simulation",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/simulation/decay.rs#L50",
+   "dois": []
+  },
+  {
+   "id": "imgal::simulation::gaussian_exponential_decay_3d",
+   "name": "simulation::gaussian_exponential_decay_3d",
+   "kind": "function",
+   "module": "imgal::simulation",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/simulation/decay.rs#L112",
+   "dois": []
+  },
+  {
+   "id": "imgal::simulation::gaussian_irf_1d",
+   "name": "simulation::gaussian_irf_1d",
+   "kind": "function",
+   "module": "imgal::simulation",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/simulation/instrument.rs#L36",
+   "dois": []
+  },
+  {
+   "id": "imgal::simulation::gaussian_metaballs",
+   "name": "simulation::gaussian_metaballs",
+   "kind": "function",
+   "module": "imgal::simulation",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/simulation/blob.rs#L41",
+   "dois": []
+  },
+  {
+   "id": "imgal::simulation::ideal_exponential_decay_1d",
+   "name": "simulation::ideal_exponential_decay_1d",
+   "kind": "function",
+   "module": "imgal::simulation",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/simulation/decay.rs#L184",
+   "dois": [
+    "10.1111/j.1749-6632.1969.tb56231.x"
+   ]
+  },
+  {
+   "id": "imgal::simulation::ideal_exponential_decay_3d",
+   "name": "simulation::ideal_exponential_decay_3d",
+   "kind": "function",
+   "module": "imgal::simulation",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/simulation/decay.rs#L279",
+   "dois": [
+    "10.1111/j.1749-6632.1969.tb56231.x"
+   ]
+  },
+  {
+   "id": "imgal::simulation::irf_exponential_decay_1d",
+   "name": "simulation::irf_exponential_decay_1d",
+   "kind": "function",
+   "module": "imgal::simulation",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/simulation/decay.rs#L337",
+   "dois": []
+  },
+  {
+   "id": "imgal::simulation::irf_exponential_decay_3d",
+   "name": "simulation::irf_exponential_decay_3d",
+   "kind": "function",
+   "module": "imgal::simulation",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/simulation/decay.rs#L397",
+   "dois": []
+  },
+  {
+   "id": "imgal::simulation::linear_gradient_2d",
+   "name": "simulation::linear_gradient_2d",
+   "kind": "function",
+   "module": "imgal::simulation",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/simulation/gradient.rs#L24",
+   "dois": []
+  },
+  {
+   "id": "imgal::simulation::linear_gradient_3d",
+   "name": "simulation::linear_gradient_3d",
+   "kind": "function",
+   "module": "imgal::simulation",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/simulation/gradient.rs#L55",
+   "dois": []
+  },
+  {
+   "id": "imgal::simulation::logistic_metaballs",
+   "name": "simulation::logistic_metaballs",
+   "kind": "function",
+   "module": "imgal::simulation",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/simulation/blob.rs#L143",
+   "dois": []
+  },
+  {
+   "id": "imgal::simulation::poisson_noise",
+   "name": "simulation::poisson_noise",
+   "kind": "function",
+   "module": "imgal::simulation",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/simulation/noise.rs#L41",
+   "dois": []
+  },
+  {
+   "id": "imgal::simulation::poisson_noise_mut",
+   "name": "simulation::poisson_noise_mut",
+   "kind": "function",
+   "module": "imgal::simulation",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/simulation/noise.rs#L100",
+   "dois": []
+  },
+  {
+   "id": "imgal::spatial::chan_2d",
+   "name": "spatial::chan_2d",
+   "kind": "function",
+   "module": "imgal::spatial",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/spatial/convex_hull.rs#L42",
+   "dois": []
+  },
+  {
+   "id": "imgal::spatial::edge_to_halfplane",
+   "name": "spatial::edge_to_halfplane",
+   "kind": "function",
+   "module": "imgal::spatial",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/spatial/halfplane.rs#L30",
+   "dois": [
+    "10.1007/978-1-4612-1098-6"
+   ]
+  },
+  {
+   "id": "imgal::spatial::face_to_halfspace",
+   "name": "spatial::face_to_halfspace",
+   "kind": "function",
+   "module": "imgal::spatial",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/spatial/halfspace.rs#L27",
+   "dois": []
+  },
+  {
+   "id": "imgal::spatial::graham_scan",
+   "name": "spatial::graham_scan",
+   "kind": "function",
+   "module": "imgal::spatial",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/spatial/convex_hull.rs#L173",
+   "dois": [
+    "10.1016/0020-0190(72)90045-2"
+   ]
+  },
+  {
+   "id": "imgal::spatial::halfplane_intersection",
+   "name": "spatial::halfplane_intersection",
+   "kind": "function",
+   "module": "imgal::spatial",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/spatial/halfplane.rs#L92",
+   "dois": []
+  },
+  {
+   "id": "imgal::spatial::halfspace_intersection",
+   "name": "spatial::halfspace_intersection",
+   "kind": "function",
+   "module": "imgal::spatial",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/spatial/halfspace.rs#L103",
+   "dois": []
+  },
+  {
+   "id": "imgal::spatial::hull_centroid",
+   "name": "spatial::hull_centroid",
+   "kind": "function",
+   "module": "imgal::spatial",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/spatial/geometry.rs#L29",
+   "dois": []
+  },
+  {
+   "id": "imgal::spatial::hull_to_halfplane",
+   "name": "spatial::hull_to_halfplane",
+   "kind": "function",
+   "module": "imgal::spatial",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/spatial/halfplane.rs#L194",
+   "dois": []
+  },
+  {
+   "id": "imgal::spatial::hull_to_halfspace",
+   "name": "spatial::hull_to_halfspace",
+   "kind": "function",
+   "module": "imgal::spatial",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/spatial/halfspace.rs#L226",
+   "dois": []
+  },
+  {
+   "id": "imgal::spatial::inside_halfplane_interior",
+   "name": "spatial::inside_halfplane_interior",
+   "kind": "function",
+   "module": "imgal::spatial",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/spatial/halfplane.rs#L270",
+   "dois": []
+  },
+  {
+   "id": "imgal::spatial::inside_halfspace_interior",
+   "name": "spatial::inside_halfspace_interior",
+   "kind": "function",
+   "module": "imgal::spatial",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/spatial/halfspace.rs#L324",
+   "dois": []
+  },
+  {
+   "id": "imgal::spatial::inside_polyhedron",
+   "name": "spatial::inside_polyhedron",
+   "kind": "function",
+   "module": "imgal::spatial",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/spatial/geometry.rs#L105",
+   "dois": []
+  },
+  {
+   "id": "imgal::spatial::inside_tetrahedron",
+   "name": "spatial::inside_tetrahedron",
+   "kind": "function",
+   "module": "imgal::spatial",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/spatial/geometry.rs#L209",
+   "dois": []
+  },
+  {
+   "id": "imgal::spatial::jarvis_march",
+   "name": "spatial::jarvis_march",
+   "kind": "function",
+   "module": "imgal::spatial",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/spatial/convex_hull.rs#L272",
+   "dois": [
+    "10.1016/0020-0190(73)90020-3"
+   ]
+  },
+  {
+   "id": "imgal::spatial::orient_pred_2d",
+   "name": "spatial::orient_pred_2d",
+   "kind": "function",
+   "module": "imgal::spatial",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/spatial/geometry.rs#L257",
+   "dois": [
+    "10.1007/pl00009321"
+   ]
+  },
+  {
+   "id": "imgal::spatial::orient_pred_3d",
+   "name": "spatial::orient_pred_3d",
+   "kind": "function",
+   "module": "imgal::spatial",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/spatial/geometry.rs#L333",
+   "dois": [
+    "10.1007/pl00009321"
+   ]
+  },
+  {
+   "id": "imgal::spatial::polyhedron_volume",
+   "name": "spatial::polyhedron_volume",
+   "kind": "function",
+   "module": "imgal::spatial",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/spatial/geometry.rs#L423",
+   "dois": []
+  },
+  {
+   "id": "imgal::spatial::quickhull_3d",
+   "name": "spatial::quickhull_3d",
+   "kind": "function",
+   "module": "imgal::spatial",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/spatial/convex_hull.rs#L361",
+   "dois": [
+    "10.1145/235815.235821"
+   ]
+  },
+  {
+   "id": "imgal::spatial::roi_cloud_map",
+   "name": "spatial::roi_cloud_map",
+   "kind": "function",
+   "module": "imgal::spatial",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/spatial/roi.rs#L31",
+   "dois": []
+  },
+  {
+   "id": "imgal::spatial::roi_data_map",
+   "name": "spatial::roi_data_map",
+   "kind": "function",
+   "module": "imgal::spatial",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/spatial/roi.rs#L110",
+   "dois": []
+  },
+  {
+   "id": "imgal::spatial::tetrahedron_volume",
+   "name": "spatial::tetrahedron_volume",
+   "kind": "function",
+   "module": "imgal::spatial",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/spatial/geometry.rs#L519",
+   "dois": [
+    "10.1007/pl00009321"
+   ]
+  },
+  {
+   "id": "imgal::statistics::effective_sample_size",
+   "name": "statistics::effective_sample_size",
+   "kind": "function",
+   "module": "imgal::statistics",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/statistics/sample.rs#L25",
+   "dois": []
+  },
+  {
+   "id": "imgal::statistics::kahan_sum",
+   "name": "statistics::kahan_sum",
+   "kind": "function",
+   "module": "imgal::statistics",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/statistics/sum.rs#L26",
+   "dois": []
+  },
+  {
+   "id": "imgal::statistics::linear_percentile",
+   "name": "statistics::linear_percentile",
+   "kind": "function",
+   "module": "imgal::statistics",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/statistics/percentile.rs#L58",
+   "dois": []
+  },
+  {
+   "id": "imgal::statistics::max",
+   "name": "statistics::max",
+   "kind": "function",
+   "module": "imgal::statistics",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/statistics/min_max.rs#L27",
+   "dois": []
+  },
+  {
+   "id": "imgal::statistics::min",
+   "name": "statistics::min",
+   "kind": "function",
+   "module": "imgal::statistics",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/statistics/min_max.rs#L67",
+   "dois": []
+  },
+  {
+   "id": "imgal::statistics::min_max",
+   "name": "statistics::min_max",
+   "kind": "function",
+   "module": "imgal::statistics",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/statistics/min_max.rs#L108",
+   "dois": []
+  },
+  {
+   "id": "imgal::statistics::pearson",
+   "name": "statistics::pearson",
+   "kind": "function",
+   "module": "imgal::statistics",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/statistics/correlation.rs#L37",
+   "dois": []
+  },
+  {
+   "id": "imgal::statistics::sum",
+   "name": "statistics::sum",
+   "kind": "function",
+   "module": "imgal::statistics",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/statistics/sum.rs#L77",
+   "dois": []
+  },
+  {
+   "id": "imgal::statistics::weighted_kendall_tau_b",
+   "name": "statistics::weighted_kendall_tau_b",
+   "kind": "function",
+   "module": "imgal::statistics",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/statistics/correlation.rs#L147",
+   "dois": []
+  },
+  {
+   "id": "imgal::statistics::weighted_merge_sort_mut",
+   "name": "statistics::weighted_merge_sort_mut",
+   "kind": "function",
+   "module": "imgal::statistics",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/statistics/sort.rs#L27",
+   "dois": [
+    "10.1109/tip.2019.2909194"
+   ]
+  },
+  {
+   "id": "imgal::threshold::manual_mask",
+   "name": "threshold::manual_mask",
+   "kind": "function",
+   "module": "imgal::threshold",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/threshold/manual.rs#L27",
+   "dois": []
+  },
+  {
+   "id": "imgal::threshold::otsu_mask",
+   "name": "threshold::otsu_mask",
+   "kind": "function",
+   "module": "imgal::threshold",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/threshold/global.rs#L39",
+   "dois": [
+    "10.1109/tsmc.1979.4310076"
+   ]
+  },
+  {
+   "id": "imgal::threshold::otsu_value",
+   "name": "threshold::otsu_value",
+   "kind": "function",
+   "module": "imgal::threshold",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/threshold/global.rs#L82",
+   "dois": [
+    "10.1109/tsmc.1979.4310076"
+   ]
+  },
+  {
+   "id": "imgal::transform::constant_pad",
+   "name": "transform::constant_pad",
+   "kind": "function",
+   "module": "imgal::transform",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/transform/pad.rs#L39",
+   "dois": []
+  },
+  {
+   "id": "imgal::transform::div_tile",
+   "name": "transform::div_tile",
+   "kind": "function",
+   "module": "imgal::transform",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/transform/tile.rs#L35",
+   "dois": []
+  },
+  {
+   "id": "imgal::transform::div_untile",
+   "name": "transform::div_untile",
+   "kind": "function",
+   "module": "imgal::transform",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/transform/tile.rs#L110",
+   "dois": []
+  },
+  {
+   "id": "imgal::transform::reflect_pad",
+   "name": "transform::reflect_pad",
+   "kind": "function",
+   "module": "imgal::transform",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/transform/pad.rs#L124",
+   "dois": []
+  },
+  {
+   "id": "imgal::transform::sum_project",
+   "name": "transform::sum_project",
+   "kind": "function",
+   "module": "imgal::transform",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/transform/project.rs#L31",
+   "dois": []
+  },
+  {
+   "id": "imgal::transform::zero_pad",
+   "name": "transform::zero_pad",
+   "kind": "function",
+   "module": "imgal::transform",
+   "url": "https://github.com/imgal-sc/imgal/blob/imgal-v0.4.0/crates/imgal/src/transform/pad.rs#L244",
+   "dois": []
+  }
+ ]
+}

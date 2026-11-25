@@ -1,0 +1,46 @@
+id: imagej
+name: ImageJ
+language: Java (macro language)
+license: Public domain
+url: https://imagej.net/ij/
+source: https://github.com/imagej/ImageJ
+paradigm: [command, flag]
+adapter: imagej
+notes: ImageJ 1.x, the core of Fiji.
+hints:
+  ref: v1.54r
+  boilerplate: [auto, thresholder, get, set, threshold, method, histogram]
+  scope:
+    - 'AutoThresholder.getThreshold[*]'
+    - 'setAutoThreshold[*]'
+    - 'command:Gaussian Blur*'
+  rules:
+    - pattern: 'AutoThresholder\.getThreshold\[(?P<name>\w+)\]'
+      algorithm: '{name}'
+      contract: value-from-histogram
+    - pattern: 'setAutoThreshold\[(?P<name>\w+)\]'
+      algorithm: '{name}'
+      contract: mask
+  overrides:
+    - symbol: 'AutoThresholder.getThreshold[Default]'
+      algorithm: isodata#imagej-default
+      contract: value-from-histogram
+    - symbol: 'setAutoThreshold[Default]'
+      algorithm: isodata#imagej-default
+      contract: mask
+      example: |
+        // ImageJ macro
+        run("Blobs (25K)");
+        setAutoThreshold("Default");
+        run("Convert to Mask");
+    - symbol: 'command:Gaussian Blur...'
+      algorithm: gaussian-blur
+      contract: filter
+      notes: Extends the kernel until its values fall below an accuracy of 0.002 (8-bit and RGB) or 0.0002 (16- and 32-bit), and smooths the kernel's tail so the cutoff leaves no step. Pixels beyond the border take the value of the nearest edge pixel.
+      example: |
+        // ImageJ macro
+        run("Blobs (25K)");
+        run("Gaussian Blur...", "sigma=2");
+    - symbol: 'command:Gaussian Blur 3D...'
+      algorithm: gaussian-blur
+      contract: filter

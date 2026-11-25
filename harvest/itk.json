@@ -1,0 +1,2555 @@
+{
+ "toolkit": "itk",
+ "version": "ITK via SimpleITK 2.5.8",
+ "source": "installed package SimpleITK (PyPI)",
+ "harvested": "2026-11-24",
+ "symbols": [
+  {
+   "id": "itk::AbsImageFilter",
+   "name": "AbsImageFilter",
+   "aka": "sitk.AbsImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1AbsImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::AbsoluteValueDifferenceImageFilter",
+   "name": "AbsoluteValueDifferenceImageFilter",
+   "aka": "sitk.AbsoluteValueDifferenceImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1AbsoluteValueDifferenceImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::AcosImageFilter",
+   "name": "AcosImageFilter",
+   "aka": "sitk.AcosImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1AcosImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::AdaptiveHistogramEqualizationImageFilter",
+   "name": "AdaptiveHistogramEqualizationImageFilter",
+   "aka": "sitk.AdaptiveHistogramEqualizationImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1AdaptiveHistogramEqualizationImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::AddImageFilter",
+   "name": "AddImageFilter",
+   "aka": "sitk.AddImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1AddImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::AdditiveGaussianNoiseImageFilter",
+   "name": "AdditiveGaussianNoiseImageFilter",
+   "aka": "sitk.AdditiveGaussianNoiseImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1AdditiveGaussianNoiseImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::AndImageFilter",
+   "name": "AndImageFilter",
+   "aka": "sitk.AndImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1AndImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::AntiAliasBinaryImageFilter",
+   "name": "AntiAliasBinaryImageFilter",
+   "aka": "sitk.AntiAliasBinaryImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1AntiAliasBinaryImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ApproximateSignedDistanceMapImageFilter",
+   "name": "ApproximateSignedDistanceMapImageFilter",
+   "aka": "sitk.ApproximateSignedDistanceMapImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ApproximateSignedDistanceMapImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::AreaClosingImageFilter",
+   "name": "AreaClosingImageFilter",
+   "aka": "sitk.AreaClosingImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1AreaClosingImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::AreaOpeningImageFilter",
+   "name": "AreaOpeningImageFilter",
+   "aka": "sitk.AreaOpeningImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1AreaOpeningImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::AsinImageFilter",
+   "name": "AsinImageFilter",
+   "aka": "sitk.AsinImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1AsinImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::Atan2ImageFilter",
+   "name": "Atan2ImageFilter",
+   "aka": "sitk.Atan2ImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1Atan2ImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::AtanImageFilter",
+   "name": "AtanImageFilter",
+   "aka": "sitk.AtanImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1AtanImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BSplineDecompositionImageFilter",
+   "name": "BSplineDecompositionImageFilter",
+   "aka": "sitk.BSplineDecompositionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BSplineDecompositionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BilateralImageFilter",
+   "name": "BilateralImageFilter",
+   "aka": "sitk.BilateralImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BilateralImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BinShrinkImageFilter",
+   "name": "BinShrinkImageFilter",
+   "aka": "sitk.BinShrinkImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BinShrinkImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BinaryClosingByReconstructionImageFilter",
+   "name": "BinaryClosingByReconstructionImageFilter",
+   "aka": "sitk.BinaryClosingByReconstructionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BinaryClosingByReconstructionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BinaryContourImageFilter",
+   "name": "BinaryContourImageFilter",
+   "aka": "sitk.BinaryContourImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BinaryContourImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BinaryDilateImageFilter",
+   "name": "BinaryDilateImageFilter",
+   "aka": "sitk.BinaryDilateImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BinaryDilateImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BinaryErodeImageFilter",
+   "name": "BinaryErodeImageFilter",
+   "aka": "sitk.BinaryErodeImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BinaryErodeImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BinaryFillholeImageFilter",
+   "name": "BinaryFillholeImageFilter",
+   "aka": "sitk.BinaryFillholeImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BinaryFillholeImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BinaryGrindPeakImageFilter",
+   "name": "BinaryGrindPeakImageFilter",
+   "aka": "sitk.BinaryGrindPeakImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BinaryGrindPeakImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BinaryMagnitudeImageFilter",
+   "name": "BinaryMagnitudeImageFilter",
+   "aka": "sitk.BinaryMagnitudeImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BinaryMagnitudeImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BinaryMedianImageFilter",
+   "name": "BinaryMedianImageFilter",
+   "aka": "sitk.BinaryMedianImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BinaryMedianImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BinaryMinMaxCurvatureFlowImageFilter",
+   "name": "BinaryMinMaxCurvatureFlowImageFilter",
+   "aka": "sitk.BinaryMinMaxCurvatureFlowImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BinaryMinMaxCurvatureFlowImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BinaryMorphologicalClosingImageFilter",
+   "name": "BinaryMorphologicalClosingImageFilter",
+   "aka": "sitk.BinaryMorphologicalClosingImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BinaryMorphologicalClosingImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BinaryMorphologicalOpeningImageFilter",
+   "name": "BinaryMorphologicalOpeningImageFilter",
+   "aka": "sitk.BinaryMorphologicalOpeningImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BinaryMorphologicalOpeningImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BinaryNotImageFilter",
+   "name": "BinaryNotImageFilter",
+   "aka": "sitk.BinaryNotImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BinaryNotImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BinaryOpeningByReconstructionImageFilter",
+   "name": "BinaryOpeningByReconstructionImageFilter",
+   "aka": "sitk.BinaryOpeningByReconstructionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BinaryOpeningByReconstructionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BinaryProjectionImageFilter",
+   "name": "BinaryProjectionImageFilter",
+   "aka": "sitk.BinaryProjectionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BinaryProjectionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BinaryPruningImageFilter",
+   "name": "BinaryPruningImageFilter",
+   "aka": "sitk.BinaryPruningImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BinaryPruningImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BinaryReconstructionByDilationImageFilter",
+   "name": "BinaryReconstructionByDilationImageFilter",
+   "aka": "sitk.BinaryReconstructionByDilationImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BinaryReconstructionByDilationImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BinaryReconstructionByErosionImageFilter",
+   "name": "BinaryReconstructionByErosionImageFilter",
+   "aka": "sitk.BinaryReconstructionByErosionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BinaryReconstructionByErosionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BinaryThinningImageFilter",
+   "name": "BinaryThinningImageFilter",
+   "aka": "sitk.BinaryThinningImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BinaryThinningImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BinaryThresholdImageFilter",
+   "name": "BinaryThresholdImageFilter",
+   "aka": "sitk.BinaryThresholdImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BinaryThresholdImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BinaryThresholdProjectionImageFilter",
+   "name": "BinaryThresholdProjectionImageFilter",
+   "aka": "sitk.BinaryThresholdProjectionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BinaryThresholdProjectionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BinomialBlurImageFilter",
+   "name": "BinomialBlurImageFilter",
+   "aka": "sitk.BinomialBlurImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BinomialBlurImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BitwiseNotImageFilter",
+   "name": "BitwiseNotImageFilter",
+   "aka": "sitk.BitwiseNotImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BitwiseNotImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BlackTopHatImageFilter",
+   "name": "BlackTopHatImageFilter",
+   "aka": "sitk.BlackTopHatImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BlackTopHatImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BoundedReciprocalImageFilter",
+   "name": "BoundedReciprocalImageFilter",
+   "aka": "sitk.BoundedReciprocalImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BoundedReciprocalImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BoxMeanImageFilter",
+   "name": "BoxMeanImageFilter",
+   "aka": "sitk.BoxMeanImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BoxMeanImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::BoxSigmaImageFilter",
+   "name": "BoxSigmaImageFilter",
+   "aka": "sitk.BoxSigmaImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1BoxSigmaImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::CannyEdgeDetectionImageFilter",
+   "name": "CannyEdgeDetectionImageFilter",
+   "aka": "sitk.CannyEdgeDetectionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1CannyEdgeDetectionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::CannySegmentationLevelSetImageFilter",
+   "name": "CannySegmentationLevelSetImageFilter",
+   "aka": "sitk.CannySegmentationLevelSetImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1CannySegmentationLevelSetImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::CastImageFilter",
+   "name": "CastImageFilter",
+   "aka": "sitk.CastImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1CastImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ChangeLabelImageFilter",
+   "name": "ChangeLabelImageFilter",
+   "aka": "sitk.ChangeLabelImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ChangeLabelImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::CheckerBoardImageFilter",
+   "name": "CheckerBoardImageFilter",
+   "aka": "sitk.CheckerBoardImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1CheckerBoardImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ClampImageFilter",
+   "name": "ClampImageFilter",
+   "aka": "sitk.ClampImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ClampImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ClosingByReconstructionImageFilter",
+   "name": "ClosingByReconstructionImageFilter",
+   "aka": "sitk.ClosingByReconstructionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ClosingByReconstructionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::CollidingFrontsImageFilter",
+   "name": "CollidingFrontsImageFilter",
+   "aka": "sitk.CollidingFrontsImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1CollidingFrontsImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ComplexToImaginaryImageFilter",
+   "name": "ComplexToImaginaryImageFilter",
+   "aka": "sitk.ComplexToImaginaryImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ComplexToImaginaryImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ComplexToModulusImageFilter",
+   "name": "ComplexToModulusImageFilter",
+   "aka": "sitk.ComplexToModulusImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ComplexToModulusImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ComplexToPhaseImageFilter",
+   "name": "ComplexToPhaseImageFilter",
+   "aka": "sitk.ComplexToPhaseImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ComplexToPhaseImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ComplexToRealImageFilter",
+   "name": "ComplexToRealImageFilter",
+   "aka": "sitk.ComplexToRealImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ComplexToRealImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ComposeImageFilter",
+   "name": "ComposeImageFilter",
+   "aka": "sitk.ComposeImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ComposeImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ConfidenceConnectedImageFilter",
+   "name": "ConfidenceConnectedImageFilter",
+   "aka": "sitk.ConfidenceConnectedImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ConfidenceConnectedImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ConnectedComponentImageFilter",
+   "name": "ConnectedComponentImageFilter",
+   "aka": "sitk.ConnectedComponentImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ConnectedComponentImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ConnectedThresholdImageFilter",
+   "name": "ConnectedThresholdImageFilter",
+   "aka": "sitk.ConnectedThresholdImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ConnectedThresholdImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ConstantPadImageFilter",
+   "name": "ConstantPadImageFilter",
+   "aka": "sitk.ConstantPadImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ConstantPadImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ConvolutionImageFilter",
+   "name": "ConvolutionImageFilter",
+   "aka": "sitk.ConvolutionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ConvolutionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::CosImageFilter",
+   "name": "CosImageFilter",
+   "aka": "sitk.CosImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1CosImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::CropImageFilter",
+   "name": "CropImageFilter",
+   "aka": "sitk.CropImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1CropImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::CurvatureAnisotropicDiffusionImageFilter",
+   "name": "CurvatureAnisotropicDiffusionImageFilter",
+   "aka": "sitk.CurvatureAnisotropicDiffusionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1CurvatureAnisotropicDiffusionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::CurvatureFlowImageFilter",
+   "name": "CurvatureFlowImageFilter",
+   "aka": "sitk.CurvatureFlowImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1CurvatureFlowImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::CyclicShiftImageFilter",
+   "name": "CyclicShiftImageFilter",
+   "aka": "sitk.CyclicShiftImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1CyclicShiftImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::DICOMOrientImageFilter",
+   "name": "DICOMOrientImageFilter",
+   "aka": "sitk.DICOMOrientImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1DICOMOrientImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::DanielssonDistanceMapImageFilter",
+   "name": "DanielssonDistanceMapImageFilter",
+   "aka": "sitk.DanielssonDistanceMapImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1DanielssonDistanceMapImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::DerivativeImageFilter",
+   "name": "DerivativeImageFilter",
+   "aka": "sitk.DerivativeImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1DerivativeImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::DilateObjectMorphologyImageFilter",
+   "name": "DilateObjectMorphologyImageFilter",
+   "aka": "sitk.DilateObjectMorphologyImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1DilateObjectMorphologyImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::DiscreteGaussianDerivativeImageFilter",
+   "name": "DiscreteGaussianDerivativeImageFilter",
+   "aka": "sitk.DiscreteGaussianDerivativeImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1DiscreteGaussianDerivativeImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::DiscreteGaussianImageFilter",
+   "name": "DiscreteGaussianImageFilter",
+   "aka": "sitk.DiscreteGaussianImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1DiscreteGaussianImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::DivideFloorImageFilter",
+   "name": "DivideFloorImageFilter",
+   "aka": "sitk.DivideFloorImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1DivideFloorImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::DivideImageFilter",
+   "name": "DivideImageFilter",
+   "aka": "sitk.DivideImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1DivideImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::DivideRealImageFilter",
+   "name": "DivideRealImageFilter",
+   "aka": "sitk.DivideRealImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1DivideRealImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::DoubleThresholdImageFilter",
+   "name": "DoubleThresholdImageFilter",
+   "aka": "sitk.DoubleThresholdImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1DoubleThresholdImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::EdgePotentialImageFilter",
+   "name": "EdgePotentialImageFilter",
+   "aka": "sitk.EdgePotentialImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1EdgePotentialImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::EqualImageFilter",
+   "name": "EqualImageFilter",
+   "aka": "sitk.EqualImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1EqualImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ErodeObjectMorphologyImageFilter",
+   "name": "ErodeObjectMorphologyImageFilter",
+   "aka": "sitk.ErodeObjectMorphologyImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ErodeObjectMorphologyImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ExpImageFilter",
+   "name": "ExpImageFilter",
+   "aka": "sitk.ExpImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ExpImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ExpNegativeImageFilter",
+   "name": "ExpNegativeImageFilter",
+   "aka": "sitk.ExpNegativeImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ExpNegativeImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ExpandImageFilter",
+   "name": "ExpandImageFilter",
+   "aka": "sitk.ExpandImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ExpandImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ExtractImageFilter",
+   "name": "ExtractImageFilter",
+   "aka": "sitk.ExtractImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ExtractImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::FFTConvolutionImageFilter",
+   "name": "FFTConvolutionImageFilter",
+   "aka": "sitk.FFTConvolutionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1FFTConvolutionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::FFTNormalizedCorrelationImageFilter",
+   "name": "FFTNormalizedCorrelationImageFilter",
+   "aka": "sitk.FFTNormalizedCorrelationImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1FFTNormalizedCorrelationImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::FFTPadImageFilter",
+   "name": "FFTPadImageFilter",
+   "aka": "sitk.FFTPadImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1FFTPadImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::FFTShiftImageFilter",
+   "name": "FFTShiftImageFilter",
+   "aka": "sitk.FFTShiftImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1FFTShiftImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::FastApproximateRankImageFilter",
+   "name": "FastApproximateRankImageFilter",
+   "aka": "sitk.FastApproximateRankImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1FastApproximateRankImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::FastMarchingBaseImageFilter",
+   "name": "FastMarchingBaseImageFilter",
+   "aka": "sitk.FastMarchingBaseImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1FastMarchingBaseImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::FastMarchingImageFilter",
+   "name": "FastMarchingImageFilter",
+   "aka": "sitk.FastMarchingImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1FastMarchingImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::FastMarchingUpwindGradientImageFilter",
+   "name": "FastMarchingUpwindGradientImageFilter",
+   "aka": "sitk.FastMarchingUpwindGradientImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1FastMarchingUpwindGradientImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::FlipImageFilter",
+   "name": "FlipImageFilter",
+   "aka": "sitk.FlipImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1FlipImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ForwardFFTImageFilter",
+   "name": "ForwardFFTImageFilter",
+   "aka": "sitk.ForwardFFTImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ForwardFFTImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::GeodesicActiveContourLevelSetImageFilter",
+   "name": "GeodesicActiveContourLevelSetImageFilter",
+   "aka": "sitk.GeodesicActiveContourLevelSetImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1GeodesicActiveContourLevelSetImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::GradientAnisotropicDiffusionImageFilter",
+   "name": "GradientAnisotropicDiffusionImageFilter",
+   "aka": "sitk.GradientAnisotropicDiffusionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1GradientAnisotropicDiffusionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::GradientImageFilter",
+   "name": "GradientImageFilter",
+   "aka": "sitk.GradientImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1GradientImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::GradientMagnitudeImageFilter",
+   "name": "GradientMagnitudeImageFilter",
+   "aka": "sitk.GradientMagnitudeImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1GradientMagnitudeImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::GradientMagnitudeRecursiveGaussianImageFilter",
+   "name": "GradientMagnitudeRecursiveGaussianImageFilter",
+   "aka": "sitk.GradientMagnitudeRecursiveGaussianImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1GradientMagnitudeRecursiveGaussianImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::GradientRecursiveGaussianImageFilter",
+   "name": "GradientRecursiveGaussianImageFilter",
+   "aka": "sitk.GradientRecursiveGaussianImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1GradientRecursiveGaussianImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::GrayscaleConnectedClosingImageFilter",
+   "name": "GrayscaleConnectedClosingImageFilter",
+   "aka": "sitk.GrayscaleConnectedClosingImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1GrayscaleConnectedClosingImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::GrayscaleConnectedOpeningImageFilter",
+   "name": "GrayscaleConnectedOpeningImageFilter",
+   "aka": "sitk.GrayscaleConnectedOpeningImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1GrayscaleConnectedOpeningImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::GrayscaleDilateImageFilter",
+   "name": "GrayscaleDilateImageFilter",
+   "aka": "sitk.GrayscaleDilateImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1GrayscaleDilateImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::GrayscaleErodeImageFilter",
+   "name": "GrayscaleErodeImageFilter",
+   "aka": "sitk.GrayscaleErodeImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1GrayscaleErodeImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::GrayscaleFillholeImageFilter",
+   "name": "GrayscaleFillholeImageFilter",
+   "aka": "sitk.GrayscaleFillholeImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1GrayscaleFillholeImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::GrayscaleGeodesicDilateImageFilter",
+   "name": "GrayscaleGeodesicDilateImageFilter",
+   "aka": "sitk.GrayscaleGeodesicDilateImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1GrayscaleGeodesicDilateImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::GrayscaleGeodesicErodeImageFilter",
+   "name": "GrayscaleGeodesicErodeImageFilter",
+   "aka": "sitk.GrayscaleGeodesicErodeImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1GrayscaleGeodesicErodeImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::GrayscaleGrindPeakImageFilter",
+   "name": "GrayscaleGrindPeakImageFilter",
+   "aka": "sitk.GrayscaleGrindPeakImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1GrayscaleGrindPeakImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::GrayscaleMorphologicalClosingImageFilter",
+   "name": "GrayscaleMorphologicalClosingImageFilter",
+   "aka": "sitk.GrayscaleMorphologicalClosingImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1GrayscaleMorphologicalClosingImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::GrayscaleMorphologicalOpeningImageFilter",
+   "name": "GrayscaleMorphologicalOpeningImageFilter",
+   "aka": "sitk.GrayscaleMorphologicalOpeningImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1GrayscaleMorphologicalOpeningImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::GreaterEqualImageFilter",
+   "name": "GreaterEqualImageFilter",
+   "aka": "sitk.GreaterEqualImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1GreaterEqualImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::GreaterImageFilter",
+   "name": "GreaterImageFilter",
+   "aka": "sitk.GreaterImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1GreaterImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::HConcaveImageFilter",
+   "name": "HConcaveImageFilter",
+   "aka": "sitk.HConcaveImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1HConcaveImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::HConvexImageFilter",
+   "name": "HConvexImageFilter",
+   "aka": "sitk.HConvexImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1HConvexImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::HMaximaImageFilter",
+   "name": "HMaximaImageFilter",
+   "aka": "sitk.HMaximaImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1HMaximaImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::HMinimaImageFilter",
+   "name": "HMinimaImageFilter",
+   "aka": "sitk.HMinimaImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1HMinimaImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::HalfHermitianToRealInverseFFTImageFilter",
+   "name": "HalfHermitianToRealInverseFFTImageFilter",
+   "aka": "sitk.HalfHermitianToRealInverseFFTImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1HalfHermitianToRealInverseFFTImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::HashImageFilter",
+   "name": "HashImageFilter",
+   "aka": "sitk.HashImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1HashImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::HausdorffDistanceImageFilter",
+   "name": "HausdorffDistanceImageFilter",
+   "aka": "sitk.HausdorffDistanceImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1HausdorffDistanceImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::HistogramMatchingImageFilter",
+   "name": "HistogramMatchingImageFilter",
+   "aka": "sitk.HistogramMatchingImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1HistogramMatchingImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::HuangThresholdImageFilter",
+   "name": "HuangThresholdImageFilter",
+   "aka": "sitk.HuangThresholdImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1HuangThresholdImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ImageFilter",
+   "name": "ImageFilter",
+   "aka": "sitk.ImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::IntensityWindowingImageFilter",
+   "name": "IntensityWindowingImageFilter",
+   "aka": "sitk.IntensityWindowingImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1IntensityWindowingImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::IntermodesThresholdImageFilter",
+   "name": "IntermodesThresholdImageFilter",
+   "aka": "sitk.IntermodesThresholdImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1IntermodesThresholdImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::InverseDeconvolutionImageFilter",
+   "name": "InverseDeconvolutionImageFilter",
+   "aka": "sitk.InverseDeconvolutionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1InverseDeconvolutionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::InverseDisplacementFieldImageFilter",
+   "name": "InverseDisplacementFieldImageFilter",
+   "aka": "sitk.InverseDisplacementFieldImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1InverseDisplacementFieldImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::InverseFFTImageFilter",
+   "name": "InverseFFTImageFilter",
+   "aka": "sitk.InverseFFTImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1InverseFFTImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::InvertDisplacementFieldImageFilter",
+   "name": "InvertDisplacementFieldImageFilter",
+   "aka": "sitk.InvertDisplacementFieldImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1InvertDisplacementFieldImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::InvertIntensityImageFilter",
+   "name": "InvertIntensityImageFilter",
+   "aka": "sitk.InvertIntensityImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1InvertIntensityImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::IsoContourDistanceImageFilter",
+   "name": "IsoContourDistanceImageFilter",
+   "aka": "sitk.IsoContourDistanceImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1IsoContourDistanceImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::IsoDataThresholdImageFilter",
+   "name": "IsoDataThresholdImageFilter",
+   "aka": "sitk.IsoDataThresholdImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1IsoDataThresholdImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::IsolatedConnectedImageFilter",
+   "name": "IsolatedConnectedImageFilter",
+   "aka": "sitk.IsolatedConnectedImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1IsolatedConnectedImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::IsolatedWatershedImageFilter",
+   "name": "IsolatedWatershedImageFilter",
+   "aka": "sitk.IsolatedWatershedImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1IsolatedWatershedImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::IterativeInverseDisplacementFieldImageFilter",
+   "name": "IterativeInverseDisplacementFieldImageFilter",
+   "aka": "sitk.IterativeInverseDisplacementFieldImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1IterativeInverseDisplacementFieldImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::JoinSeriesImageFilter",
+   "name": "JoinSeriesImageFilter",
+   "aka": "sitk.JoinSeriesImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1JoinSeriesImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::KittlerIllingworthThresholdImageFilter",
+   "name": "KittlerIllingworthThresholdImageFilter",
+   "aka": "sitk.KittlerIllingworthThresholdImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1KittlerIllingworthThresholdImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LabelContourImageFilter",
+   "name": "LabelContourImageFilter",
+   "aka": "sitk.LabelContourImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LabelContourImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LabelIntensityStatisticsImageFilter",
+   "name": "LabelIntensityStatisticsImageFilter",
+   "aka": "sitk.LabelIntensityStatisticsImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LabelIntensityStatisticsImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LabelMapContourOverlayImageFilter",
+   "name": "LabelMapContourOverlayImageFilter",
+   "aka": "sitk.LabelMapContourOverlayImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LabelMapContourOverlayImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LabelMapMaskImageFilter",
+   "name": "LabelMapMaskImageFilter",
+   "aka": "sitk.LabelMapMaskImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LabelMapMaskImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LabelMapOverlayImageFilter",
+   "name": "LabelMapOverlayImageFilter",
+   "aka": "sitk.LabelMapOverlayImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LabelMapOverlayImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LabelMapToBinaryImageFilter",
+   "name": "LabelMapToBinaryImageFilter",
+   "aka": "sitk.LabelMapToBinaryImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LabelMapToBinaryImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LabelMapToLabelImageFilter",
+   "name": "LabelMapToLabelImageFilter",
+   "aka": "sitk.LabelMapToLabelImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LabelMapToLabelImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LabelMapToRGBImageFilter",
+   "name": "LabelMapToRGBImageFilter",
+   "aka": "sitk.LabelMapToRGBImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LabelMapToRGBImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LabelOverlapMeasuresImageFilter",
+   "name": "LabelOverlapMeasuresImageFilter",
+   "aka": "sitk.LabelOverlapMeasuresImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LabelOverlapMeasuresImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LabelOverlayImageFilter",
+   "name": "LabelOverlayImageFilter",
+   "aka": "sitk.LabelOverlayImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LabelOverlayImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LabelSetDilateImageFilter",
+   "name": "LabelSetDilateImageFilter",
+   "aka": "sitk.LabelSetDilateImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LabelSetDilateImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LabelSetErodeImageFilter",
+   "name": "LabelSetErodeImageFilter",
+   "aka": "sitk.LabelSetErodeImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LabelSetErodeImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LabelShapeStatisticsImageFilter",
+   "name": "LabelShapeStatisticsImageFilter",
+   "aka": "sitk.LabelShapeStatisticsImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LabelShapeStatisticsImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LabelStatisticsImageFilter",
+   "name": "LabelStatisticsImageFilter",
+   "aka": "sitk.LabelStatisticsImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LabelStatisticsImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LabelToRGBImageFilter",
+   "name": "LabelToRGBImageFilter",
+   "aka": "sitk.LabelToRGBImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LabelToRGBImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LabelVotingImageFilter",
+   "name": "LabelVotingImageFilter",
+   "aka": "sitk.LabelVotingImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LabelVotingImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LandweberDeconvolutionImageFilter",
+   "name": "LandweberDeconvolutionImageFilter",
+   "aka": "sitk.LandweberDeconvolutionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LandweberDeconvolutionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LaplacianImageFilter",
+   "name": "LaplacianImageFilter",
+   "aka": "sitk.LaplacianImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LaplacianImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LaplacianRecursiveGaussianImageFilter",
+   "name": "LaplacianRecursiveGaussianImageFilter",
+   "aka": "sitk.LaplacianRecursiveGaussianImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LaplacianRecursiveGaussianImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LaplacianSegmentationLevelSetImageFilter",
+   "name": "LaplacianSegmentationLevelSetImageFilter",
+   "aka": "sitk.LaplacianSegmentationLevelSetImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LaplacianSegmentationLevelSetImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LaplacianSharpeningImageFilter",
+   "name": "LaplacianSharpeningImageFilter",
+   "aka": "sitk.LaplacianSharpeningImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LaplacianSharpeningImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LessEqualImageFilter",
+   "name": "LessEqualImageFilter",
+   "aka": "sitk.LessEqualImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LessEqualImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LessImageFilter",
+   "name": "LessImageFilter",
+   "aka": "sitk.LessImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LessImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LiThresholdImageFilter",
+   "name": "LiThresholdImageFilter",
+   "aka": "sitk.LiThresholdImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LiThresholdImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::Log10ImageFilter",
+   "name": "Log10ImageFilter",
+   "aka": "sitk.Log10ImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1Log10ImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::LogImageFilter",
+   "name": "LogImageFilter",
+   "aka": "sitk.LogImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1LogImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::MagnitudeAndPhaseToComplexImageFilter",
+   "name": "MagnitudeAndPhaseToComplexImageFilter",
+   "aka": "sitk.MagnitudeAndPhaseToComplexImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1MagnitudeAndPhaseToComplexImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::MaskImageFilter",
+   "name": "MaskImageFilter",
+   "aka": "sitk.MaskImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1MaskImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::MaskNegatedImageFilter",
+   "name": "MaskNegatedImageFilter",
+   "aka": "sitk.MaskNegatedImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1MaskNegatedImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::MaskedAssignImageFilter",
+   "name": "MaskedAssignImageFilter",
+   "aka": "sitk.MaskedAssignImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1MaskedAssignImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::MaskedFFTNormalizedCorrelationImageFilter",
+   "name": "MaskedFFTNormalizedCorrelationImageFilter",
+   "aka": "sitk.MaskedFFTNormalizedCorrelationImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1MaskedFFTNormalizedCorrelationImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::MaximumEntropyThresholdImageFilter",
+   "name": "MaximumEntropyThresholdImageFilter",
+   "aka": "sitk.MaximumEntropyThresholdImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1MaximumEntropyThresholdImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::MaximumImageFilter",
+   "name": "MaximumImageFilter",
+   "aka": "sitk.MaximumImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1MaximumImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::MaximumProjectionImageFilter",
+   "name": "MaximumProjectionImageFilter",
+   "aka": "sitk.MaximumProjectionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1MaximumProjectionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::MeanImageFilter",
+   "name": "MeanImageFilter",
+   "aka": "sitk.MeanImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1MeanImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::MeanProjectionImageFilter",
+   "name": "MeanProjectionImageFilter",
+   "aka": "sitk.MeanProjectionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1MeanProjectionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::MedianImageFilter",
+   "name": "MedianImageFilter",
+   "aka": "sitk.MedianImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1MedianImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::MedianProjectionImageFilter",
+   "name": "MedianProjectionImageFilter",
+   "aka": "sitk.MedianProjectionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1MedianProjectionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::MinMaxCurvatureFlowImageFilter",
+   "name": "MinMaxCurvatureFlowImageFilter",
+   "aka": "sitk.MinMaxCurvatureFlowImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1MinMaxCurvatureFlowImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::MinimumImageFilter",
+   "name": "MinimumImageFilter",
+   "aka": "sitk.MinimumImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1MinimumImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::MinimumMaximumImageFilter",
+   "name": "MinimumMaximumImageFilter",
+   "aka": "sitk.MinimumMaximumImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1MinimumMaximumImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::MinimumProjectionImageFilter",
+   "name": "MinimumProjectionImageFilter",
+   "aka": "sitk.MinimumProjectionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1MinimumProjectionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::MirrorPadImageFilter",
+   "name": "MirrorPadImageFilter",
+   "aka": "sitk.MirrorPadImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1MirrorPadImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ModulusImageFilter",
+   "name": "ModulusImageFilter",
+   "aka": "sitk.ModulusImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ModulusImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::MomentsThresholdImageFilter",
+   "name": "MomentsThresholdImageFilter",
+   "aka": "sitk.MomentsThresholdImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1MomentsThresholdImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::MorphologicalGradientImageFilter",
+   "name": "MorphologicalGradientImageFilter",
+   "aka": "sitk.MorphologicalGradientImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1MorphologicalGradientImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::MorphologicalWatershedFromMarkersImageFilter",
+   "name": "MorphologicalWatershedFromMarkersImageFilter",
+   "aka": "sitk.MorphologicalWatershedFromMarkersImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1MorphologicalWatershedFromMarkersImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::MorphologicalWatershedImageFilter",
+   "name": "MorphologicalWatershedImageFilter",
+   "aka": "sitk.MorphologicalWatershedImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1MorphologicalWatershedImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::MultiLabelSTAPLEImageFilter",
+   "name": "MultiLabelSTAPLEImageFilter",
+   "aka": "sitk.MultiLabelSTAPLEImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1MultiLabelSTAPLEImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::MultiplyImageFilter",
+   "name": "MultiplyImageFilter",
+   "aka": "sitk.MultiplyImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1MultiplyImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::N4BiasFieldCorrectionImageFilter",
+   "name": "N4BiasFieldCorrectionImageFilter",
+   "aka": "sitk.N4BiasFieldCorrectionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1N4BiasFieldCorrectionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::NaryAddImageFilter",
+   "name": "NaryAddImageFilter",
+   "aka": "sitk.NaryAddImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1NaryAddImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::NaryMaximumImageFilter",
+   "name": "NaryMaximumImageFilter",
+   "aka": "sitk.NaryMaximumImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1NaryMaximumImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::NeighborhoodConnectedImageFilter",
+   "name": "NeighborhoodConnectedImageFilter",
+   "aka": "sitk.NeighborhoodConnectedImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1NeighborhoodConnectedImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::NoiseImageFilter",
+   "name": "NoiseImageFilter",
+   "aka": "sitk.NoiseImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1NoiseImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::NormalizeImageFilter",
+   "name": "NormalizeImageFilter",
+   "aka": "sitk.NormalizeImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1NormalizeImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::NormalizeToConstantImageFilter",
+   "name": "NormalizeToConstantImageFilter",
+   "aka": "sitk.NormalizeToConstantImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1NormalizeToConstantImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::NormalizedCorrelationImageFilter",
+   "name": "NormalizedCorrelationImageFilter",
+   "aka": "sitk.NormalizedCorrelationImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1NormalizedCorrelationImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::NotEqualImageFilter",
+   "name": "NotEqualImageFilter",
+   "aka": "sitk.NotEqualImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1NotEqualImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::NotImageFilter",
+   "name": "NotImageFilter",
+   "aka": "sitk.NotImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1NotImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ObjectnessMeasureImageFilter",
+   "name": "ObjectnessMeasureImageFilter",
+   "aka": "sitk.ObjectnessMeasureImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ObjectnessMeasureImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::OpeningByReconstructionImageFilter",
+   "name": "OpeningByReconstructionImageFilter",
+   "aka": "sitk.OpeningByReconstructionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1OpeningByReconstructionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::OrImageFilter",
+   "name": "OrImageFilter",
+   "aka": "sitk.OrImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1OrImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::OtsuMultipleThresholdsImageFilter",
+   "name": "OtsuMultipleThresholdsImageFilter",
+   "aka": "sitk.OtsuMultipleThresholdsImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1OtsuMultipleThresholdsImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::OtsuThresholdImageFilter",
+   "name": "OtsuThresholdImageFilter",
+   "aka": "sitk.OtsuThresholdImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1OtsuThresholdImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::PasteImageFilter",
+   "name": "PasteImageFilter",
+   "aka": "sitk.PasteImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1PasteImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::PatchBasedDenoisingImageFilter",
+   "name": "PatchBasedDenoisingImageFilter",
+   "aka": "sitk.PatchBasedDenoisingImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1PatchBasedDenoisingImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::PermuteAxesImageFilter",
+   "name": "PermuteAxesImageFilter",
+   "aka": "sitk.PermuteAxesImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1PermuteAxesImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::PowImageFilter",
+   "name": "PowImageFilter",
+   "aka": "sitk.PowImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1PowImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ProjectedLandweberDeconvolutionImageFilter",
+   "name": "ProjectedLandweberDeconvolutionImageFilter",
+   "aka": "sitk.ProjectedLandweberDeconvolutionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ProjectedLandweberDeconvolutionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::RankImageFilter",
+   "name": "RankImageFilter",
+   "aka": "sitk.RankImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1RankImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::RealAndImaginaryToComplexImageFilter",
+   "name": "RealAndImaginaryToComplexImageFilter",
+   "aka": "sitk.RealAndImaginaryToComplexImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1RealAndImaginaryToComplexImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::RealToHalfHermitianForwardFFTImageFilter",
+   "name": "RealToHalfHermitianForwardFFTImageFilter",
+   "aka": "sitk.RealToHalfHermitianForwardFFTImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1RealToHalfHermitianForwardFFTImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ReconstructionByDilationImageFilter",
+   "name": "ReconstructionByDilationImageFilter",
+   "aka": "sitk.ReconstructionByDilationImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ReconstructionByDilationImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ReconstructionByErosionImageFilter",
+   "name": "ReconstructionByErosionImageFilter",
+   "aka": "sitk.ReconstructionByErosionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ReconstructionByErosionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::RecursiveGaussianImageFilter",
+   "name": "RecursiveGaussianImageFilter",
+   "aka": "sitk.RecursiveGaussianImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1RecursiveGaussianImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::RegionOfInterestImageFilter",
+   "name": "RegionOfInterestImageFilter",
+   "aka": "sitk.RegionOfInterestImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1RegionOfInterestImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::RegionalMaximaImageFilter",
+   "name": "RegionalMaximaImageFilter",
+   "aka": "sitk.RegionalMaximaImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1RegionalMaximaImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::RegionalMinimaImageFilter",
+   "name": "RegionalMinimaImageFilter",
+   "aka": "sitk.RegionalMinimaImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1RegionalMinimaImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ReinitializeLevelSetImageFilter",
+   "name": "ReinitializeLevelSetImageFilter",
+   "aka": "sitk.ReinitializeLevelSetImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ReinitializeLevelSetImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::RelabelComponentImageFilter",
+   "name": "RelabelComponentImageFilter",
+   "aka": "sitk.RelabelComponentImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1RelabelComponentImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::RenyiEntropyThresholdImageFilter",
+   "name": "RenyiEntropyThresholdImageFilter",
+   "aka": "sitk.RenyiEntropyThresholdImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1RenyiEntropyThresholdImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ResampleImageFilter",
+   "name": "ResampleImageFilter",
+   "aka": "sitk.ResampleImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ResampleImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::RescaleIntensityImageFilter",
+   "name": "RescaleIntensityImageFilter",
+   "aka": "sitk.RescaleIntensityImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1RescaleIntensityImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::RichardsonLucyDeconvolutionImageFilter",
+   "name": "RichardsonLucyDeconvolutionImageFilter",
+   "aka": "sitk.RichardsonLucyDeconvolutionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1RichardsonLucyDeconvolutionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::RoundImageFilter",
+   "name": "RoundImageFilter",
+   "aka": "sitk.RoundImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1RoundImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::SLICImageFilter",
+   "name": "SLICImageFilter",
+   "aka": "sitk.SLICImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1SLICImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::STAPLEImageFilter",
+   "name": "STAPLEImageFilter",
+   "aka": "sitk.STAPLEImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1STAPLEImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::SaltAndPepperNoiseImageFilter",
+   "name": "SaltAndPepperNoiseImageFilter",
+   "aka": "sitk.SaltAndPepperNoiseImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1SaltAndPepperNoiseImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ScalarChanAndVeseDenseLevelSetImageFilter",
+   "name": "ScalarChanAndVeseDenseLevelSetImageFilter",
+   "aka": "sitk.ScalarChanAndVeseDenseLevelSetImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ScalarChanAndVeseDenseLevelSetImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ScalarConnectedComponentImageFilter",
+   "name": "ScalarConnectedComponentImageFilter",
+   "aka": "sitk.ScalarConnectedComponentImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ScalarConnectedComponentImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ScalarImageKmeansImageFilter",
+   "name": "ScalarImageKmeansImageFilter",
+   "aka": "sitk.ScalarImageKmeansImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ScalarImageKmeansImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ScalarToRGBColormapImageFilter",
+   "name": "ScalarToRGBColormapImageFilter",
+   "aka": "sitk.ScalarToRGBColormapImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ScalarToRGBColormapImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ShanbhagThresholdImageFilter",
+   "name": "ShanbhagThresholdImageFilter",
+   "aka": "sitk.ShanbhagThresholdImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ShanbhagThresholdImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ShapeDetectionLevelSetImageFilter",
+   "name": "ShapeDetectionLevelSetImageFilter",
+   "aka": "sitk.ShapeDetectionLevelSetImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ShapeDetectionLevelSetImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ShiftScaleImageFilter",
+   "name": "ShiftScaleImageFilter",
+   "aka": "sitk.ShiftScaleImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ShiftScaleImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ShotNoiseImageFilter",
+   "name": "ShotNoiseImageFilter",
+   "aka": "sitk.ShotNoiseImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ShotNoiseImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ShrinkImageFilter",
+   "name": "ShrinkImageFilter",
+   "aka": "sitk.ShrinkImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ShrinkImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::SigmoidImageFilter",
+   "name": "SigmoidImageFilter",
+   "aka": "sitk.SigmoidImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1SigmoidImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::SignedDanielssonDistanceMapImageFilter",
+   "name": "SignedDanielssonDistanceMapImageFilter",
+   "aka": "sitk.SignedDanielssonDistanceMapImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1SignedDanielssonDistanceMapImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::SignedMaurerDistanceMapImageFilter",
+   "name": "SignedMaurerDistanceMapImageFilter",
+   "aka": "sitk.SignedMaurerDistanceMapImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1SignedMaurerDistanceMapImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::SimilarityIndexImageFilter",
+   "name": "SimilarityIndexImageFilter",
+   "aka": "sitk.SimilarityIndexImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1SimilarityIndexImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::SimpleContourExtractorImageFilter",
+   "name": "SimpleContourExtractorImageFilter",
+   "aka": "sitk.SimpleContourExtractorImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1SimpleContourExtractorImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::SinImageFilter",
+   "name": "SinImageFilter",
+   "aka": "sitk.SinImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1SinImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::SliceImageFilter",
+   "name": "SliceImageFilter",
+   "aka": "sitk.SliceImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1SliceImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::SmoothingRecursiveGaussianImageFilter",
+   "name": "SmoothingRecursiveGaussianImageFilter",
+   "aka": "sitk.SmoothingRecursiveGaussianImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1SmoothingRecursiveGaussianImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::SobelEdgeDetectionImageFilter",
+   "name": "SobelEdgeDetectionImageFilter",
+   "aka": "sitk.SobelEdgeDetectionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1SobelEdgeDetectionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::SpeckleNoiseImageFilter",
+   "name": "SpeckleNoiseImageFilter",
+   "aka": "sitk.SpeckleNoiseImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1SpeckleNoiseImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::SqrtImageFilter",
+   "name": "SqrtImageFilter",
+   "aka": "sitk.SqrtImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1SqrtImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::SquareImageFilter",
+   "name": "SquareImageFilter",
+   "aka": "sitk.SquareImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1SquareImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::SquaredDifferenceImageFilter",
+   "name": "SquaredDifferenceImageFilter",
+   "aka": "sitk.SquaredDifferenceImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1SquaredDifferenceImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::StandardDeviationProjectionImageFilter",
+   "name": "StandardDeviationProjectionImageFilter",
+   "aka": "sitk.StandardDeviationProjectionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1StandardDeviationProjectionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::StatisticsImageFilter",
+   "name": "StatisticsImageFilter",
+   "aka": "sitk.StatisticsImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1StatisticsImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::StochasticFractalDimensionImageFilter",
+   "name": "StochasticFractalDimensionImageFilter",
+   "aka": "sitk.StochasticFractalDimensionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1StochasticFractalDimensionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::SubtractImageFilter",
+   "name": "SubtractImageFilter",
+   "aka": "sitk.SubtractImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1SubtractImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::SumProjectionImageFilter",
+   "name": "SumProjectionImageFilter",
+   "aka": "sitk.SumProjectionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1SumProjectionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::TanImageFilter",
+   "name": "TanImageFilter",
+   "aka": "sitk.TanImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1TanImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::TernaryAddImageFilter",
+   "name": "TernaryAddImageFilter",
+   "aka": "sitk.TernaryAddImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1TernaryAddImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::TernaryMagnitudeImageFilter",
+   "name": "TernaryMagnitudeImageFilter",
+   "aka": "sitk.TernaryMagnitudeImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1TernaryMagnitudeImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::TernaryMagnitudeSquaredImageFilter",
+   "name": "TernaryMagnitudeSquaredImageFilter",
+   "aka": "sitk.TernaryMagnitudeSquaredImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1TernaryMagnitudeSquaredImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ThresholdImageFilter",
+   "name": "ThresholdImageFilter",
+   "aka": "sitk.ThresholdImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ThresholdImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ThresholdMaximumConnectedComponentsImageFilter",
+   "name": "ThresholdMaximumConnectedComponentsImageFilter",
+   "aka": "sitk.ThresholdMaximumConnectedComponentsImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ThresholdMaximumConnectedComponentsImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ThresholdSegmentationLevelSetImageFilter",
+   "name": "ThresholdSegmentationLevelSetImageFilter",
+   "aka": "sitk.ThresholdSegmentationLevelSetImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ThresholdSegmentationLevelSetImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::TikhonovDeconvolutionImageFilter",
+   "name": "TikhonovDeconvolutionImageFilter",
+   "aka": "sitk.TikhonovDeconvolutionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1TikhonovDeconvolutionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::TileImageFilter",
+   "name": "TileImageFilter",
+   "aka": "sitk.TileImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1TileImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::TobogganImageFilter",
+   "name": "TobogganImageFilter",
+   "aka": "sitk.TobogganImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1TobogganImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::TransformGeometryImageFilter",
+   "name": "TransformGeometryImageFilter",
+   "aka": "sitk.TransformGeometryImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1TransformGeometryImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::TriangleThresholdImageFilter",
+   "name": "TriangleThresholdImageFilter",
+   "aka": "sitk.TriangleThresholdImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1TriangleThresholdImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::UnaryMinusImageFilter",
+   "name": "UnaryMinusImageFilter",
+   "aka": "sitk.UnaryMinusImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1UnaryMinusImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::UnsharpMaskImageFilter",
+   "name": "UnsharpMaskImageFilter",
+   "aka": "sitk.UnsharpMaskImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1UnsharpMaskImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ValuedRegionalMaximaImageFilter",
+   "name": "ValuedRegionalMaximaImageFilter",
+   "aka": "sitk.ValuedRegionalMaximaImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ValuedRegionalMaximaImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ValuedRegionalMinimaImageFilter",
+   "name": "ValuedRegionalMinimaImageFilter",
+   "aka": "sitk.ValuedRegionalMinimaImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ValuedRegionalMinimaImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::VectorConfidenceConnectedImageFilter",
+   "name": "VectorConfidenceConnectedImageFilter",
+   "aka": "sitk.VectorConfidenceConnectedImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1VectorConfidenceConnectedImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::VectorConnectedComponentImageFilter",
+   "name": "VectorConnectedComponentImageFilter",
+   "aka": "sitk.VectorConnectedComponentImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1VectorConnectedComponentImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::VectorIndexSelectionCastImageFilter",
+   "name": "VectorIndexSelectionCastImageFilter",
+   "aka": "sitk.VectorIndexSelectionCastImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1VectorIndexSelectionCastImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::VectorMagnitudeImageFilter",
+   "name": "VectorMagnitudeImageFilter",
+   "aka": "sitk.VectorMagnitudeImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1VectorMagnitudeImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::VotingBinaryHoleFillingImageFilter",
+   "name": "VotingBinaryHoleFillingImageFilter",
+   "aka": "sitk.VotingBinaryHoleFillingImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1VotingBinaryHoleFillingImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::VotingBinaryImageFilter",
+   "name": "VotingBinaryImageFilter",
+   "aka": "sitk.VotingBinaryImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1VotingBinaryImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::VotingBinaryIterativeHoleFillingImageFilter",
+   "name": "VotingBinaryIterativeHoleFillingImageFilter",
+   "aka": "sitk.VotingBinaryIterativeHoleFillingImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1VotingBinaryIterativeHoleFillingImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::WarpImageFilter",
+   "name": "WarpImageFilter",
+   "aka": "sitk.WarpImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1WarpImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::WhiteTopHatImageFilter",
+   "name": "WhiteTopHatImageFilter",
+   "aka": "sitk.WhiteTopHatImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1WhiteTopHatImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::WienerDeconvolutionImageFilter",
+   "name": "WienerDeconvolutionImageFilter",
+   "aka": "sitk.WienerDeconvolutionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1WienerDeconvolutionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::WrapPadImageFilter",
+   "name": "WrapPadImageFilter",
+   "aka": "sitk.WrapPadImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1WrapPadImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::XorImageFilter",
+   "name": "XorImageFilter",
+   "aka": "sitk.XorImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1XorImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::YenThresholdImageFilter",
+   "name": "YenThresholdImageFilter",
+   "aka": "sitk.YenThresholdImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1YenThresholdImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ZeroCrossingBasedEdgeDetectionImageFilter",
+   "name": "ZeroCrossingBasedEdgeDetectionImageFilter",
+   "aka": "sitk.ZeroCrossingBasedEdgeDetectionImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ZeroCrossingBasedEdgeDetectionImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ZeroCrossingImageFilter",
+   "name": "ZeroCrossingImageFilter",
+   "aka": "sitk.ZeroCrossingImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ZeroCrossingImageFilter.html",
+   "dois": []
+  },
+  {
+   "id": "itk::ZeroFluxNeumannPadImageFilter",
+   "name": "ZeroFluxNeumannPadImageFilter",
+   "aka": "sitk.ZeroFluxNeumannPadImageFilter",
+   "kind": "class",
+   "module": "ITK",
+   "url": "https://docs.itk.org/projects/doxygen/en/stable/classitk_1_1ZeroFluxNeumannPadImageFilter.html",
+   "dois": []
+  }
+ ]
+}

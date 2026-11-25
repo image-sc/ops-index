@@ -1,0 +1,52 @@
+id: matlab
+name: MATLAB Image Processing Toolbox
+language: MATLAB
+license: Proprietary
+url: https://www.mathworks.com/products/image-processing.html
+paradigm: [function, flag]
+open: false
+adapter: matlab
+notes: >-
+  Closed source. Behavior is documented by MathWorks but cannot be checked
+  in CI; evidence about MATLAB is entered by hand, with the release it was
+  checked against.
+hints:
+  scope: [graythresh, otsuthresh, multithresh, imbinarize, imgaussfilt, imgaussfilt3, edge]
+  contracts:
+    threshold.global: value
+  overrides:
+    - symbol: graythresh
+      contract: value
+      notes: Returns the threshold scaled to [0, 1].
+      example: |
+        I = imread("coins.png");
+        level = graythresh(I);
+        BW = imbinarize(I, level);
+    - symbol: otsuthresh
+      contract: value-from-histogram
+      notes: Takes histogram counts; returns the threshold scaled to [0, 1].
+    - symbol: multithresh
+      contract: value
+    - symbol: imbinarize
+      algorithm: otsu
+      contract: mask
+      binding: {method: global}
+      name: 'imbinarize(I, "global")'
+      notes: The default "global" method is Otsu's.
+    - symbol: imgaussfilt
+      algorithm: gaussian-blur
+      contract: filter
+      notes: 2D. Default filter size 2⌈2σ⌉+1; default padding "replicate".
+    - symbol: imgaussfilt3
+      algorithm: gaussian-blur
+      contract: filter
+      notes: 3D.
+    - symbol: edge
+      algorithm: canny
+      contract: edge-map
+      binding: {method: Canny}
+      name: 'edge(I, "Canny")'
+      steps: {smoothing: gaussian-blur, edge linking: hysteresis-threshold}
+      example: |
+        I = imread("coins.png");
+        BW = edge(I, "Canny");

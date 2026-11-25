@@ -1,0 +1,26 @@
+id: scikit-ops
+name: scikit-ops
+language: Python
+license: BSD-2-Clause
+url: https://github.com/apposed/scikit-ops
+source: https://github.com/apposed/scikit-ops
+paradigm: [registry]
+adapter: scikit_ops
+notes: >-
+  Each op is a plain Python function, run in its own environment through
+  Appose. Many ops wrap scikit-image; they are listed here as implementations
+  of their own, since their parameters and defaults can differ.
+hints:
+  ref: main
+  boilerplate: [skop, ops, threshold, smooth, edges]
+  scope: ['skop.ops.threshold:*', 'skop.ops.smooth:*', 'skop.ops.edges:*']
+  contracts:
+    threshold.global: mask
+    smooth: filter
+  rules:
+    - pattern: 'skop\.ops\.threshold:(?P<name>[a-z]+)'
+      algorithm: '{name}'
+      contract: mask
+    - pattern: 'skop\.ops\.smooth:(?P<name>[a-z]+)'
+      algorithm: '{name}'
+      contract: filter

@@ -1,0 +1,50 @@
+id: scikit-image
+name: scikit-image
+language: Python
+license: BSD-3-Clause
+url: https://scikit-image.org
+source: https://github.com/scikit-image/scikit-image
+paradigm: [function]
+adapter: scikit_image
+hints:
+  modules: [skimage.filters, skimage.feature]
+  boilerplate: [skimage, filters, feature, threshold, apply]
+  scope:
+    - skimage.filters.threshold_*
+    - skimage.filters.apply_hysteresis_threshold
+    - skimage.filters.gaussian
+    - skimage.feature.canny
+  contracts:
+    threshold.global: value
+  rules:
+    - pattern: 'skimage\.filters\.threshold_(?P<name>[a-z]+)'
+      algorithm: '{name}'
+      contract: value
+  exclude:
+    - symbol: skimage.filters.threshold_local
+      reason: Local thresholding is not yet indexed.
+    - symbol: skimage.filters.threshold_niblack
+      reason: Local thresholding is not yet indexed.
+    - symbol: skimage.filters.threshold_sauvola
+      reason: Local thresholding is not yet indexed.
+  overrides:
+    - symbol: skimage.filters.threshold_otsu
+      algorithm: otsu
+      contract: value
+      example: |
+        from skimage import data, filters
+        image = data.camera()
+        t = filters.threshold_otsu(image)
+        mask = image > t
+    - symbol: skimage.filters.gaussian
+      notes: Truncates the kernel at 4σ. Converts integer images to float unless `preserve_range` is set.
+      example: |
+        from skimage import data, filters
+        blurred = filters.gaussian(data.camera(), sigma=2)
+    - symbol: skimage.feature.canny
+      contract: edge-map
+      steps: {smoothing: gaussian-blur, edge linking: hysteresis-threshold}
+      notes: Smooths with a Gaussian of the given σ first. Thresholds may be given as quantiles.
+      example: |
+        from skimage import data, feature
+        edges = feature.canny(data.camera(), sigma=2)

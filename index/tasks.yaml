@@ -1,0 +1,53 @@
+# Tasks: what is achieved. Algorithms say how.
+#
+# namespace: the op-name prefix for the task's algorithms.
+# contracts: the shapes in which the task's algorithms can be called.
+
+- id: threshold
+  title: Thresholding
+  summary: Separate pixels into classes by comparing their values with one or more thresholds.
+  namespace: threshold
+
+- id: threshold.global
+  parent: threshold
+  title: Global thresholding
+  summary: >-
+    Choose one threshold for the whole image, usually from its histogram, and
+    classify each pixel by which side of it the pixel falls.
+  namespace: threshold
+  contracts:
+    - id: value
+      shape: image → threshold value
+    - id: value-from-histogram
+      shape: histogram → threshold value, or bin index
+    - id: mask
+      shape: image → binary mask
+
+- id: threshold.hysteresis
+  parent: threshold
+  title: Hysteresis thresholding
+  summary: >-
+    Classify with two thresholds: pixels above the high one are foreground, and
+    pixels above the low one are foreground if they connect to such a pixel.
+  namespace: threshold
+  contracts:
+    - id: mask
+      shape: image, low, high → binary mask
+
+- id: smooth
+  title: Smoothing
+  summary: Reduce noise or fine detail by replacing each pixel with a function of its neighbourhood.
+  namespace: smooth
+  contracts:
+    - id: filter
+      shape: image → image
+
+- id: edges
+  title: Edge detection
+  summary: Find where image intensity changes sharply.
+  namespace: edges
+  contracts:
+    - id: edge-map
+      shape: image → binary edge map
+    - id: edge-strength
+      shape: image → edge strength

@@ -1,0 +1,64 @@
+id: scijava-ops
+name: SciJava Ops
+language: Java (Python through scyjava)
+license: BSD-2-Clause
+url: https://ops.scijava.org
+source: https://github.com/scijava/scijava
+paradigm: [matcher]
+adapter: scijava_ops
+notes: >-
+  Ops are called by name; the matcher picks an implementation from the
+  argument types. Each symbol here is one op name in one declaring class.
+  This draft is harvested from a build of the scijava-ops-image/fiji-plugin-ops
+  branch, so it includes ops not yet released or merged.
+hints:
+  artifact: scijava-ops-image
+  release: 1.0.0
+  source_url: https://github.com/scijava/scijava/blob/scijava-ops-image/fiji-plugin-ops/scijava-ops-image/src/main/java
+  boilerplate: [threshold, filter, segment, edges]
+  scope:
+    - 'threshold.*@*'
+    - 'filter.gauss@*'
+    - 'filter.kuwahara*@*'
+    - 'segment.canny*@*'
+  contracts:
+    smooth: filter
+    edges: edge-map
+  rules:
+    - pattern: 'threshold\.(?P<name>\w+)@Compute\w+Threshold'
+      algorithm: '{name}'
+      contract: value-from-histogram
+    - pattern: 'threshold\.(?P<name>\w+)@ApplyThresholdMethod\$\w+'
+      algorithm: '{name}'
+      contract: mask
+  exclude:
+    - symbol: 'threshold.*@ApplyThresholdMethodLocal*'
+      reason: Local thresholding is not yet indexed.
+    - symbol: 'threshold.local*'
+      reason: Local thresholding is not yet indexed.
+    - symbol: 'threshold.apply@*'
+      reason: Applies a given threshold; no algorithm.
+  overrides:
+    - symbol: 'threshold.ij1@ComputeIJ1Threshold'
+      algorithm: isodata#imagej-default
+      contract: value-from-histogram
+    - symbol: 'threshold.ij1@ApplyThresholdMethod$IJ1'
+      algorithm: isodata#imagej-default
+      contract: mask
+    - symbol: 'filter.gauss@Gaussians.gaussRAISingleSigma'
+      algorithm: gaussian-blur
+      contract: filter
+      notes: Wraps ImgLib2's Gauss3, which truncates the kernel at 3σ.
+      example: |
+        // Groovy, in Fiji
+        #@ OpEnvironment ops
+        #@ Img image
+        blurred = ops.op("filter.gauss").input(image, 2.0).apply()
+    - symbol: 'threshold.otsu@ApplyThresholdMethod$Otsu'
+      algorithm: otsu
+      contract: mask
+      example: |
+        // Groovy, in Fiji
+        #@ OpEnvironment ops
+        #@ Img image
+        mask = ops.op("threshold.otsu").input(image).apply()

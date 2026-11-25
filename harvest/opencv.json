@@ -1,0 +1,4142 @@
+{
+ "toolkit": "opencv",
+ "version": "5.1.0",
+ "source": "installed package opencv-python-headless (PyPI)",
+ "harvested": "2026-11-24",
+ "symbols": [
+  {
+   "id": "ALIKED_create",
+   "name": "ALIKED_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "ANNIndex_create",
+   "name": "ANNIndex_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "AffineFeature_create",
+   "name": "AffineFeature_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "BFMatcher_create",
+   "name": "BFMatcher_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "CV_16BFC",
+   "name": "CV_16BFC",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "CV_16FC",
+   "name": "CV_16FC",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "CV_16SC",
+   "name": "CV_16SC",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "CV_16UC",
+   "name": "CV_16UC",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "CV_32FC",
+   "name": "CV_32FC",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "CV_32SC",
+   "name": "CV_32SC",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "CV_32UC",
+   "name": "CV_32UC",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "CV_64FC",
+   "name": "CV_64FC",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "CV_64SC",
+   "name": "CV_64SC",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "CV_64UC",
+   "name": "CV_64UC",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "CV_8F_E4M3FNC",
+   "name": "CV_8F_E4M3FNC",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "CV_8F_E4M3FNUZC",
+   "name": "CV_8F_E4M3FNUZC",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "CV_8SC",
+   "name": "CV_8SC",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "CV_8UC",
+   "name": "CV_8UC",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "CV_BoolC",
+   "name": "CV_BoolC",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "CV_MAKETYPE",
+   "name": "CV_MAKETYPE",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "CamShift",
+   "name": "CamShift",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "Canny",
+   "name": "Canny",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/dd/d1a/group__imgproc__feature.html#ga04723e007ed888ddf11d9ba04e2232de",
+   "dois": []
+  },
+  {
+   "id": "DISK_create",
+   "name": "DISK_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "DISK_createFromMemory",
+   "name": "DISK_createFromMemory",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "DISOpticalFlow_create",
+   "name": "DISOpticalFlow_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "DescriptorMatcher_create",
+   "name": "DescriptorMatcher_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "EMD",
+   "name": "EMD",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "FaceDetectorYN_create",
+   "name": "FaceDetectorYN_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "FaceRecognizerSF_create",
+   "name": "FaceRecognizerSF_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "FarnebackOpticalFlow_create",
+   "name": "FarnebackOpticalFlow_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "FastFeatureDetector_create",
+   "name": "FastFeatureDetector_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "FlannBasedMatcher_create",
+   "name": "FlannBasedMatcher_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "FontFace_setBuiltinFont",
+   "name": "FontFace_setBuiltinFont",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "GFTTDetector_create",
+   "name": "GFTTDetector_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "GaussianBlur",
+   "name": "GaussianBlur",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/d4/d86/group__imgproc__filter.html#gaabe8c836e97159a9193fb0b11ac52cf1",
+   "dois": []
+  },
+  {
+   "id": "HoughCircles",
+   "name": "HoughCircles",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "HoughCirclesWithAccumulator",
+   "name": "HoughCirclesWithAccumulator",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "HoughLines",
+   "name": "HoughLines",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "HoughLinesP",
+   "name": "HoughLinesP",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "HoughLinesPointSet",
+   "name": "HoughLinesPointSet",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "HoughLinesWithAccumulator",
+   "name": "HoughLinesWithAccumulator",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "HuMoments",
+   "name": "HuMoments",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "KeyPoint_convert",
+   "name": "KeyPoint_convert",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "KeyPoint_overlap",
+   "name": "KeyPoint_overlap",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "LUT",
+   "name": "LUT",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "Laplacian",
+   "name": "Laplacian",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "LightGlueMatcher_create",
+   "name": "LightGlueMatcher_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "LightGlueMatcher_createFromMemory",
+   "name": "LightGlueMatcher_createFromMemory",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "MSER_create",
+   "name": "MSER_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "Mahalanobis",
+   "name": "Mahalanobis",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "ORB_create",
+   "name": "ORB_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "Octree_createWithDepth",
+   "name": "Octree_createWithDepth",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "Octree_createWithResolution",
+   "name": "Octree_createWithResolution",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "PCABackProject",
+   "name": "PCABackProject",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "PCACompute",
+   "name": "PCACompute",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "PCACompute2",
+   "name": "PCACompute2",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "PCAProject",
+   "name": "PCAProject",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "PSNR",
+   "name": "PSNR",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "QRCodeEncoder_create",
+   "name": "QRCodeEncoder_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "RQDecomp3x3",
+   "name": "RQDecomp3x3",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "RgbdNormals_create",
+   "name": "RgbdNormals_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "Rodrigues",
+   "name": "Rodrigues",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "SIFT_create",
+   "name": "SIFT_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "SVBackSubst",
+   "name": "SVBackSubst",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "SVDecomp",
+   "name": "SVDecomp",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "Scharr",
+   "name": "Scharr",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "SimpleBlobDetector_create",
+   "name": "SimpleBlobDetector_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "Sobel",
+   "name": "Sobel",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "SparsePyrLKOpticalFlow_create",
+   "name": "SparsePyrLKOpticalFlow_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "StereoBM_create",
+   "name": "StereoBM_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "StereoSGBM_create",
+   "name": "StereoSGBM_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "Stitcher_create",
+   "name": "Stitcher_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "TrackerDaSiamRPN_create",
+   "name": "TrackerDaSiamRPN_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "TrackerMIL_create",
+   "name": "TrackerMIL_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "TrackerNano_create",
+   "name": "TrackerNano_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "TrackerVit_create",
+   "name": "TrackerVit_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "UMat_context",
+   "name": "UMat_context",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "UMat_queue",
+   "name": "UMat_queue",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "VariationalRefinement_create",
+   "name": "VariationalRefinement_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "VideoCapture_waitAny",
+   "name": "VideoCapture_waitAny",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "VideoWriter_fourcc",
+   "name": "VideoWriter_fourcc",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "XFeat_create",
+   "name": "XFeat_create",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "XFeat_createFromMemory",
+   "name": "XFeat_createFromMemory",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "absdiff",
+   "name": "absdiff",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "accumulate",
+   "name": "accumulate",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "accumulateProduct",
+   "name": "accumulateProduct",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "accumulateSquare",
+   "name": "accumulateSquare",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "accumulateWeighted",
+   "name": "accumulateWeighted",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "adaptiveThreshold",
+   "name": "adaptiveThreshold",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/d7/d1b/group__imgproc__misc.html#ga72b913f352e4a1b1b397736707afcde3",
+   "dois": []
+  },
+  {
+   "id": "adaptiveThreshold[ADAPTIVE_THRESH_GAUSSIAN_C]",
+   "name": "cv2.adaptiveThreshold(…, cv2.ADAPTIVE_THRESH_GAUSSIAN_C)",
+   "kind": "flag",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/d7/d1b/group__imgproc__misc.html#ga72b913f352e4a1b1b397736707afcde3",
+   "binding": {
+    "flag": "ADAPTIVE_THRESH_GAUSSIAN_C"
+   },
+   "dois": []
+  },
+  {
+   "id": "adaptiveThreshold[ADAPTIVE_THRESH_MEAN_C]",
+   "name": "cv2.adaptiveThreshold(…, cv2.ADAPTIVE_THRESH_MEAN_C)",
+   "kind": "flag",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/d7/d1b/group__imgproc__misc.html#ga72b913f352e4a1b1b397736707afcde3",
+   "binding": {
+    "flag": "ADAPTIVE_THRESH_MEAN_C"
+   },
+   "dois": []
+  },
+  {
+   "id": "add",
+   "name": "add",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "addText",
+   "name": "addText",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "addWeighted",
+   "name": "addWeighted",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "alphaComposite",
+   "name": "alphaComposite",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "applyColorMap",
+   "name": "applyColorMap",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "approxEnclosingSphere3D",
+   "name": "approxEnclosingSphere3D",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "approxPolyDP",
+   "name": "approxPolyDP",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "approxPolyN",
+   "name": "approxPolyN",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "arcLength",
+   "name": "arcLength",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "arrowedLine",
+   "name": "arrowedLine",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "batchDistance",
+   "name": "batchDistance",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "bilateralFilter",
+   "name": "bilateralFilter",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "bitwise_and",
+   "name": "bitwise_and",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "bitwise_not",
+   "name": "bitwise_not",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "bitwise_or",
+   "name": "bitwise_or",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "bitwise_xor",
+   "name": "bitwise_xor",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "blendLinear",
+   "name": "blendLinear",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "blur",
+   "name": "blur",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "bootstrap",
+   "name": "bootstrap",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "borderInterpolate",
+   "name": "borderInterpolate",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "boundingBox3D",
+   "name": "boundingBox3D",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "boundingRect",
+   "name": "boundingRect",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "boxFilter",
+   "name": "boxFilter",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "boxPoints",
+   "name": "boxPoints",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "broadcast",
+   "name": "broadcast",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "buildMST",
+   "name": "buildMST",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "buildOpticalFlowPyramid",
+   "name": "buildOpticalFlowPyramid",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "calcBackProject",
+   "name": "calcBackProject",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "calcCovarMatrix",
+   "name": "calcCovarMatrix",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "calcHist",
+   "name": "calcHist",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "calcOpticalFlowFarneback",
+   "name": "calcOpticalFlowFarneback",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "calcOpticalFlowPyrLK",
+   "name": "calcOpticalFlowPyrLK",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "calibrateCamera",
+   "name": "calibrateCamera",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "calibrateCameraExtended",
+   "name": "calibrateCameraExtended",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "calibrateCameraRO",
+   "name": "calibrateCameraRO",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "calibrateCameraROExtended",
+   "name": "calibrateCameraROExtended",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "calibrateHandEye",
+   "name": "calibrateHandEye",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "calibrateMultiview",
+   "name": "calibrateMultiview",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "calibrateMultiviewExtended",
+   "name": "calibrateMultiviewExtended",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "calibrateRobotWorldHandEye",
+   "name": "calibrateRobotWorldHandEye",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "calibrationMatrixValues",
+   "name": "calibrationMatrixValues",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "cartToPolar",
+   "name": "cartToPolar",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "checkChessboard",
+   "name": "checkChessboard",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "checkHardwareSupport",
+   "name": "checkHardwareSupport",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "checkRange",
+   "name": "checkRange",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "circle",
+   "name": "circle",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "clipLine",
+   "name": "clipLine",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "colorChange",
+   "name": "colorChange",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "compare",
+   "name": "compare",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "compareHist",
+   "name": "compareHist",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "completeSymm",
+   "name": "completeSymm",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "composeRT",
+   "name": "composeRT",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "computeCorrespondEpilines",
+   "name": "computeCorrespondEpilines",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "computeECC",
+   "name": "computeECC",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "concat",
+   "name": "concat",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "connectedComponents",
+   "name": "connectedComponents",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "connectedComponentsWithAlgorithm",
+   "name": "connectedComponentsWithAlgorithm",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "connectedComponentsWithStats",
+   "name": "connectedComponentsWithStats",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "connectedComponentsWithStatsWithAlgorithm",
+   "name": "connectedComponentsWithStatsWithAlgorithm",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "contourArea",
+   "name": "contourArea",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "convertMaps",
+   "name": "convertMaps",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "convertPointsFromHomogeneous",
+   "name": "convertPointsFromHomogeneous",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "convertPointsToHomogeneous",
+   "name": "convertPointsToHomogeneous",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "convertScaleAbs",
+   "name": "convertScaleAbs",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "convexHull",
+   "name": "convexHull",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "convexityDefects",
+   "name": "convexityDefects",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "copyMakeBorder",
+   "name": "copyMakeBorder",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "copyTo",
+   "name": "copyTo",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "cornerEigenValsAndVecs",
+   "name": "cornerEigenValsAndVecs",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "cornerHarris",
+   "name": "cornerHarris",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "cornerMinEigenVal",
+   "name": "cornerMinEigenVal",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "cornerSubPix",
+   "name": "cornerSubPix",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "correctChromaticAberration",
+   "name": "correctChromaticAberration",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "correctMatches",
+   "name": "correctMatches",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "countNonZero",
+   "name": "countNonZero",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "createAlignMTB",
+   "name": "createAlignMTB",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "createBackgroundSubtractorKNN",
+   "name": "createBackgroundSubtractorKNN",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "createBackgroundSubtractorMOG2",
+   "name": "createBackgroundSubtractorMOG2",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "createButton",
+   "name": "createButton",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "createCLAHE",
+   "name": "createCLAHE",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "createCalibrateDebevec",
+   "name": "createCalibrateDebevec",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "createCalibrateRobertson",
+   "name": "createCalibrateRobertson",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "createGeneralizedHoughBallard",
+   "name": "createGeneralizedHoughBallard",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "createGeneralizedHoughGuil",
+   "name": "createGeneralizedHoughGuil",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "createHanningWindow",
+   "name": "createHanningWindow",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "createLineSegmentDetector",
+   "name": "createLineSegmentDetector",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "createMergeDebevec",
+   "name": "createMergeDebevec",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "createMergeMertens",
+   "name": "createMergeMertens",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "createMergeRobertson",
+   "name": "createMergeRobertson",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "createMeshBPA",
+   "name": "createMeshBPA",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "createTonemap",
+   "name": "createTonemap",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "createTonemapDrago",
+   "name": "createTonemapDrago",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "createTonemapMantiuk",
+   "name": "createTonemapMantiuk",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "createTonemapReinhard",
+   "name": "createTonemapReinhard",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "createTrackbar",
+   "name": "createTrackbar",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "cubeRoot",
+   "name": "cubeRoot",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "currentUIFramework",
+   "name": "currentUIFramework",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "cvtColor",
+   "name": "cvtColor",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "cvtColorTwoPlane",
+   "name": "cvtColorTwoPlane",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "dct",
+   "name": "dct",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "decodeGaussianSplats",
+   "name": "decodeGaussianSplats",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "decodeGaussianSplatsPacked",
+   "name": "decodeGaussianSplatsPacked",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "decolor",
+   "name": "decolor",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "decomposeEssentialMat",
+   "name": "decomposeEssentialMat",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "decomposeHomographyMat",
+   "name": "decomposeHomographyMat",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "decomposeProjectionMatrix",
+   "name": "decomposeProjectionMatrix",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "demosaicing",
+   "name": "demosaicing",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "denoise_TVL1",
+   "name": "denoise_TVL1",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "depthTo3d",
+   "name": "depthTo3d",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "depthTo3dSparse",
+   "name": "depthTo3dSparse",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "destroyAllWindows",
+   "name": "destroyAllWindows",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "destroyWindow",
+   "name": "destroyWindow",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "detailEnhance",
+   "name": "detailEnhance",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "determinant",
+   "name": "determinant",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "dft",
+   "name": "dft",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "dilate",
+   "name": "dilate",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "displayOverlay",
+   "name": "displayOverlay",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "displayStatusBar",
+   "name": "displayStatusBar",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "distanceTransform",
+   "name": "distanceTransform",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "distanceTransformWithLabels",
+   "name": "distanceTransformWithLabels",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "divSpectrums",
+   "name": "divSpectrums",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "divide",
+   "name": "divide",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "dnn_registerLayer",
+   "name": "dnn_registerLayer",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "dnn_unregisterLayer",
+   "name": "dnn_unregisterLayer",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "drawChessboardCorners",
+   "name": "drawChessboardCorners",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "drawContours",
+   "name": "drawContours",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "drawFrameAxes",
+   "name": "drawFrameAxes",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "drawKeypoints",
+   "name": "drawKeypoints",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "drawMarker",
+   "name": "drawMarker",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "drawMatches",
+   "name": "drawMatches",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "drawMatchesKnn",
+   "name": "drawMatchesKnn",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "edgePreservingFilter",
+   "name": "edgePreservingFilter",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "eigen",
+   "name": "eigen",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "eigenNonSymmetric",
+   "name": "eigenNonSymmetric",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "ellipse",
+   "name": "ellipse",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "ellipse2Poly",
+   "name": "ellipse2Poly",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "equalizeHist",
+   "name": "equalizeHist",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "erode",
+   "name": "erode",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "estimateAffine2D",
+   "name": "estimateAffine2D",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "estimateAffine3D",
+   "name": "estimateAffine3D",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "estimateAffinePartial2D",
+   "name": "estimateAffinePartial2D",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "estimateChessboardSharpness",
+   "name": "estimateChessboardSharpness",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "estimateMedianSpacing",
+   "name": "estimateMedianSpacing",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "estimateTranslation2D",
+   "name": "estimateTranslation2D",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "estimateTranslation3D",
+   "name": "estimateTranslation3D",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "exp",
+   "name": "exp",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "extractChannel",
+   "name": "extractChannel",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "fastAtan2",
+   "name": "fastAtan2",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "fastNlMeansDenoising",
+   "name": "fastNlMeansDenoising",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "fastNlMeansDenoisingColored",
+   "name": "fastNlMeansDenoisingColored",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "fastNlMeansDenoisingColoredMulti",
+   "name": "fastNlMeansDenoisingColoredMulti",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "fastNlMeansDenoisingMulti",
+   "name": "fastNlMeansDenoisingMulti",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "fillConvexPoly",
+   "name": "fillConvexPoly",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "fillPoly",
+   "name": "fillPoly",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "filter2D",
+   "name": "filter2D",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "filter2Dp",
+   "name": "filter2Dp",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "filterHomographyDecompByVisibleRefpoints",
+   "name": "filterHomographyDecompByVisibleRefpoints",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "filterSpeckles",
+   "name": "filterSpeckles",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "find4QuadCornerSubpix",
+   "name": "find4QuadCornerSubpix",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "findChessboardCorners",
+   "name": "findChessboardCorners",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "findChessboardCornersSB",
+   "name": "findChessboardCornersSB",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "findChessboardCornersSBWithMeta",
+   "name": "findChessboardCornersSBWithMeta",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "findCirclesGrid",
+   "name": "findCirclesGrid",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "findContours",
+   "name": "findContours",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "findContoursLinkRuns",
+   "name": "findContoursLinkRuns",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "findEssentialMat",
+   "name": "findEssentialMat",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "findFundamentalMat",
+   "name": "findFundamentalMat",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "findHomography",
+   "name": "findHomography",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "findNonZero",
+   "name": "findNonZero",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "findPlanes",
+   "name": "findPlanes",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "findTransformECC",
+   "name": "findTransformECC",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "findTransformECCMultiScale",
+   "name": "findTransformECCMultiScale",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "findTransformECCWithMask",
+   "name": "findTransformECCWithMask",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "finiteMask",
+   "name": "finiteMask",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "fitEllipse",
+   "name": "fitEllipse",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "fitEllipseAMS",
+   "name": "fitEllipseAMS",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "fitEllipseDirect",
+   "name": "fitEllipseDirect",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "fitLine",
+   "name": "fitLine",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "flatten",
+   "name": "flatten",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "flip",
+   "name": "flip",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "flipND",
+   "name": "flipND",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "floodFill",
+   "name": "floodFill",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "gemm",
+   "name": "gemm",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getAffineTransform",
+   "name": "getAffineTransform",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getBuildInformation",
+   "name": "getBuildInformation",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getCPUFeaturesLine",
+   "name": "getCPUFeaturesLine",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getCPUTickCount",
+   "name": "getCPUTickCount",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getClosestEllipsePoints",
+   "name": "getClosestEllipsePoints",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getDefaultAlgorithmHint",
+   "name": "getDefaultAlgorithmHint",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getDefaultNewCameraMatrix",
+   "name": "getDefaultNewCameraMatrix",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getDerivKernels",
+   "name": "getDerivKernels",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getFontScaleFromHeight",
+   "name": "getFontScaleFromHeight",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getGaborKernel",
+   "name": "getGaborKernel",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getGaussianKernel",
+   "name": "getGaussianKernel",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getGaussianSplatPlyPropNames",
+   "name": "getGaussianSplatPlyPropNames",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getHardwareFeatureName",
+   "name": "getHardwareFeatureName",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getNumThreads",
+   "name": "getNumThreads",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getNumberOfCPUs",
+   "name": "getNumberOfCPUs",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getOptimalDFTSize",
+   "name": "getOptimalDFTSize",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getOptimalNewCameraMatrix",
+   "name": "getOptimalNewCameraMatrix",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getPerspectiveTransform",
+   "name": "getPerspectiveTransform",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getRectSubPix",
+   "name": "getRectSubPix",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getRotationMatrix2D",
+   "name": "getRotationMatrix2D",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getStructuringElement",
+   "name": "getStructuringElement",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getTextSize",
+   "name": "getTextSize",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getThreadNum",
+   "name": "getThreadNum",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getTickCount",
+   "name": "getTickCount",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getTickFrequency",
+   "name": "getTickFrequency",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getTrackbarPos",
+   "name": "getTrackbarPos",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getValidDisparityROI",
+   "name": "getValidDisparityROI",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getVersionMajor",
+   "name": "getVersionMajor",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getVersionMinor",
+   "name": "getVersionMinor",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getVersionRevision",
+   "name": "getVersionRevision",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getVersionString",
+   "name": "getVersionString",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getWindowImageRect",
+   "name": "getWindowImageRect",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "getWindowProperty",
+   "name": "getWindowProperty",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "goodFeaturesToTrack",
+   "name": "goodFeaturesToTrack",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "goodFeaturesToTrackWithQuality",
+   "name": "goodFeaturesToTrackWithQuality",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "grabCut",
+   "name": "grabCut",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "hasNonZero",
+   "name": "hasNonZero",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "haveImageReader",
+   "name": "haveImageReader",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "haveImageWriter",
+   "name": "haveImageWriter",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "hconcat",
+   "name": "hconcat",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "idct",
+   "name": "idct",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "idft",
+   "name": "idft",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "illuminationChange",
+   "name": "illuminationChange",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "imcount",
+   "name": "imcount",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "imdecode",
+   "name": "imdecode",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "imdecodeWithMetadata",
+   "name": "imdecodeWithMetadata",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "imdecodeanimation",
+   "name": "imdecodeanimation",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "imdecodemulti",
+   "name": "imdecodemulti",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "imencode",
+   "name": "imencode",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "imencodeWithMetadata",
+   "name": "imencodeWithMetadata",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "imencodeanimation",
+   "name": "imencodeanimation",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "imencodemulti",
+   "name": "imencodemulti",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "imread",
+   "name": "imread",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "imreadWithMetadata",
+   "name": "imreadWithMetadata",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "imreadanimation",
+   "name": "imreadanimation",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "imreadmulti",
+   "name": "imreadmulti",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "imshow",
+   "name": "imshow",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "imwrite",
+   "name": "imwrite",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "imwriteWithMetadata",
+   "name": "imwriteWithMetadata",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "imwriteanimation",
+   "name": "imwriteanimation",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "imwritemulti",
+   "name": "imwritemulti",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "inRange",
+   "name": "inRange",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "initCameraMatrix2D",
+   "name": "initCameraMatrix2D",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "initInverseRectificationMap",
+   "name": "initInverseRectificationMap",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "initUndistortRectifyMap",
+   "name": "initUndistortRectifyMap",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "inpaint",
+   "name": "inpaint",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "insertChannel",
+   "name": "insertChannel",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "integral",
+   "name": "integral",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "integral2",
+   "name": "integral2",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "integral3",
+   "name": "integral3",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "intersectConvexConvex",
+   "name": "intersectConvexConvex",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "invert",
+   "name": "invert",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "invertAffineTransform",
+   "name": "invertAffineTransform",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "isContourConvex",
+   "name": "isContourConvex",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "kmeans",
+   "name": "kmeans",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "line",
+   "name": "line",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "linearAssignment",
+   "name": "linearAssignment",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "loadChromaticAberrationParams",
+   "name": "loadChromaticAberrationParams",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "loadGaussianSplats",
+   "name": "loadGaussianSplats",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "loadMesh",
+   "name": "loadMesh",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "loadPointCloud",
+   "name": "loadPointCloud",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "loadWindowParameters",
+   "name": "loadWindowParameters",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "log",
+   "name": "log",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "magnitude",
+   "name": "magnitude",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "matMulDeriv",
+   "name": "matMulDeriv",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "matchShapes",
+   "name": "matchShapes",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "matchTemplate",
+   "name": "matchTemplate",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "max",
+   "name": "max",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "mean",
+   "name": "mean",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "meanShift",
+   "name": "meanShift",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "meanStdDev",
+   "name": "meanStdDev",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "medianBlur",
+   "name": "medianBlur",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "merge",
+   "name": "merge",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "min",
+   "name": "min",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "minAreaRect",
+   "name": "minAreaRect",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "minEnclosingCircle",
+   "name": "minEnclosingCircle",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "minEnclosingConvexPolygon",
+   "name": "minEnclosingConvexPolygon",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "minEnclosingTriangle",
+   "name": "minEnclosingTriangle",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "minMaxLoc",
+   "name": "minMaxLoc",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "mixChannels",
+   "name": "mixChannels",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "moments",
+   "name": "moments",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "morphologyEx",
+   "name": "morphologyEx",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "moveWindow",
+   "name": "moveWindow",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "mulSpectrums",
+   "name": "mulSpectrums",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "mulTransposed",
+   "name": "mulTransposed",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "multiply",
+   "name": "multiply",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "namedWindow",
+   "name": "namedWindow",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "norm",
+   "name": "norm",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "normalEstimate",
+   "name": "normalEstimate",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "normalize",
+   "name": "normalize",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "orientNormals",
+   "name": "orientNormals",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "orientNormalsConsistent",
+   "name": "orientNormalsConsistent",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "orientedBoundingBox3D",
+   "name": "orientedBoundingBox3D",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "patchNaNs",
+   "name": "patchNaNs",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "pencilSketch",
+   "name": "pencilSketch",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "perspectiveTransform",
+   "name": "perspectiveTransform",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "phase",
+   "name": "phase",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "phaseCorrelate",
+   "name": "phaseCorrelate",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "phaseCorrelateIterative",
+   "name": "phaseCorrelateIterative",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "pointPolygonTest",
+   "name": "pointPolygonTest",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "polarToCart",
+   "name": "polarToCart",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "pollKey",
+   "name": "pollKey",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "polylines",
+   "name": "polylines",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "pow",
+   "name": "pow",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "preCornerDetect",
+   "name": "preCornerDetect",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "projectPoints",
+   "name": "projectPoints",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "projectPointsSepJ",
+   "name": "projectPointsSepJ",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "putText",
+   "name": "putText",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "pyrDown",
+   "name": "pyrDown",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "pyrMeanShiftFiltering",
+   "name": "pyrMeanShiftFiltering",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "pyrUp",
+   "name": "pyrUp",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "randShuffle",
+   "name": "randShuffle",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "randn",
+   "name": "randn",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "randu",
+   "name": "randu",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "readOpticalFlow",
+   "name": "readOpticalFlow",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "recoverPose",
+   "name": "recoverPose",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "rectangle",
+   "name": "rectangle",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "rectangleIntersectionArea",
+   "name": "rectangleIntersectionArea",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "redirectError",
+   "name": "redirectError",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "reduce",
+   "name": "reduce",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "reduceArgMax",
+   "name": "reduceArgMax",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "reduceArgMin",
+   "name": "reduceArgMin",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "registerCameras",
+   "name": "registerCameras",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "registerCamerasExtended",
+   "name": "registerCamerasExtended",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "registerDepth",
+   "name": "registerDepth",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "remap",
+   "name": "remap",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "removeRadiusOutliers",
+   "name": "removeRadiusOutliers",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "removeStatisticalOutliers",
+   "name": "removeStatisticalOutliers",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "repeat",
+   "name": "repeat",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "reprojectImageTo3D",
+   "name": "reprojectImageTo3D",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "rescaleDepth",
+   "name": "rescaleDepth",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "reshape",
+   "name": "reshape",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "resize",
+   "name": "resize",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "resizeWindow",
+   "name": "resizeWindow",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "rotate",
+   "name": "rotate",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "rotatedRectangleIntersection",
+   "name": "rotatedRectangleIntersection",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "sampsonDistance",
+   "name": "sampsonDistance",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "saveMesh",
+   "name": "saveMesh",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "savePointCloud",
+   "name": "savePointCloud",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "saveWindowParameters",
+   "name": "saveWindowParameters",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "scaleAdd",
+   "name": "scaleAdd",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "seamlessClone",
+   "name": "seamlessClone",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "selectROI",
+   "name": "selectROI",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "selectROIs",
+   "name": "selectROIs",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "sepFilter2D",
+   "name": "sepFilter2D",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "setIdentity",
+   "name": "setIdentity",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "setMouseCallback",
+   "name": "setMouseCallback",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "setNumThreads",
+   "name": "setNumThreads",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "setRNGSeed",
+   "name": "setRNGSeed",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "setTrackbarMax",
+   "name": "setTrackbarMax",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "setTrackbarMin",
+   "name": "setTrackbarMin",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "setTrackbarPos",
+   "name": "setTrackbarPos",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "setUseExactNumpyDtypes",
+   "name": "setUseExactNumpyDtypes",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "setUseOptimized",
+   "name": "setUseOptimized",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "setWindowProperty",
+   "name": "setWindowProperty",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "setWindowTitle",
+   "name": "setWindowTitle",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "slice",
+   "name": "slice",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "solve",
+   "name": "solve",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "solveCubic",
+   "name": "solveCubic",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "solveLP",
+   "name": "solveLP",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "solveP3P",
+   "name": "solveP3P",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "solvePnP",
+   "name": "solvePnP",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "solvePnPGeneric",
+   "name": "solvePnPGeneric",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "solvePnPRansac",
+   "name": "solvePnPRansac",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "solvePnPRefineLM",
+   "name": "solvePnPRefineLM",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "solvePnPRefineVVS",
+   "name": "solvePnPRefineVVS",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "solvePoly",
+   "name": "solvePoly",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "sort",
+   "name": "sort",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "sortIdx",
+   "name": "sortIdx",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "spatialGradient",
+   "name": "spatialGradient",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "split",
+   "name": "split",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "sqrBoxFilter",
+   "name": "sqrBoxFilter",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "sqrt",
+   "name": "sqrt",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "squeeze",
+   "name": "squeeze",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "stackBlur",
+   "name": "stackBlur",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "startWindowThread",
+   "name": "startWindowThread",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "stereoCalibrate",
+   "name": "stereoCalibrate",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "stereoCalibrateExtended",
+   "name": "stereoCalibrateExtended",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "stereoRectify",
+   "name": "stereoRectify",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "stereoRectifyUncalibrated",
+   "name": "stereoRectifyUncalibrated",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "stylization",
+   "name": "stylization",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "subtract",
+   "name": "subtract",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "sumElems",
+   "name": "sumElems",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "texpr",
+   "name": "texpr",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "textureFlattening",
+   "name": "textureFlattening",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "threshold",
+   "name": "threshold",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/d7/d1b/group__imgproc__misc.html#gae8a4a146d1ca78c626a53577199e9c57",
+   "dois": []
+  },
+  {
+   "id": "thresholdWithMask",
+   "name": "thresholdWithMask",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "threshold[THRESH_BINARY]",
+   "name": "cv2.threshold(…, cv2.THRESH_BINARY)",
+   "kind": "flag",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/d7/d1b/group__imgproc__misc.html#gae8a4a146d1ca78c626a53577199e9c57",
+   "binding": {
+    "flag": "THRESH_BINARY"
+   },
+   "dois": []
+  },
+  {
+   "id": "threshold[THRESH_BINARY_INV]",
+   "name": "cv2.threshold(…, cv2.THRESH_BINARY_INV)",
+   "kind": "flag",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/d7/d1b/group__imgproc__misc.html#gae8a4a146d1ca78c626a53577199e9c57",
+   "binding": {
+    "flag": "THRESH_BINARY_INV"
+   },
+   "dois": []
+  },
+  {
+   "id": "threshold[THRESH_DRYRUN]",
+   "name": "cv2.threshold(…, cv2.THRESH_DRYRUN)",
+   "kind": "flag",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/d7/d1b/group__imgproc__misc.html#gae8a4a146d1ca78c626a53577199e9c57",
+   "binding": {
+    "flag": "THRESH_DRYRUN"
+   },
+   "dois": []
+  },
+  {
+   "id": "threshold[THRESH_OTSU]",
+   "name": "cv2.threshold(…, cv2.THRESH_OTSU)",
+   "kind": "flag",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/d7/d1b/group__imgproc__misc.html#gae8a4a146d1ca78c626a53577199e9c57",
+   "binding": {
+    "flag": "THRESH_OTSU"
+   },
+   "dois": []
+  },
+  {
+   "id": "threshold[THRESH_TOZERO]",
+   "name": "cv2.threshold(…, cv2.THRESH_TOZERO)",
+   "kind": "flag",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/d7/d1b/group__imgproc__misc.html#gae8a4a146d1ca78c626a53577199e9c57",
+   "binding": {
+    "flag": "THRESH_TOZERO"
+   },
+   "dois": []
+  },
+  {
+   "id": "threshold[THRESH_TOZERO_INV]",
+   "name": "cv2.threshold(…, cv2.THRESH_TOZERO_INV)",
+   "kind": "flag",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/d7/d1b/group__imgproc__misc.html#gae8a4a146d1ca78c626a53577199e9c57",
+   "binding": {
+    "flag": "THRESH_TOZERO_INV"
+   },
+   "dois": []
+  },
+  {
+   "id": "threshold[THRESH_TRIANGLE]",
+   "name": "cv2.threshold(…, cv2.THRESH_TRIANGLE)",
+   "kind": "flag",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/d7/d1b/group__imgproc__misc.html#gae8a4a146d1ca78c626a53577199e9c57",
+   "binding": {
+    "flag": "THRESH_TRIANGLE"
+   },
+   "dois": []
+  },
+  {
+   "id": "threshold[THRESH_TRUNC]",
+   "name": "cv2.threshold(…, cv2.THRESH_TRUNC)",
+   "kind": "flag",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/d7/d1b/group__imgproc__misc.html#gae8a4a146d1ca78c626a53577199e9c57",
+   "binding": {
+    "flag": "THRESH_TRUNC"
+   },
+   "dois": []
+  },
+  {
+   "id": "trace",
+   "name": "trace",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "transform",
+   "name": "transform",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "transpose",
+   "name": "transpose",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "transposeND",
+   "name": "transposeND",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "triangleRasterize",
+   "name": "triangleRasterize",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "triangleRasterizeColor",
+   "name": "triangleRasterizeColor",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "triangleRasterizeDepth",
+   "name": "triangleRasterizeDepth",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "triangulatePoints",
+   "name": "triangulatePoints",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "undistort",
+   "name": "undistort",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "undistortImagePoints",
+   "name": "undistortImagePoints",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "undistortPoints",
+   "name": "undistortPoints",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "unsqueeze",
+   "name": "unsqueeze",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "useExactNumpyDtypes",
+   "name": "useExactNumpyDtypes",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "useOptimized",
+   "name": "useOptimized",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "validateDisparity",
+   "name": "validateDisparity",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "vconcat",
+   "name": "vconcat",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "waitKey",
+   "name": "waitKey",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "waitKeyEx",
+   "name": "waitKeyEx",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "warpAffine",
+   "name": "warpAffine",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "warpFrame",
+   "name": "warpFrame",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "warpPerspective",
+   "name": "warpPerspective",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "warpPolar",
+   "name": "warpPolar",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "watershed",
+   "name": "watershed",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  },
+  {
+   "id": "writeOpticalFlow",
+   "name": "writeOpticalFlow",
+   "kind": "function",
+   "module": "cv2",
+   "url": "https://docs.opencv.org/4.x/",
+   "dois": []
+  }
+ ]
+}

@@ -1,0 +1,608 @@
+{
+ "toolkit": "scipy",
+ "version": "1.18.1",
+ "source": "installed package (PyPI)",
+ "harvested": "2026-11-24",
+ "symbols": [
+  {
+   "id": "scipy.ndimage.affine_transform",
+   "name": "affine_transform",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.affine_transform.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.binary_closing",
+   "name": "binary_closing",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.binary_closing.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.binary_dilation",
+   "name": "binary_dilation",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.binary_dilation.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.binary_erosion",
+   "name": "binary_erosion",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.binary_erosion.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.binary_fill_holes",
+   "name": "binary_fill_holes",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.binary_fill_holes.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.binary_hit_or_miss",
+   "name": "binary_hit_or_miss",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.binary_hit_or_miss.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.binary_opening",
+   "name": "binary_opening",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.binary_opening.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.binary_propagation",
+   "name": "binary_propagation",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.binary_propagation.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.black_tophat",
+   "name": "black_tophat",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.black_tophat.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.center_of_mass",
+   "name": "center_of_mass",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.center_of_mass.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.convolve",
+   "name": "convolve",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.convolve.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.convolve1d",
+   "name": "convolve1d",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.convolve1d.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.correlate",
+   "name": "correlate",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.correlate.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.correlate1d",
+   "name": "correlate1d",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.correlate1d.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.distance_transform_bf",
+   "name": "distance_transform_bf",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.distance_transform_bf.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.distance_transform_cdt",
+   "name": "distance_transform_cdt",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.distance_transform_cdt.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.distance_transform_edt",
+   "name": "distance_transform_edt",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.distance_transform_edt.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.extrema",
+   "name": "extrema",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.extrema.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.find_objects",
+   "name": "find_objects",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.find_objects.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.fourier_ellipsoid",
+   "name": "fourier_ellipsoid",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.fourier_ellipsoid.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.fourier_gaussian",
+   "name": "fourier_gaussian",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.fourier_gaussian.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.fourier_shift",
+   "name": "fourier_shift",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.fourier_shift.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.fourier_uniform",
+   "name": "fourier_uniform",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.fourier_uniform.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.gaussian_filter",
+   "name": "gaussian_filter",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.gaussian_filter.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.gaussian_filter1d",
+   "name": "gaussian_filter1d",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.gaussian_filter1d.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.gaussian_gradient_magnitude",
+   "name": "gaussian_gradient_magnitude",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.gaussian_gradient_magnitude.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.gaussian_laplace",
+   "name": "gaussian_laplace",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.gaussian_laplace.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.generate_binary_structure",
+   "name": "generate_binary_structure",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.generate_binary_structure.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.generic_filter",
+   "name": "generic_filter",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.generic_filter.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.generic_filter1d",
+   "name": "generic_filter1d",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.generic_filter1d.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.generic_gradient_magnitude",
+   "name": "generic_gradient_magnitude",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.generic_gradient_magnitude.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.generic_laplace",
+   "name": "generic_laplace",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.generic_laplace.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.geometric_transform",
+   "name": "geometric_transform",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.geometric_transform.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.grey_closing",
+   "name": "grey_closing",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.grey_closing.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.grey_dilation",
+   "name": "grey_dilation",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.grey_dilation.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.grey_erosion",
+   "name": "grey_erosion",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.grey_erosion.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.grey_opening",
+   "name": "grey_opening",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.grey_opening.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.histogram",
+   "name": "histogram",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.histogram.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.iterate_structure",
+   "name": "iterate_structure",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.iterate_structure.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.label",
+   "name": "label",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.label.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.labeled_comprehension",
+   "name": "labeled_comprehension",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.labeled_comprehension.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.laplace",
+   "name": "laplace",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.laplace.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.map_coordinates",
+   "name": "map_coordinates",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.map_coordinates.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.maximum",
+   "name": "maximum",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.maximum.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.maximum_filter",
+   "name": "maximum_filter",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.maximum_filter.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.maximum_filter1d",
+   "name": "maximum_filter1d",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.maximum_filter1d.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.maximum_position",
+   "name": "maximum_position",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.maximum_position.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.mean",
+   "name": "mean",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.mean.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.median",
+   "name": "median",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.median.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.median_filter",
+   "name": "median_filter",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.median_filter.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.minimum",
+   "name": "minimum",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.minimum.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.minimum_filter",
+   "name": "minimum_filter",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.minimum_filter.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.minimum_filter1d",
+   "name": "minimum_filter1d",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.minimum_filter1d.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.minimum_position",
+   "name": "minimum_position",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.minimum_position.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.morphological_gradient",
+   "name": "morphological_gradient",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.morphological_gradient.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.morphological_laplace",
+   "name": "morphological_laplace",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.morphological_laplace.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.percentile_filter",
+   "name": "percentile_filter",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.percentile_filter.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.prewitt",
+   "name": "prewitt",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.prewitt.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.rank_filter",
+   "name": "rank_filter",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.rank_filter.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.rotate",
+   "name": "rotate",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.rotate.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.shift",
+   "name": "shift",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.shift.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.sobel",
+   "name": "sobel",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.sobel.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.spline_filter",
+   "name": "spline_filter",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.spline_filter.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.spline_filter1d",
+   "name": "spline_filter1d",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.spline_filter1d.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.standard_deviation",
+   "name": "standard_deviation",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.standard_deviation.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.sum",
+   "name": "sum",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.sum.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.sum_labels",
+   "name": "sum_labels",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.sum_labels.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.uniform_filter",
+   "name": "uniform_filter",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.uniform_filter.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.uniform_filter1d",
+   "name": "uniform_filter1d",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.uniform_filter1d.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.value_indices",
+   "name": "value_indices",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.value_indices.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.variance",
+   "name": "variance",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.variance.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.vectorized_filter",
+   "name": "vectorized_filter",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.vectorized_filter.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.watershed_ift",
+   "name": "watershed_ift",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.watershed_ift.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.white_tophat",
+   "name": "white_tophat",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.white_tophat.html",
+   "dois": []
+  },
+  {
+   "id": "scipy.ndimage.zoom",
+   "name": "zoom",
+   "kind": "function",
+   "module": "scipy.ndimage",
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.ndimage.zoom.html",
+   "dois": []
+  }
+ ]
+}

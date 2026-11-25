@@ -1,0 +1,63 @@
+id: itk
+name: ITK
+language: C++ (Python, and SimpleITK for many languages)
+license: Apache-2.0
+url: https://itk.org
+source: https://github.com/InsightSoftwareConsortium/ITK
+paradigm: [pipeline]
+adapter: simpleitk
+notes: >-
+  Harvested through SimpleITK, which wraps ITK's image filters one to one.
+  ITK's histogram threshold calculators, which return a value, are not in
+  SimpleITK and are not yet harvested.
+hints:
+  boilerplate: [image, filter, threshold, thresholds, smoothing, edge, detection]
+  scope:
+    - 'itk::*ThresholdImageFilter'
+    - 'itk::*ThresholdsImageFilter'
+    - 'itk::*Gaussian*ImageFilter'
+    - 'itk::Canny*'
+  contracts:
+    threshold.global: mask
+    smooth: filter
+    edges: edge-map
+  exclude:
+    - symbol: 'itk::BinaryThresholdImageFilter'
+      reason: Applies a given threshold; no algorithm.
+    - symbol: 'itk::ThresholdImageFilter'
+      reason: Applies a given threshold; no algorithm.
+    - symbol: 'itk::DoubleThresholdImageFilter'
+      reason: Morphological reconstruction from two given thresholds; close to hysteresis but not yet indexed.
+    - symbol: 'itk::*Derivative*'
+      reason: Gaussian derivatives are not yet indexed.
+    - symbol: 'itk::*Magnitude*'
+      reason: Gaussian gradient magnitude is not yet indexed.
+    - symbol: 'itk::LaplacianRecursiveGaussianImageFilter'
+      reason: Laplacian of Gaussian is not yet indexed.
+    - symbol: 'itk::*Hessian*'
+      reason: Hessian filters are not yet indexed.
+    - symbol: 'itk::AdditiveGaussianNoiseImageFilter'
+      reason: Adds noise; not a smoothing filter.
+    - symbol: 'itk::CannySegmentationLevelSetImageFilter'
+      reason: Level-set segmentation using Canny edges; level sets are not yet indexed.
+  overrides:
+    - symbol: 'itk::DiscreteGaussianImageFilter'
+      notes: Takes the variance σ², in physical units unless UseImageSpacing is off. Lindeberg's Bessel-function kernel.
+      example: |
+        import SimpleITK as sitk
+        from skimage import data
+        image = sitk.GetImageFromArray(data.camera().astype("float32"))
+        blurred = sitk.DiscreteGaussian(image, variance=4.0)
+    - symbol: 'itk::SmoothingRecursiveGaussianImageFilter'
+      notes: Deriche's recursive filter, applied along each axis.
+    - symbol: 'itk::RecursiveGaussianImageFilter'
+      notes: One axis at a time; SmoothingRecursiveGaussianImageFilter applies it to all.
+    - symbol: 'itk::OtsuThresholdImageFilter'
+      notes: The threshold is available afterwards from GetThreshold(). Uses 128 histogram bins by default.
+      example: |
+        import SimpleITK as sitk
+        from skimage import data
+        f = sitk.OtsuThresholdImageFilter()
+        f.SetInsideValue(0); f.SetOutsideValue(1)
+        mask = f.Execute(sitk.GetImageFromArray(data.camera()))
+        t = f.GetThreshold()

@@ -1,0 +1,36 @@
+id: imagej-ops
+name: ImageJ Ops
+language: Java
+license: BSD-2-Clause
+url: https://imagej.net/libs/imagej-ops
+source: https://github.com/imagej/imagej-ops
+paradigm: [matcher]
+adapter: imagej_ops
+notes: >-
+  The predecessor of SciJava Ops, still used by ImageJ2 and Fiji. Each
+  symbol here is one op name in one implementing class.
+hints:
+  release: 2.2.1
+  boilerplate: [threshold, filter]
+  scope: ['threshold.*@*', 'filter.gauss@*']
+  rules:
+    - pattern: 'threshold\.(?P<name>\w+)@Compute\w+Threshold'
+      algorithm: '{name}'
+      contract: value-from-histogram
+    - pattern: 'threshold\.(?P<name>\w+)@Apply\w*Threshold\w*\$\w+'
+      algorithm: '{name}'
+      contract: mask
+  exclude:
+    - symbol: 'threshold.*@ApplyThresholdMethodLocal*'
+      reason: Local thresholding is not yet indexed.
+    - symbol: 'threshold.apply@*'
+      reason: Applies a given threshold; no algorithm.
+  contracts:
+    smooth: filter
+  overrides:
+    - symbol: 'threshold.ij1@ComputeIJ1Threshold'
+      algorithm: isodata#imagej-default
+      contract: value-from-histogram
+    - symbol: 'threshold.ij1@ApplyThresholdMethod$IJ1'
+      algorithm: isodata#imagej-default
+      contract: mask

@@ -1,0 +1,50 @@
+id: opencv
+name: OpenCV
+language: C++ (Python, Java)
+license: Apache-2.0
+url: https://opencv.org
+source: https://github.com/opencv/opencv
+paradigm: [function, flag]
+adapter: opencv
+notes: >-
+  Harvested from the opencv-python-headless wheel, which lacks the contrib
+  modules (ximgproc and others).
+hints:
+  pages:
+    threshold: d7/d1b/group__imgproc__misc.html#gae8a4a146d1ca78c626a53577199e9c57
+    adaptiveThreshold: d7/d1b/group__imgproc__misc.html#ga72b913f352e4a1b1b397736707afcde3
+    GaussianBlur: d4/d86/group__imgproc__filter.html#gaabe8c836e97159a9193fb0b11ac52cf1
+    Canny: dd/d1a/group__imgproc__feature.html#ga04723e007ed888ddf11d9ba04e2232de
+  boilerplate: [cv2, threshold, thresh, binary]
+  scope: ['threshold[*]', 'adaptiveThreshold[*]', GaussianBlur, Canny]
+  overrides:
+    - symbol: 'threshold[THRESH_OTSU]'
+      algorithm: otsu
+      contract: mask
+      notes: 8-bit and 16-bit single-channel images only. Returns the threshold and the mask.
+      example: |
+        import cv2
+        from skimage import data
+        t, mask = cv2.threshold(data.camera(), 0, 255, cv2.THRESH_BINARY | cv2.THRESH_OTSU)
+    - symbol: 'threshold[THRESH_TRIANGLE]'
+      algorithm: triangle
+      contract: mask
+      notes: 8-bit single-channel images only. Returns the threshold and the mask.
+    - symbol: GaussianBlur
+      algorithm: gaussian-blur
+      contract: filter
+      notes: With ksize=(0, 0) the size is derived from σ. Borders default to BORDER_REFLECT_101.
+      example: |
+        import cv2
+        from skimage import data
+        blurred = cv2.GaussianBlur(data.camera(), (0, 0), 2)
+    - symbol: Canny
+      algorithm: canny
+      contract: edge-map
+      notes: Does not smooth. Thresholds are absolute gradient magnitudes; the gradient is a Sobel of the given aperture.
+      steps: {smoothing: none}
+  exclude:
+    - symbol: 'threshold[*]'
+      reason: Other THRESH_ flags choose how a given threshold is applied, not an algorithm.
+    - symbol: 'adaptiveThreshold[*]'
+      reason: Local thresholding is not yet indexed.

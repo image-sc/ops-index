@@ -1,0 +1,3290 @@
+{
+ "toolkit": "clesperanto",
+ "version": "0.25.1",
+ "source": "installed package (PyPI)",
+ "harvested": "2026-11-24",
+ "symbols": [
+  {
+   "id": "pyclesperanto.Image",
+   "name": "Image",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/tree/0.25.1",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.absolute",
+   "name": "absolute",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L17",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.absolute_difference",
+   "name": "absolute_difference",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L17",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.acos",
+   "name": "acos",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L142",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.add_image_and_scalar",
+   "name": "add_image_and_scalar",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L302",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.add_images",
+   "name": "add_images",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L51",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.add_images_weighted",
+   "name": "add_images_weighted",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L262",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.affine_transform",
+   "name": "affine_transform",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_interroperability.py#L52",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.arange",
+   "name": "arange",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_memory.py#L404",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.array_equal",
+   "name": "array_equal",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier5.py#L17",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.artificial_tissue",
+   "name": "artificial_tissue",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L861",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.asarray",
+   "name": "asarray",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_memory.py#L153",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.asin",
+   "name": "asin",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L118",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.atan",
+   "name": "atan",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L166",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.available_device_names",
+   "name": "available_device_names",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_core.py#L123",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.average_distance_of_n_far_off_distances",
+   "name": "average_distance_of_n_far_off_distances",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L7101",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.average_distance_of_n_nearest_distances",
+   "name": "average_distance_of_n_nearest_distances",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L7035",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.average_distance_touching_neighbors",
+   "name": "average_distance_touching_neighbors",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6909",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.binary_and",
+   "name": "binary_and",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L336",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.binary_closing",
+   "name": "binary_closing",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L424",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.binary_dilate",
+   "name": "binary_dilate",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1212",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.binary_edge_detection",
+   "name": "binary_edge_detection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L378",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.binary_erode",
+   "name": "binary_erode",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1497",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.binary_infsup",
+   "name": "binary_infsup",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L602",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.binary_not",
+   "name": "binary_not",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L414",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.binary_opening",
+   "name": "binary_opening",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1310",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.binary_or",
+   "name": "binary_or",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L452",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.binary_subtract",
+   "name": "binary_subtract",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L494",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.binary_supinf",
+   "name": "binary_supinf",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L577",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.binary_xor",
+   "name": "binary_xor",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L535",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.block_enumerate",
+   "name": "block_enumerate",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L627",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.bottom_hat",
+   "name": "bottom_hat",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L177",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.bottom_hat_box",
+   "name": "bottom_hat_box",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L83",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.bottom_hat_sphere",
+   "name": "bottom_hat_sphere",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L130",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.bounding_box",
+   "name": "bounding_box",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L17",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.categories",
+   "name": "categories",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_categories.py#L4",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.ceil",
+   "name": "ceil",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6711",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.center_of_mass",
+   "name": "center_of_mass",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L41",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.centroids_of_labels",
+   "name": "centroids_of_labels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L483",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.circular_shift",
+   "name": "circular_shift",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L663",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.cl_info",
+   "name": "cl_info",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_core.py#L183",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.clahe",
+   "name": "clahe",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L64",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.clip",
+   "name": "clip",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L226",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.closing",
+   "name": "closing",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L395",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.closing_box",
+   "name": "closing_box",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L263",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.closing_labels",
+   "name": "closing_labels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier7.py#L417",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.closing_sphere",
+   "name": "closing_sphere",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L305",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.combine_labels",
+   "name": "combine_labels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier5.py#L45",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.concatenate",
+   "name": "concatenate",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L469",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.concatenate_along_x",
+   "name": "concatenate_along_x",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L507",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.concatenate_along_y",
+   "name": "concatenate_along_y",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L542",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.concatenate_along_z",
+   "name": "concatenate_along_z",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L577",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.connected_component_labeling",
+   "name": "connected_component_labeling",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier5.py#L120",
+   "dois": [
+    "10.1109/tpds.2018.2799216"
+   ]
+  },
+  {
+   "id": "pyclesperanto.connected_components_labeling",
+   "name": "connected_components_labeling",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier5.py#L83",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.convolve",
+   "name": "convolve",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L832",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.copy",
+   "name": "copy",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L864",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.copy_horizontal_slice",
+   "name": "copy_horizontal_slice",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L927",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.copy_slice",
+   "name": "copy_slice",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L892",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.copy_vertical_slice",
+   "name": "copy_vertical_slice",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L962",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.cos",
+   "name": "cos",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L70",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.cosh",
+   "name": "cosh",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L214",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.count_touching_neighbors",
+   "name": "count_touching_neighbors",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L612",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.create",
+   "name": "create",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_memory.py#L12",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.create_labels_like",
+   "name": "create_labels_like",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_memory.py#L79",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.create_like",
+   "name": "create_like",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_memory.py#L52",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.crop",
+   "name": "crop",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L997",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.crop_border",
+   "name": "crop_border",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L648",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.cubic_root",
+   "name": "cubic_root",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1054",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.cumulative_max",
+   "name": "cumulative_max",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L766",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.cumulative_min",
+   "name": "cumulative_min",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L733",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.cumulative_product",
+   "name": "cumulative_product",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L799",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.cumulative_sum",
+   "name": "cumulative_sum",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L700",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.degrees_to_radians",
+   "name": "degrees_to_radians",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L722",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.deskew_x",
+   "name": "deskew_x",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier7.py#L319",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.deskew_y",
+   "name": "deskew_y",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier7.py#L368",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.detect_label_edges",
+   "name": "detect_label_edges",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1078",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.detect_maxima",
+   "name": "detect_maxima",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L795",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.detect_maxima_box",
+   "name": "detect_maxima_box",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L746",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.detect_minima",
+   "name": "detect_minima",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L895",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.detect_minima_box",
+   "name": "detect_minima_box",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L846",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.difference_of_gaussian",
+   "name": "difference_of_gaussian",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L946",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.dilate_box",
+   "name": "dilate_box",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1144",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.dilate_labels",
+   "name": "dilate_labels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier6.py#L17",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.dilate_sphere",
+   "name": "dilate_sphere",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1178",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.dilation",
+   "name": "dilation",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1109",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.divide_by_gaussian_background",
+   "name": "divide_by_gaussian_background",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L678",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.divide_images",
+   "name": "divide_images",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1267",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.divide_scalar_by_image",
+   "name": "divide_scalar_by_image",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1300",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.empty",
+   "name": "empty",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_memory.py#L223",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.empty_like",
+   "name": "empty_like",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_memory.py#L245",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.equal",
+   "name": "equal",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1329",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.equal_constant",
+   "name": "equal_constant",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1361",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.erode_box",
+   "name": "erode_box",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1429",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.erode_connected_labels",
+   "name": "erode_connected_labels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier7.py#L450",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.erode_labels",
+   "name": "erode_labels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier6.py#L46",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.erode_sphere",
+   "name": "erode_sphere",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1463",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.eroded_otsu_labeling",
+   "name": "eroded_otsu_labeling",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier7.py#L58",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.erosion",
+   "name": "erosion",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1395",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.evaluate",
+   "name": "evaluate",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_execute.py#L191",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.exclude_labels",
+   "name": "exclude_labels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L145",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.exclude_labels_on_edges",
+   "name": "exclude_labels_on_edges",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L220",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.exclude_labels_outside_size_range",
+   "name": "exclude_labels_outside_size_range",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier5.py#L219",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.exclude_labels_with_map_values_out_of_range",
+   "name": "exclude_labels_with_map_values_out_of_range",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L599",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.exclude_labels_with_map_values_within_range",
+   "name": "exclude_labels_with_map_values_within_range",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L647",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.exclude_large_labels",
+   "name": "exclude_large_labels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier6.py#L283",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.exclude_small_labels",
+   "name": "exclude_small_labels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier6.py#L217",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.execute",
+   "name": "execute",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_execute.py#L51",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.exponential",
+   "name": "exponential",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1551",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.exponential10",
+   "name": "exponential10",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1609",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.exponential2",
+   "name": "exponential2",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1580",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.extend_labeling_via_voronoi",
+   "name": "extend_labeling_via_voronoi",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1005",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.extended_depth_of_focus_sobel_projection",
+   "name": "extended_depth_of_focus_sobel_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L2017",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.extended_depth_of_focus_variance_projection",
+   "name": "extended_depth_of_focus_variance_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1975",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.extension_ratio_map",
+   "name": "extension_ratio_map",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L695",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.eye",
+   "name": "eye",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_memory.py#L434",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.filter_label_by_size",
+   "name": "filter_label_by_size",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier5.py#L183",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.flag_existing_labels",
+   "name": "flag_existing_labels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L260",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.flip",
+   "name": "flip",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1638",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.floor",
+   "name": "floor",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6736",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.from_array",
+   "name": "from_array",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_memory.py#L201",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.from_dlpack",
+   "name": "from_dlpack",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_memory.py#L447",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.full",
+   "name": "full",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_memory.py#L356",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.full_like",
+   "name": "full_like",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_memory.py#L380",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.gamma_correction",
+   "name": "gamma_correction",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L286",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.gather",
+   "name": "gather",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4416",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.gauss_otsu_labeling",
+   "name": "gauss_otsu_labeling",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier6.py#L81",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.gaussian_blur",
+   "name": "gaussian_blur",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1677",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.gaussian_derivative",
+   "name": "gaussian_derivative",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1769",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.generate_binary_overlap_matrix",
+   "name": "generate_binary_overlap_matrix",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L321",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.generate_distance_matrix",
+   "name": "generate_distance_matrix",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1824",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.generate_partial_touching_area_matrix",
+   "name": "generate_partial_touching_area_matrix",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L1218",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.generate_partial_touching_area_matrix_within_range",
+   "name": "generate_partial_touching_area_matrix_within_range",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L2131",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.generate_proximal_neighbors_matrix",
+   "name": "generate_proximal_neighbors_matrix",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L2091",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.generate_touch_count_matrix",
+   "name": "generate_touch_count_matrix",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L419",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.generate_touch_matrix",
+   "name": "generate_touch_matrix",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L357",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.generate_touch_portion_matrix",
+   "name": "generate_touch_portion_matrix",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L1247",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.generate_touch_portion_within_range_neighbors_matrix",
+   "name": "generate_touch_portion_within_range_neighbors_matrix",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L2169",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.generate_touching_area_matrix",
+   "name": "generate_touching_area_matrix",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L391",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.get_backend_name",
+   "name": "get_backend_name",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_backend.py#L101",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.get_device",
+   "name": "get_device",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_core.py#L40",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.gradient_x",
+   "name": "gradient_x",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1863",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.gradient_y",
+   "name": "gradient_y",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1893",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.gradient_z",
+   "name": "gradient_z",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1923",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.grayscale_closing",
+   "name": "grayscale_closing",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L349",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.grayscale_dilate",
+   "name": "grayscale_dilate",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2581",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.grayscale_erode",
+   "name": "grayscale_erode",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3219",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.grayscale_opening",
+   "name": "grayscale_opening",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1236",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.greater",
+   "name": "greater",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1953",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.greater_constant",
+   "name": "greater_constant",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1985",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.greater_or_equal",
+   "name": "greater_or_equal",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2019",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.greater_or_equal_constant",
+   "name": "greater_or_equal_constant",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2053",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.hessian_eigenvalues",
+   "name": "hessian_eigenvalues",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2087",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.hessian_gaussian_eigenvalues",
+   "name": "hessian_gaussian_eigenvalues",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L2048",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.histogram",
+   "name": "histogram",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L450",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.imshow",
+   "name": "imshow",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_functionalities.py#L12",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.info",
+   "name": "info",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_core.py#L166",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.invert",
+   "name": "invert",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1036",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.is_image",
+   "name": "is_image",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_array.py#L1042",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.jaccard_index",
+   "name": "jaccard_index",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L510",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.kuwahara_filter",
+   "name": "kuwahara_filter",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L1723",
+   "dois": [
+    "10.1007/978-1-4684-0769-3_13"
+   ]
+  },
+  {
+   "id": "pyclesperanto.label_bounding_box",
+   "name": "label_bounding_box",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L17",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.label_mean_intensity_map",
+   "name": "label_mean_intensity_map",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L382",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.label_pixel_count_map",
+   "name": "label_pixel_count_map",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L450",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.label_spots",
+   "name": "label_spots",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1066",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.labelled_spots_to_pointlist",
+   "name": "labelled_spots_to_pointlist",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L540",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.labels_neighbors_statistics",
+   "name": "labels_neighbors_statistics",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier7.py#L556",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.labels_statistics",
+   "name": "labels_statistics",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L674",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.laplace",
+   "name": "laplace",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2190",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.laplace_box",
+   "name": "laplace_box",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2128",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.laplace_diamond",
+   "name": "laplace_diamond",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2159",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.large_hessian_eigenvalue",
+   "name": "large_hessian_eigenvalue",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1126",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.linspace",
+   "name": "linspace",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_memory.py#L417",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.list_available_backends",
+   "name": "list_available_backends",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_backend.py#L165",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.list_available_devices",
+   "name": "list_available_devices",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_core.py#L95",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.local_cross_correlation",
+   "name": "local_cross_correlation",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2222",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.logarithm",
+   "name": "logarithm",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2251",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.logarithm10",
+   "name": "logarithm10",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2311",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.logarithm2",
+   "name": "logarithm2",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2281",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.make_anisotropic",
+   "name": "make_anisotropic",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier8.py#L132",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.make_isotropic",
+   "name": "make_isotropic",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier8.py#L78",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.mask",
+   "name": "mask",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2341",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.mask_label",
+   "name": "mask_label",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2375",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.masked_voronoi_labeling",
+   "name": "masked_voronoi_labeling",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier6.py#L119",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.maximum_box",
+   "name": "maximum_box",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2482",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.maximum_distance_n_nearest_neighbors",
+   "name": "maximum_distance_n_nearest_neighbors",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6975",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.maximum_distance_of_n_shortest_distances",
+   "name": "maximum_distance_of_n_shortest_distances",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L7068",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.maximum_distance_touching_neighbors",
+   "name": "maximum_distance_touching_neighbors",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6843",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.maximum_extension_map",
+   "name": "maximum_extension_map",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L755",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.maximum_filter",
+   "name": "maximum_filter",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2530",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.maximum_image_and_scalar",
+   "name": "maximum_image_and_scalar",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2414",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.maximum_images",
+   "name": "maximum_images",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2448",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.maximum_intensity_map",
+   "name": "maximum_intensity_map",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L819",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.maximum_of_all_pixels",
+   "name": "maximum_of_all_pixels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3439",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.maximum_of_touching_neighbors",
+   "name": "maximum_of_touching_neighbors",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6624",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.maximum_of_touching_neighbors_map",
+   "name": "maximum_of_touching_neighbors_map",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L1055",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.maximum_position",
+   "name": "maximum_position",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L570",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.maximum_sphere",
+   "name": "maximum_sphere",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4735",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.maximum_x_projection",
+   "name": "maximum_x_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2634",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.maximum_y_projection",
+   "name": "maximum_y_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2667",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.maximum_z_projection",
+   "name": "maximum_z_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2700",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.mean_box",
+   "name": "mean_box",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2733",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.mean_distance_n_farthest_neighbors",
+   "name": "mean_distance_n_farthest_neighbors",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L7005",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.mean_distance_n_nearest_neighbors",
+   "name": "mean_distance_n_nearest_neighbors",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6945",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.mean_distance_touching_neighbors",
+   "name": "mean_distance_touching_neighbors",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6876",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.mean_extension_map",
+   "name": "mean_extension_map",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L726",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.mean_filter",
+   "name": "mean_filter",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2825",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.mean_intensity_map",
+   "name": "mean_intensity_map",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L349",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.mean_of_all_pixels",
+   "name": "mean_of_all_pixels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L588",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.mean_of_touching_neighbors",
+   "name": "mean_of_touching_neighbors",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6537",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.mean_of_touching_neighbors_map",
+   "name": "mean_of_touching_neighbors_map",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L938",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.mean_sphere",
+   "name": "mean_sphere",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2779",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.mean_squared_error",
+   "name": "mean_squared_error",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L45",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.mean_x_projection",
+   "name": "mean_x_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2875",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.mean_y_projection",
+   "name": "mean_y_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2908",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.mean_z_projection",
+   "name": "mean_z_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2941",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.median",
+   "name": "median",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3070",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.median_box",
+   "name": "median_box",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L2974",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.median_of_touching_neighbors",
+   "name": "median_of_touching_neighbors",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6566",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.median_of_touching_neighbors_map",
+   "name": "median_of_touching_neighbors_map",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L977",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.median_sphere",
+   "name": "median_sphere",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3021",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.merge_touching_labels",
+   "name": "merge_touching_labels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier5.py#L255",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.minimum_box",
+   "name": "minimum_box",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3121",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.minimum_distance_touching_neighbors",
+   "name": "minimum_distance_touching_neighbors",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6810",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.minimum_filter",
+   "name": "minimum_filter",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3169",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.minimum_image_and_scalar",
+   "name": "minimum_image_and_scalar",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3272",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.minimum_images",
+   "name": "minimum_images",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3306",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.minimum_intensity_map",
+   "name": "minimum_intensity_map",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L784",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.minimum_of_all_pixels",
+   "name": "minimum_of_all_pixels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3461",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.minimum_of_masked_pixels",
+   "name": "minimum_of_masked_pixels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3483",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.minimum_of_touching_neighbors",
+   "name": "minimum_of_touching_neighbors",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6595",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.minimum_of_touching_neighbors_map",
+   "name": "minimum_of_touching_neighbors_map",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L1016",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.minimum_position",
+   "name": "minimum_position",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L610",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.minimum_sphere",
+   "name": "minimum_sphere",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4783",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.minimum_x_projection",
+   "name": "minimum_x_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3340",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.minimum_y_projection",
+   "name": "minimum_y_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3373",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.minimum_z_projection",
+   "name": "minimum_z_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3406",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.mode",
+   "name": "mode",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3600",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.mode_box",
+   "name": "mode_box",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3510",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.mode_of_touching_neighbors",
+   "name": "mode_of_touching_neighbors",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6682",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.mode_of_touching_neighbors_map",
+   "name": "mode_of_touching_neighbors_map",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L1133",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.mode_sphere",
+   "name": "mode_sphere",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3555",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.modulo_images",
+   "name": "modulo_images",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3649",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.morphological_chan_vese",
+   "name": "morphological_chan_vese",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L628",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.multiply_image_and_position",
+   "name": "multiply_image_and_position",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3679",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.multiply_image_and_scalar",
+   "name": "multiply_image_and_scalar",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3713",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.multiply_images",
+   "name": "multiply_images",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3747",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.multiply_matrix",
+   "name": "multiply_matrix",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4831",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.nan_to_num",
+   "name": "nan_to_num",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3781",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.native_execute",
+   "name": "native_execute",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_execute.py#L124",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.nonzero_maximum",
+   "name": "nonzero_maximum",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3902",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.nonzero_maximum_box",
+   "name": "nonzero_maximum_box",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3824",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.nonzero_maximum_diamond",
+   "name": "nonzero_maximum_diamond",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3863",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.nonzero_minimum",
+   "name": "nonzero_minimum",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4021",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.nonzero_minimum_box",
+   "name": "nonzero_minimum_box",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3943",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.nonzero_minimum_diamond",
+   "name": "nonzero_minimum_diamond",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L3982",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.normalize",
+   "name": "normalize",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier5.py#L316",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.not_equal",
+   "name": "not_equal",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4062",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.not_equal_constant",
+   "name": "not_equal_constant",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4094",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.ones",
+   "name": "ones",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_memory.py#L311",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.ones_like",
+   "name": "ones_like",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_memory.py#L333",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.onlyzero_overwrite_maximum",
+   "name": "onlyzero_overwrite_maximum",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4246",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.onlyzero_overwrite_maximum_box",
+   "name": "onlyzero_overwrite_maximum_box",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4172",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.onlyzero_overwrite_maximum_diamond",
+   "name": "onlyzero_overwrite_maximum_diamond",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4209",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.opening",
+   "name": "opening",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1281",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.opening_box",
+   "name": "opening_box",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1150",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.opening_labels",
+   "name": "opening_labels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier7.py#L481",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.opening_sphere",
+   "name": "opening_sphere",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1192",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.operation",
+   "name": "operation",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_functionalities.py#L176",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.operations",
+   "name": "operations",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_functionalities.py#L122",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.pad",
+   "name": "pad",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4863",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.parametric_map",
+   "name": "parametric_map",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L305",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.paste",
+   "name": "paste",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4128",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.percentile",
+   "name": "percentile",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L916",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.pixel_count_map",
+   "name": "pixel_count_map",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L420",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.pointlist_to_labelled_spots",
+   "name": "pointlist_to_labelled_spots",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1096",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.power",
+   "name": "power",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4284",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.power_images",
+   "name": "power_images",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4316",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.product_of_all_pixels",
+   "name": "product_of_all_pixels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5785",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.product_x_projection",
+   "name": "product_x_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5935",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.product_y_projection",
+   "name": "product_y_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5965",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.product_z_projection",
+   "name": "product_z_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5995",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.proximal_neighbor_count",
+   "name": "proximal_neighbor_count",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier5.py#L283",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.proximal_neighbor_count_map",
+   "name": "proximal_neighbor_count_map",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier6.py#L316",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.pull",
+   "name": "pull",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_memory.py#L183",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.push",
+   "name": "push",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_memory.py#L103",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.radians_to_degrees",
+   "name": "radians_to_degrees",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1387",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.range",
+   "name": "range",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4349",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.read_intensities_from_map",
+   "name": "read_intensities_from_map",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L946",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.read_map_values",
+   "name": "read_map_values",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L918",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.read_values_from_positions",
+   "name": "read_values_from_positions",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4548",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.reciprocal",
+   "name": "reciprocal",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4949",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.reduce_labels_to_centroids",
+   "name": "reduce_labels_to_centroids",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier5.py#L155",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.reduce_labels_to_label_edges",
+   "name": "reduce_labels_to_label_edges",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1411",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.reduce_stack",
+   "name": "reduce_stack",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1794",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.relabel_sequential",
+   "name": "relabel_sequential",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L101",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.remove_labels",
+   "name": "remove_labels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L110",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.remove_labels_on_edges",
+   "name": "remove_labels_on_edges",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L180",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.remove_labels_with_map_values_out_of_range",
+   "name": "remove_labels_with_map_values_out_of_range",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L519",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.remove_labels_with_map_values_within_range",
+   "name": "remove_labels_with_map_values_within_range",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L559",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.remove_large_labels",
+   "name": "remove_large_labels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier6.py#L250",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.remove_small_labels",
+   "name": "remove_small_labels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier6.py#L184",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.replace_intensities",
+   "name": "replace_intensities",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4697",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.replace_intensity",
+   "name": "replace_intensity",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4654",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.replace_value",
+   "name": "replace_value",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4614",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.replace_values",
+   "name": "replace_values",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4579",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.rigid_transform",
+   "name": "rigid_transform",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier7.py#L103",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.rotate",
+   "name": "rotate",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier7.py#L169",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.round",
+   "name": "round",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6761",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.sato_filter",
+   "name": "sato_filter",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L780",
+   "dois": [
+    "10.1016/s1361-8415(98)80009-1"
+   ]
+  },
+  {
+   "id": "pyclesperanto.scale",
+   "name": "scale",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier7.py#L223",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.scatter",
+   "name": "scatter",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4482",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.select_backend",
+   "name": "select_backend",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_backend.py#L112",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.select_device",
+   "name": "select_device",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_core.py#L50",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.set",
+   "name": "set",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4977",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.set_column",
+   "name": "set_column",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5004",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.set_image_borders",
+   "name": "set_image_borders",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5037",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.set_nonzero_pixels_to_pixelindex",
+   "name": "set_nonzero_pixels_to_pixelindex",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5193",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.set_plane",
+   "name": "set_plane",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5063",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.set_ramp_x",
+   "name": "set_ramp_x",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5096",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.set_ramp_y",
+   "name": "set_ramp_y",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5118",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.set_ramp_z",
+   "name": "set_ramp_z",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5140",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.set_row",
+   "name": "set_row",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5162",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.set_wait_for_kernel_finish",
+   "name": "set_wait_for_kernel_finish",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_core.py#L175",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.set_where_x_equals_y",
+   "name": "set_where_x_equals_y",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5222",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.set_where_x_greater_than_y",
+   "name": "set_where_x_greater_than_y",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5250",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.set_where_x_smaller_than_y",
+   "name": "set_where_x_smaller_than_y",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5278",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.sign",
+   "name": "sign",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5306",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.sin",
+   "name": "sin",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L46",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.sinh",
+   "name": "sinh",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L190",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.skeletonize",
+   "name": "skeletonize",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1355",
+   "dois": [
+    "10.1006/cgip.1994.1042"
+   ]
+  },
+  {
+   "id": "pyclesperanto.small_hessian_eigenvalue",
+   "name": "small_hessian_eigenvalue",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1442",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.smaller",
+   "name": "smaller",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5332",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.smaller_constant",
+   "name": "smaller_constant",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5364",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.smaller_or_equal",
+   "name": "smaller_or_equal",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5398",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.smaller_or_equal_constant",
+   "name": "smaller_or_equal_constant",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5432",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.smooth_connected_labels",
+   "name": "smooth_connected_labels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier8.py#L47",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.smooth_labels",
+   "name": "smooth_labels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier8.py#L17",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.sobel",
+   "name": "sobel",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5466",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.spots_to_pointlist",
+   "name": "spots_to_pointlist",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L71",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.square",
+   "name": "square",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1466",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.square_root",
+   "name": "square_root",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5497",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.squared_difference",
+   "name": "squared_difference",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1495",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.standard_deviation",
+   "name": "standard_deviation",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1626",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.standard_deviation_box",
+   "name": "standard_deviation_box",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1528",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.standard_deviation_intensity_map",
+   "name": "standard_deviation_intensity_map",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L854",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.standard_deviation_of_all_pixels",
+   "name": "standard_deviation_of_all_pixels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L1172",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.standard_deviation_of_touching_neighbors",
+   "name": "standard_deviation_of_touching_neighbors",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6653",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.standard_deviation_of_touching_neighbors_map",
+   "name": "standard_deviation_of_touching_neighbors_map",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L1094",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.standard_deviation_partial_touching_area_matrix",
+   "name": "standard_deviation_partial_touching_area_matrix",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier5.py#L353",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.standard_deviation_sphere",
+   "name": "standard_deviation_sphere",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1577",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.standard_deviation_touch_portion",
+   "name": "standard_deviation_touch_portion",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier5.py#L382",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.statistics_of_background_and_labelled_pixels",
+   "name": "statistics_of_background_and_labelled_pixels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L742",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.statistics_of_labelled_neighbors",
+   "name": "statistics_of_labelled_neighbors",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier7.py#L601",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.statistics_of_labelled_pixels",
+   "name": "statistics_of_labelled_pixels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L707",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.std_x_projection",
+   "name": "std_x_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5521",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.std_y_projection",
+   "name": "std_y_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5558",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.std_z_projection",
+   "name": "std_z_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5595",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.sub_stack",
+   "name": "sub_stack",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1758",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.subtract_gaussian_background",
+   "name": "subtract_gaussian_background",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1677",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.subtract_image_from_scalar",
+   "name": "subtract_image_from_scalar",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5728",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.subtract_images",
+   "name": "subtract_images",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1724",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.sum_of_all_pixels",
+   "name": "sum_of_all_pixels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5761",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.sum_reduction_x",
+   "name": "sum_reduction_x",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5805",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.sum_x_projection",
+   "name": "sum_x_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5836",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.sum_y_projection",
+   "name": "sum_y_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5869",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.sum_z_projection",
+   "name": "sum_z_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5902",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.symmetric_maximum_matrix",
+   "name": "symmetric_maximum_matrix",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L2209",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.symmetric_mean_matrix",
+   "name": "symmetric_mean_matrix",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L2263",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.symmetric_minimum_matrix",
+   "name": "symmetric_minimum_matrix",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L2236",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.tan",
+   "name": "tan",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L94",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.tanh",
+   "name": "tanh",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L238",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.threshold_isodata",
+   "name": "threshold_isodata",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L248",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.threshold_li",
+   "name": "threshold_li",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L276",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.threshold_mean",
+   "name": "threshold_mean",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L196",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.threshold_otsu",
+   "name": "threshold_otsu",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L137",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.threshold_triangle",
+   "name": "threshold_triangle",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L220",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.threshold_yen",
+   "name": "threshold_yen",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L167",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.top_hat",
+   "name": "top_hat",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1926",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.top_hat_box",
+   "name": "top_hat_box",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1832",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.top_hat_sphere",
+   "name": "top_hat_sphere",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier2.py#L1877",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.touching_neighbor_count_map",
+   "name": "touching_neighbor_count_map",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L889",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.translate",
+   "name": "translate",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier7.py#L275",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.transpose_xy",
+   "name": "transpose_xy",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6025",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.transpose_xz",
+   "name": "transpose_xz",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6053",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.transpose_yz",
+   "name": "transpose_yz",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6081",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.truncate",
+   "name": "truncate",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6786",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.tubeness",
+   "name": "tubeness",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier3.py#L826",
+   "dois": [
+    "10.1016/s1361-8415(98)80009-1"
+   ]
+  },
+  {
+   "id": "pyclesperanto.undefined_to_zero",
+   "name": "undefined_to_zero",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6109",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.unpad",
+   "name": "unpad",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L4911",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.variance_box",
+   "name": "variance_box",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6138",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.variance_filter",
+   "name": "variance_filter",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6236",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.variance_of_all_pixels",
+   "name": "variance_of_all_pixels",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier4.py#L1196",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.variance_sphere",
+   "name": "variance_sphere",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6187",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.variance_x_projection",
+   "name": "variance_x_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5632",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.variance_y_projection",
+   "name": "variance_y_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5664",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.variance_z_projection",
+   "name": "variance_z_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L5696",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.voronoi_labeling",
+   "name": "voronoi_labeling",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier6.py#L154",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.voronoi_otsu_labeling",
+   "name": "voronoi_otsu_labeling",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier7.py#L514",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.wait_for_kernel_to_finish",
+   "name": "wait_for_kernel_to_finish",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_core.py#L146",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.write_values_to_positions",
+   "name": "write_values_to_positions",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6287",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.x_position_of_maximum_x_projection",
+   "name": "x_position_of_maximum_x_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6317",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.x_position_of_minimum_x_projection",
+   "name": "x_position_of_minimum_x_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6348",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.y_position_of_maximum_y_projection",
+   "name": "y_position_of_maximum_y_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6379",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.y_position_of_minimum_y_projection",
+   "name": "y_position_of_minimum_y_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6410",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.z_position_of_maximum_z_projection",
+   "name": "z_position_of_maximum_z_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6441",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.z_position_of_minimum_z_projection",
+   "name": "z_position_of_minimum_z_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6472",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.z_position_projection",
+   "name": "z_position_projection",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_tier1.py#L6503",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.zeros",
+   "name": "zeros",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_memory.py#L267",
+   "dois": []
+  },
+  {
+   "id": "pyclesperanto.zeros_like",
+   "name": "zeros_like",
+   "kind": "function",
+   "module": "pyclesperanto",
+   "url": "https://github.com/clEsperanto/pyclesperanto/blob/0.25.1/pyclesperanto/_memory.py#L289",
+   "dois": []
+  }
+ ]
+}
