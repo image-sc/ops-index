@@ -319,9 +319,16 @@ def home_page(index: model.Index, results: dict[str, Result]) -> str:
     lines = [
         "# ops.image.sc\n",
         (
-            "An index of image-processing algorithms. Each algorithm has one page: what it does, the papers "
-            "that define it, and every known implementation, in any toolkit, with what is known about how "
-            "each one behaves.\n"
+            "```{warning}\n"
+            "**Experimental prototype.** This is an early, incomplete draft. It has gaps and may have "
+            "mistakes, and anything here can change without notice. Please do not rely on it as a "
+            "reference yet.\n"
+            "```\n"
+        ),
+        (
+            "An experiment toward a shared, toolkit-neutral index of image-processing algorithms. Each "
+            "algorithm has one page: what it does, the papers that define it, and the implementations "
+            "mapped so far, with any evidence gathered about how they behave.\n"
         ),
         (
             f"This draft covers {len(index.algorithms)} algorithms and {n_impl} implementations in "

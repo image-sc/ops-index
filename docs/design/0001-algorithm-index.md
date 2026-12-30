@@ -369,8 +369,6 @@ These are spread over four tasks: `threshold.global`, `threshold.hysteresis`,
 
 ## Open questions
 
-- **Licenses.** I suggest CC BY 4.0 for the prose, CC0 for the data files,
-  and BSD-2 for the code.
 - **Runners in other languages.** Running SciJava Ops through
   scyjava would bring the Java toolkits into the comparison runner. The same
   is true of Julia through juliacall. Both are possible, but neither has been

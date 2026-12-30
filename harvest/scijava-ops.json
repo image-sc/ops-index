@@ -1,7 +1,7 @@
 {
  "toolkit": "scijava-ops",
  "version": "2.0.0-SNAPSHOT",
- "source": "ops.yaml from /home/curtis/code/scijava/scijava/scijava-ops-image/target/classes/ops.yaml",
+ "source": "ops.yaml from a local build of scijava-ops-image",
  "harvested": "2026-11-24",
  "symbols": [
   {

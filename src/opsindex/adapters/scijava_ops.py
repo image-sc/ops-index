@@ -25,7 +25,8 @@ def harvest(toolkit, source: str | None = None):
     if source:
         path = Path(source).expanduser()
         text = path.read_bytes() if path.suffix != ".jar" else jar_entry(path.read_bytes(), "ops.yaml")
-        where = f"ops.yaml from {source}"
+        # Note: The harvest is committed, so it must not record a path on this machine.
+        where = f"{path.name} from a local build of {artifact}"
     else:
         url = CENTRAL.format(a=artifact, v=hints["release"])
         text = jar_entry(fetch(url), "ops.yaml")
